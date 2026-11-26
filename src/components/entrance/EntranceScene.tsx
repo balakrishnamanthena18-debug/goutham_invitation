@@ -1,9 +1,14 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties, type MutableRefObject, type ReactNode } from "react";
+import { CorridorEnhancement } from "@/components/entrance/CorridorEnhancement";
 import { TempleDoorLayer } from "@/components/entrance/TempleDoorLayer";
 import { getAsset } from "@/config/assets";
-import { hingeOrigin, entranceAnimation } from "@/config/entrance-animation";
+import {
+  hingeOrigin,
+  entranceAnimation,
+  type EntrancePhase,
+} from "@/config/entrance-animation";
 import { layerStyle } from "@/config/layers";
 import type { EntranceSceneRefs } from "@/hooks/useEntranceSequence";
 
@@ -34,12 +39,21 @@ export function EntranceScene({
   bindRefs,
   showHingeOverlay = false,
   atmosphere = null,
+  phase = "closed",
+  reducedMotion = false,
 }: {
   bindRefs: (partial: Partial<EntranceSceneRefs>) => void;
   showHingeOverlay?: boolean;
   /** Mounted inside the camera wrapper (tracks cinematic scale). */
   atmosphere?: ReactNode;
+  phase?: EntrancePhase;
+  reducedMotion?: boolean | null;
 }) {
+  const corridorActive =
+    phase === "opening" ||
+    phase === "revealed" ||
+    phase === "entering" ||
+    phase === "entered";
   const cameraRef = useRef<HTMLDivElement>(null);
   const leftDoorRef = useRef<HTMLDivElement>(null);
   const rightDoorRef = useRef<HTMLDivElement>(null);
@@ -89,6 +103,10 @@ export function EntranceScene({
           }}
         >
           <TempleDoorLayer assetId="entrance.emptyDoorway" priority />
+          <CorridorEnhancement
+            active={corridorActive}
+            reducedMotion={reducedMotion}
+          />
         </div>
 
         {/* L02–L03 — Door leaves at z≈0; hinge origins + preserve-3d */}
@@ -128,47 +146,12 @@ export function EntranceScene({
           <TempleDoorLayer assetId="entrance.rightDoor" priority />
         </div>
 
-        {/* Hinge + threshold seals — plug micro-gaps without affecting leaf art */}
+        {/* L04 — Frame occludes hinge edges (no dark seal strips) */}
         <div
-          className="entrance-hinge-seal entrance-hinge-seal--left"
-          style={{
-            ...layerStyle("mainSubject"),
-            left: `${(entranceAnimation.hinge.left.x - 0.004) * 100}%`,
-            top: `${entranceAnimation.doorBox.y * 100}%`,
-            height: `${entranceAnimation.doorBox.h * 100}%`,
-            transform: "translateZ(8px)",
-          }}
-          aria-hidden
-        />
-        <div
-          className="entrance-hinge-seal entrance-hinge-seal--right"
-          style={{
-            ...layerStyle("mainSubject"),
-            left: `${(entranceAnimation.hinge.right.x - 0.004) * 100}%`,
-            top: `${entranceAnimation.doorBox.y * 100}%`,
-            height: `${entranceAnimation.doorBox.h * 100}%`,
-            transform: "translateZ(8px)",
-          }}
-          aria-hidden
-        />
-        <div
-          className="entrance-threshold-seal"
-          style={{
-            ...layerStyle("mainSubject"),
-            left: `${entranceAnimation.doorBox.x * 100}%`,
-            width: `${entranceAnimation.doorBox.w * 100}%`,
-            top: `${(entranceAnimation.bottomThresholdY - 0.012) * 100}%`,
-            transform: "translateZ(10px)",
-          }}
-          aria-hidden
-        />
-
-        {/* L04 — Frame stays in front of swinging leaves */}
-        <div
-          className="absolute inset-0"
+          className="entrance-door-frame absolute inset-0"
           style={{
             ...layerStyle("architecturalForeground"),
-            transform: "translateZ(28px)",
+            transform: "translateZ(42px)",
           }}
         >
           <TempleDoorLayer assetId="entrance.doorFrame" priority />

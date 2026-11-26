@@ -21,17 +21,14 @@ export const entranceAnimation = {
      * stays occluded during inward rotateY (kills micro light leaks).
      */
     left: {
-      x: entranceGeometry.normalized.leftHinge.x - 0.01,
+      x: entranceGeometry.normalized.leftHinge.x - 0.02,
       y: entranceGeometry.normalized.leftHinge.y,
     },
     right: {
-      x: entranceGeometry.normalized.rightHinge.x + 0.01,
+      x: entranceGeometry.normalized.rightHinge.x + 0.02,
       y: entranceGeometry.normalized.rightHinge.y,
     },
   },
-  /** Normalized door aperture — used for hinge/threshold seal strips. */
-  doorBox: entranceGeometry.normalized.doorBox,
-  bottomThresholdY: entranceGeometry.normalized.bottomThresholdY,
   timing: {
     /**
      * Cinematic correction timeline (~0–3.9s to camera settle;
@@ -41,18 +38,20 @@ export const entranceAnimation = {
     anticipation: 0.3,
     doorOpen: 1.65,
     doorStagger: 0.08,
-    holdRevealed: 0.45,
-    cameraEnter: 0.85,
-    settle: 0.25,
+    /** Brief hold so the opened corridor + mandap read before the dolly */
+    holdRevealed: 0.72,
+    /** Controlled forward push toward the distant mandap */
+    cameraEnter: 1.2,
+    settle: 0.28,
   },
   camera: {
     /**
-     * Push toward corridor vanishing point (arch ≈50%/42%).
-     * Kept modest to avoid bottom clipping / side bleed during dolly.
+     * Dolly toward corridor vanishing point / distant mandap.
+     * Modest scale preserves frame edges during overflow-visible live swing.
      */
-    scale: 1.24,
-    yPercent: -2,
-    origin: "50% 42%",
+    scale: 1.22,
+    yPercent: -2.2,
+    origin: "50% 40%",
   },
   /** Short but still visible door swing for reduced-motion (not an instant cut). */
   reducedMotionDoorDuration: 0.55,

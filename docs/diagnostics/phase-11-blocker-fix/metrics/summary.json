@@ -1,0 +1,17 @@
+{
+  "phase": "11-blocker-fix",
+  "preserved": [
+    "a0ed8e7",
+    "f540eb8",
+    "53cc956",
+    "d7a391e"
+  ],
+  "frozen": [
+    "family",
+    "venue"
+  ],
+  "capturedAt": "2026-11-26T09:16:58.748Z",
+  "lintOk": true,
+  "typecheckOk": true,
+  "buildOk": true
+}

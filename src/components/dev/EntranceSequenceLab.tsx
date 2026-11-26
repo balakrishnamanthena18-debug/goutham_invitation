@@ -104,6 +104,8 @@ export function EntranceSequenceLab() {
         <div className="relative mx-auto aspect-[9/16] w-full max-w-md overflow-hidden rounded-[var(--radius-lg)] border border-[var(--border-decorative)] bg-[#12090c]">
           <EntranceScene
             bindRefs={bindRefs}
+            phase={phase}
+            reducedMotion={reduce}
             showHingeOverlay={showHinges}
             atmosphere={
               <EntranceAtmosphere

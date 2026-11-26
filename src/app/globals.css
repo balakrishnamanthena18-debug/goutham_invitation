@@ -427,9 +427,10 @@ body:has(.entrance-shell) {
 }
 
 .entrance-shell {
+  /* Warm stone floor tone at bottom — avoids charcoal clip edge during dolly */
   background:
     radial-gradient(ellipse at 50% 30%, rgb(195 160 100 / 0.12), transparent 55%),
-    linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
+    linear-gradient(180deg, #2a1518 0%, #241814 52%, #3a2a20 100%);
 }
 
 /**
@@ -454,19 +455,16 @@ body:has(.entrance-shell) {
 }
 
 /**
- * During door swing: do not clip/flatten CSS 3D (overflow:hidden kills preserve-3d).
- * Camera dolly re-enables clipping so scaled plates cannot bleed past the stage.
+ * During live swing + dolly: never clip the stage.
+ * Overflow:hidden was creating a hard charcoal threshold bar on late frames.
+ * Side bleed masks contain spill instead.
  */
+.entrance-shell--doors-live,
+.entrance-shell--doors-live .entrance-stage-frame,
 .entrance-shell--doors-swinging,
 .entrance-shell--doors-swinging .entrance-stage-frame {
   overflow: visible;
   isolation: auto;
-}
-
-.entrance-shell--doors-live.entrance-shell--camera-enter .entrance-stage-frame,
-.entrance-shell--doors-live:not(.entrance-shell--doors-swinging) .entrance-stage-frame {
-  overflow: hidden;
-  isolation: isolate;
 }
 
 .entrance-ambiance {
@@ -514,12 +512,11 @@ body:has(.entrance-shell) {
   overflow: hidden;
 }
 
-.entrance-shell--scene-locked:not(.entrance-shell--doors-swinging) .entrance-stage-frame {
+.entrance-shell--scene-locked:not(.entrance-shell--doors-live) .entrance-stage-frame {
   overflow: hidden;
 }
 
-.entrance-shell--scene-locked.entrance-shell--doors-swinging .entrance-stage-frame {
-  /* Keep 3D readable while leaves swing; bleed masks cover spill */
+.entrance-shell--scene-locked.entrance-shell--doors-live .entrance-stage-frame {
   overflow: visible;
 }
 
@@ -621,56 +618,32 @@ body:has(.entrance-shell) {
 }
 
 .entrance-door-leaf .entrance-layer {
-  /* Soft wood edge so alpha fringe does not flash corridor light */
-  filter: drop-shadow(0 0 0.5px rgb(30 18 12 / 0.85));
+  /* Warm edge hold — avoid charcoal outline that reads as a hinge seam */
+  filter: drop-shadow(0 0 0.4px rgb(72 48 32 / 0.45));
 }
 
 .entrance-door-backplane {
   position: absolute;
   inset: 0;
   pointer-events: none;
+  /* Match mid-teak so edge-on leaves do not flash a charcoal hinge strip */
   background:
-    linear-gradient(180deg, #4a2e1c 0%, #2e1a12 48%, #24140e 100%);
+    linear-gradient(180deg, #6a4530 0%, #4e3224 48%, #3d281c 100%);
 }
 
-.entrance-hinge-seal {
-  position: absolute;
-  width: 1.65%;
-  min-width: 4px;
-  pointer-events: none;
-  background:
-    linear-gradient(
-      180deg,
-      rgb(62 44 32 / 0.96) 0%,
-      rgb(48 34 24 / 0.98) 45%,
-      rgb(40 28 20 / 0.94) 100%
-    );
-  box-shadow: 0 0 6px rgb(20 12 8 / 0.4);
+/* During live swing, soften side vignettes so pillar hinges stay stone-lit */
+.entrance-shell--doors-live .entrance-bleed-mask--left,
+.entrance-shell--doors-live .entrance-bleed-mask--right {
+  width: clamp(0.65rem, 2.2vw, 1.35rem);
+  background: linear-gradient(
+    90deg,
+    rgb(18 9 12 / 0.42) 0%,
+    rgb(18 9 12 / 0.12) 55%,
+    transparent 100%
+  );
 }
 
-.entrance-hinge-seal--left {
-  border-radius: 1px 0 0 1px;
-}
-
-.entrance-hinge-seal--right {
-  border-radius: 0 1px 1px 0;
-}
-
-.entrance-threshold-seal {
-  position: absolute;
-  height: 2.4%;
-  min-height: 8px;
-  pointer-events: none;
-  background:
-    linear-gradient(
-      180deg,
-      rgb(48 32 24 / 0.55) 0%,
-      rgb(36 24 18 / 0.82) 55%,
-      rgb(28 18 14 / 0.7) 100%
-    );
-  filter: blur(0.4px);
-}
-
+/* Side vignette only — warm shell match, never across doorway threshold */
 .entrance-bleed-mask {
   position: absolute;
   pointer-events: none;
@@ -681,11 +654,11 @@ body:has(.entrance-shell) {
 .entrance-bleed-mask--right {
   top: 0;
   bottom: 0;
-  width: clamp(1.25rem, 4.5vw, 2.75rem);
+  width: clamp(1rem, 3.5vw, 2.25rem);
   background: linear-gradient(
     90deg,
-    rgb(18 9 12 / 0.92) 0%,
-    rgb(18 9 12 / 0.45) 55%,
+    rgb(18 9 12 / 0.78) 0%,
+    rgb(18 9 12 / 0.28) 60%,
     transparent 100%
   );
 }
@@ -699,46 +672,166 @@ body:has(.entrance-shell) {
   transform: scaleX(-1);
 }
 
+/* Soft outer-edge fade — disabled across doorway during live swing/dolly */
 .entrance-bleed-mask--bottom {
   left: 0;
   right: 0;
   bottom: 0;
-  height: clamp(2.5rem, 9vh, 5.5rem);
+  height: clamp(1rem, 3.5vh, 2rem);
   background: linear-gradient(
     180deg,
     transparent 0%,
-    rgb(18 9 12 / 0.35) 45%,
-    rgb(18 9 12 / 0.78) 100%
+    rgb(18 9 12 / 0.12) 80%,
+    rgb(18 9 12 / 0.28) 100%
   );
 }
 
-/* Soften threshold seam while leaves swing */
-.entrance-shell--doors-live .entrance-camera::after {
-  content: "";
-  position: absolute;
-  left: 24%;
-  right: 24%;
-  bottom: 18%;
-  height: 4.5%;
-  pointer-events: none;
-  z-index: 5;
-  background: linear-gradient(
-    180deg,
-    transparent 0%,
-    rgb(30 18 14 / 0.35) 55%,
-    rgb(30 18 14 / 0.55) 100%
-  );
-  filter: blur(1.5px);
-}
-
+.entrance-shell--doors-live .entrance-bleed-mask--bottom,
 .entrance-shell--camera-enter .entrance-bleed-mask--bottom {
-  height: clamp(3.25rem, 11vh, 6.5rem);
-  background: linear-gradient(
+  opacity: 0;
+  visibility: hidden;
+}
+
+/*
+ * Soften the frame sill junction during live open/dolly only.
+ * The architecture-frame plate carries a hard dark aperture cut that
+ * reads as an artificial threshold bar once the leaves clear the opening.
+ * Closed state keeps the full frame (no mask).
+ */
+.entrance-shell--doors-live .entrance-door-frame {
+  -webkit-mask-image: linear-gradient(
     180deg,
-    transparent 0%,
-    rgb(18 9 12 / 0.45) 40%,
-    rgb(18 9 12 / 0.88) 100%
+    #000 0%,
+    #000 71%,
+    rgb(0 0 0 / 0.55) 76%,
+    rgb(0 0 0 / 0.2) 79.5%,
+    rgb(0 0 0 / 0.55) 83%,
+    #000 88%,
+    #000 100%
   );
+  mask-image: linear-gradient(
+    180deg,
+    #000 0%,
+    #000 71%,
+    rgb(0 0 0 / 0.55) 76%,
+    rgb(0 0 0 / 0.2) 79.5%,
+    rgb(0 0 0 / 0.55) 83%,
+    #000 88%,
+    #000 100%
+  );
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+/* —— Opened-corridor ceremonial enrichment (behind doors; aperture-masked) —— */
+.corridor-enhance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.corridor-enhance--active {
+  opacity: 1;
+}
+
+.corridor-enhance--reduced {
+  transition: none;
+}
+
+.corridor-enhance-mandap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.corridor-enhance-mandap-light {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      ellipse 28% 22% at 50% 36%,
+      rgb(255 214 150 / 0.42) 0%,
+      rgb(255 190 110 / 0.14) 45%,
+      transparent 72%
+    );
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.corridor-enhance-haze {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      ellipse 55% 40% at 50% 42%,
+      rgb(255 236 210 / 0.12) 0%,
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      transparent 30%,
+      rgb(40 24 16 / 0.08) 78%,
+      transparent 92%
+    );
+  pointer-events: none;
+}
+
+.corridor-enhance-toran {
+  position: absolute;
+  left: 50%;
+  top: 31%;
+  width: 22%;
+  max-width: 7.5rem;
+  transform: translate(-50%, -40%);
+  opacity: 0.55;
+  filter: saturate(1.05) brightness(1.05);
+  pointer-events: none;
+}
+
+.corridor-enhance-deepam {
+  position: absolute;
+  height: auto;
+  filter:
+    drop-shadow(0 4px 10px rgb(20 10 6 / 0.35))
+    drop-shadow(0 0 6px rgb(255 170 80 / 0.22));
+  pointer-events: none;
+}
+
+.corridor-enhance-muggu {
+  position: absolute;
+  transform: translate(-50%, -40%) perspective(520px) rotateX(64deg);
+  transform-origin: 50% 50%;
+  opacity: 0.78;
+  filter: drop-shadow(0 1px 1px rgb(20 12 8 / 0.18));
+  pointer-events: none;
+}
+
+.corridor-enhance-muggu-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.corridor-enhance-floor-petal {
+  position: absolute;
+  height: auto;
+  filter: drop-shadow(0 1px 2px rgb(20 10 6 / 0.25));
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .corridor-enhance {
+    transition: none;
+  }
 }
 
 /* Identical fit/position on every registered plate keeps closed composite aligned. */
@@ -874,9 +967,10 @@ body:has(.entrance-shell) {
 /* —— Phase 05 Divine Blessings —— */
 /* Warm dark surround matches Phase 04 entrance continuity on desktop. */
 .blessings-shell {
+  /* Warm floor continuation — avoids hard chocolate footer seam */
   background:
     radial-gradient(ellipse at 50% 28%, rgb(195 160 100 / 0.1), transparent 55%),
-    linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
+    linear-gradient(180deg, #2a1518 0%, #241814 50%, #3a2a20 100%);
 }
 
 .blessings-ambiance {
@@ -898,9 +992,8 @@ body:has(.entrance-shell) {
   margin-inline: auto;
   width: 100%;
   min-height: 100dvh;
-  /* Continue warm stone into shell — avoid taupe strip under stage */
-  background:
-    linear-gradient(180deg, transparent 70%, rgb(36 20 16 / 0.55) 100%);
+  /* No hard chocolate footer strip — photo carries into controls */
+  background: transparent;
 }
 
 @media (min-width: 1024px) {
@@ -917,7 +1010,7 @@ body:has(.entrance-shell) {
 }
 
 .blessings-readability {
-  /* Soft architectural shading — no hard ivory/taupe floor band */
+  /* Soft niches + warm floor falloff — no hard chocolate footer band */
   background:
     radial-gradient(
       ellipse 62% 48% at 50% 38%,
@@ -926,66 +1019,81 @@ body:has(.entrance-shell) {
       transparent 76%
     ),
     radial-gradient(
-      ellipse 90% 42% at 50% 92%,
-      rgb(32 16 14 / 0.58) 0%,
-      rgb(32 16 14 / 0.28) 40%,
-      transparent 74%
-    ),
-    linear-gradient(
-      180deg,
-      transparent 0%,
-      transparent 72%,
-      rgb(36 20 16 / 0.2) 90%,
-      rgb(28 14 12 / 0.38) 100%
+      ellipse 92% 42% at 50% 92%,
+      rgb(52 34 26 / 0.42) 0%,
+      rgb(52 34 26 / 0.16) 55%,
+      transparent 82%
     );
 }
 
 .blessings-lower-shade {
   position: relative;
   isolation: isolate;
+  margin-bottom: 0.55rem;
 }
 
 .blessings-lower-shade::before {
   content: "";
   position: absolute;
-  inset: -1.65rem -2rem -2.1rem;
+  inset: -1.6rem -1.8rem -1.9rem;
   z-index: -1;
   pointer-events: none;
-  border-radius: 48% / 36%;
+  border-radius: 50% / 42%;
   background:
     radial-gradient(
-      ellipse 82% 78% at 50% 48%,
-      rgb(22 10 8 / 0.82) 0%,
-      rgb(22 10 8 / 0.55) 38%,
-      rgb(22 10 8 / 0.22) 68%,
-      transparent 90%
+      ellipse 88% 78% at 50% 46%,
+      rgb(36 22 16 / 0.72) 0%,
+      rgb(42 28 20 / 0.42) 48%,
+      rgb(52 36 26 / 0.14) 74%,
+      transparent 92%
     );
 }
 
 .blessings-lower-shade .blessings-wedding-te {
-  color: #f7ebd5;
+  color: #fff6e4;
   text-shadow:
-    0 1px 2px rgb(12 6 4 / 0.75),
-    0 0 16px rgb(12 6 4 / 0.45);
+    0 1px 3px rgb(8 4 2 / 0.85),
+    0 0 18px rgb(8 4 2 / 0.55);
 }
 
 .blessings-lower-shade .blessings-ancestral,
 .blessings-lower-shade .blessings-ancestral-en {
-  color: #f3e6cc;
-  font-weight: 500;
+  color: #fffaf0;
+  font-weight: 700;
   text-shadow:
-    0 1px 3px rgb(12 6 4 / 0.8),
-    0 0 12px rgb(12 6 4 / 0.5);
+    0 1px 5px rgb(8 4 2 / 0.95),
+    0 0 18px rgb(8 4 2 / 0.7),
+    0 0 2px rgb(8 4 2 / 0.85);
+}
+
+.blessings-controls {
+  position: relative;
+  padding-top: 0.2rem;
+}
+
+.blessings-controls::before {
+  content: "";
+  position: absolute;
+  inset: -1.25rem -2.5rem -1.5rem;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      rgb(48 32 24 / 0.22) 35%,
+      rgb(52 36 28 / 0.4) 100%
+    );
 }
 
 .blessings-scroll-cue {
-  color: color-mix(in srgb, var(--color-champagne) 70%, var(--color-antique-gold)) !important;
-  text-shadow: 0 1px 3px rgb(20 10 8 / 0.45);
+  color: color-mix(in srgb, var(--color-champagne) 78%, var(--color-antique-gold)) !important;
+  text-shadow: 0 1px 4px rgb(12 6 4 / 0.55);
 }
 
 .blessings-replay {
-  color: color-mix(in srgb, var(--color-silk-ivory) 78%, var(--color-champagne)) !important;
-  text-shadow: 0 1px 2px rgb(20 10 8 / 0.4);
+  color: color-mix(in srgb, var(--color-silk-ivory) 88%, var(--color-champagne)) !important;
+  text-shadow: 0 1px 3px rgb(12 6 4 / 0.5);
 }
 
 .blessings-ganesha img {
@@ -1218,64 +1326,35 @@ body:has(.entrance-shell) {
 }
 
 .sacred-readability {
-  /* Gentle warm falloff only — keep mandap saturated */
+  /* Breath of light only — no rectangular niches / plinths */
   background:
     radial-gradient(
-      ellipse 72% 18% at 50% 10%,
-      rgb(236 210 170 / 0.28) 0%,
-      transparent 75%
+      ellipse 58% 11% at 50% 7%,
+      rgb(255 236 200 / 0.22) 0%,
+      transparent 72%
     ),
     radial-gradient(
-      ellipse 76% 20% at 50% 92%,
-      rgb(40 24 18 / 0.22) 0%,
-      transparent 72%
+      ellipse 62% 12% at 50% 91%,
+      rgb(40 24 16 / 0.18) 0%,
+      transparent 75%
     );
 }
 
 /**
- * Carved sandstone lintel band — fully opaque stone + grain.
- * Soft vertical feather only at far edges (no frosted glass).
+ * Architectural inscription — no panel chrome.
+ * Readability from soft photo vignette + ink halo, not a floating band.
  */
 .sacred-inscription {
   position: relative;
   margin-inline: auto;
-  max-width: 21.5rem;
-  padding: 1rem 1.4rem 1.05rem;
-  color: #3d261c;
-  background:
-    repeating-linear-gradient(
-      122deg,
-      rgb(120 80 40 / 0.08) 0 1px,
-      transparent 1px 6px
-    ),
-    linear-gradient(
-      180deg,
-      #e8d6b4 0%,
-      #dfc79a 48%,
-      #d4b888 100%
-    );
-  border-top: 1px solid color-mix(in srgb, #8a6528 55%, transparent);
-  border-bottom: 1px solid color-mix(in srgb, #6b4a1e 40%, transparent);
-  border-left: none;
-  border-right: none;
+  max-width: 22rem;
+  padding: 0.15rem 0.35rem;
+  background: none;
+  border: none;
   border-radius: 0;
-  box-shadow:
-    inset 0 1px 0 rgb(255 245 220 / 0.28),
-    inset 0 -8px 16px rgb(70 42 20 / 0.14);
-  -webkit-mask-image: linear-gradient(
-    90deg,
-    transparent 0%,
-    #000 10%,
-    #000 90%,
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    90deg,
-    transparent 0%,
-    #000 10%,
-    #000 90%,
-    transparent 100%
-  );
+  box-shadow: none;
+  -webkit-mask-image: none;
+  mask-image: none;
 }
 
 .sacred-inscription::before {
@@ -1287,22 +1366,23 @@ body:has(.entrance-shell) {
   position: relative;
   z-index: 1;
   color: #591c26;
+  /* Tight glyph halo — avoids rectangular glow plate */
+  text-shadow:
+    0 0 1px rgb(255 248 235 / 0.95),
+    0 0 8px rgb(255 236 200 / 0.65),
+    0 1px 2px rgb(255 242 214 / 0.55);
 }
 
 .sacred-inscription--footer {
-  padding-block: 0.95rem 1.05rem;
-  background:
-    repeating-linear-gradient(
-      122deg,
-      rgb(120 80 40 / 0.07) 0 1px,
-      transparent 1px 6px
-    ),
-    linear-gradient(
-      180deg,
-      #e6d3ae 0%,
-      #dcc496 55%,
-      #d0b484 100%
-    );
+  padding-block: 0.2rem 0.3rem;
+}
+
+.sacred-inscription--footer p {
+  color: #3a2218;
+  text-shadow:
+    0 0 1px rgb(255 242 214 / 0.9),
+    0 0 10px rgb(255 230 190 / 0.55),
+    0 1px 2px rgb(24 12 8 / 0.35);
 }
 
 .family-content {

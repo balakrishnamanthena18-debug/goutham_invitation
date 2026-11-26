@@ -151,8 +151,8 @@ export const entranceEffectsConfig = {
   flameAnchors,
   illumination: {
     preparingWarmth: 0.08,
-    openingInterior: 0.14,
-    enteredCalm: 0.06,
+    openingInterior: 0.22,
+    enteredCalm: 0.1,
   },
   dust: {
     minSizePx: 1,
@@ -211,10 +211,17 @@ export function effectsActiveForPhase(phase: EntrancePhase): {
         illumination: "preparing",
       };
     case "opening":
+      return {
+        ambientPetals: false,
+        shower: false,
+        dust: false,
+        flames: true,
+        illumination: "opening",
+      };
     case "revealed":
       return {
-        // Keep doorway diagnosis clear — no dust/petals masking architecture
-        ambientPetals: false,
+        /* Restrained airborne petals once the corridor is fully open */
+        ambientPetals: true,
         shower: false,
         dust: false,
         flames: true,
@@ -222,7 +229,7 @@ export function effectsActiveForPhase(phase: EntrancePhase): {
       };
     case "entering":
       return {
-        ambientPetals: false,
+        ambientPetals: true,
         shower: false,
         dust: false,
         flames: true,

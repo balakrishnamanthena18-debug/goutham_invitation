@@ -128,6 +128,8 @@ export function GrandEntrance({
       <div className="entrance-stage-frame">
         <EntranceScene
           bindRefs={bindRefs}
+          phase={phase}
+          reducedMotion={reduce}
           atmosphere={
             <EntranceAtmosphere phase={phase} reducedMotion={reduce} />
           }

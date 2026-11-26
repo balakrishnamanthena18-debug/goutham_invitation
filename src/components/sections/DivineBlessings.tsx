@@ -122,7 +122,7 @@ export function DivineBlessings({
                 <WeddingAnnouncement active={active} delay={2.5} />
               </div>
 
-              <div className="mt-auto flex flex-col items-center gap-3 pt-5 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+              <div className="blessings-controls mt-auto flex flex-col items-center gap-3 pt-3 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
                 <motion.div
                   initial={{ opacity: 0 }}
                   animate={active ? { opacity: 1 } : { opacity: 0 }}

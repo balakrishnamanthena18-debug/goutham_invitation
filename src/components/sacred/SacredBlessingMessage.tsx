@@ -12,7 +12,7 @@ export function SacredBlessingMessage() {
         <div className="sacred-inscription sacred-inscription--footer">
           <p
             className="text-[clamp(0.98rem,3.4vw,1.15rem)] leading-relaxed"
-            style={{ fontFamily: "var(--font-display)", color: "#3d261c", fontWeight: 500 }}
+            style={{ fontFamily: "var(--font-display)", fontWeight: 500 }}
           >
             With divine blessings, we begin our sacred journey.
           </p>

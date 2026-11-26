@@ -391,7 +391,7 @@ export function useEntranceSequence(
         scale: camera.scale,
         yPercent: camera.yPercent,
         duration: t.cameraEnter,
-        ease: "power1.inOut",
+        ease: "power2.inOut",
         force3D: true,
       },
       "enter",
