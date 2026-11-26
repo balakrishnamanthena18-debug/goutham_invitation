@@ -1,0 +1,29 @@
+[
+  {
+    "living": true,
+    "clouds": 4,
+    "mountains": true,
+    "title": "A Sacred Invitation",
+    "plateTop": 0,
+    "plateH": 844
+  },
+  {
+    "muggu": true
+  },
+  {
+    "introGone": true,
+    "scrollLocked": false
+  },
+  {
+    "name": "01-screen1-readable.png",
+    "avg": 98
+  },
+  {
+    "name": "02-muggu-ceremony.png",
+    "avg": 121
+  },
+  {
+    "name": "03-screen2-settled.png",
+    "avg": 119
+  }
+]

@@ -2,16 +2,13 @@
 
 ## Current status
 
-**Grand living temple entrance ready for visual approval (opening only).**  
-Independent living overlays + door/camera/handoff into Illustrated V2C Ganesha.
+**Open flow corrected + Screen 1 redesign** (awaiting visual approval).
 
-Evidence: `docs/diagnostics/grand-entrance-v1/`  
-Recording: `docs/diagnostics/grand-entrance-v1/video/full-entrance-390.webm`
+- Screen 1: no dark glass card; temple is hero; copy sits in lower band with soft floor gradient
+- Open Invitation → Screen 1 vanishes → full-screen muggu alone → Screen 2 (Sacred Ganesha)
+- Checks: lint ✅ typecheck ✅ build ✅
+- Evidence: `docs/diagnostics/illustrated-intro-v1/vanish-muggu/`
 
-Couple Reveal character art approved earlier; **live Couple design still NOT final-approved.**
+Preview: http://localhost:3000
 
-Checkpoints preserved: `7950a4a` · `e28c4f1` · `82820b0` · `259b1ab` · `a18a632` (pre–grand entrance)
-
-### Checks
-
-- lint ✅ · typecheck ✅ · build ✅ · grand entrance QA ✅ (production)
+Couple Reveal live design is still **not** final-approved.

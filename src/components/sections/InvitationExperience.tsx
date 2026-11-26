@@ -1,10 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { CinematicHandoff } from "@/components/entrance/CinematicHandoff";
+import gsap from "gsap";
+import { IllustratedSacredIntro } from "@/components/intro/IllustratedSacredIntro";
 import { RoyalV2Journey } from "@/components/royal-v2/RoyalV2Journey";
-import { GrandEntrance } from "@/components/sections/GrandEntrance";
-import { entranceAnimation } from "@/config/entrance-animation";
+import { illustratedIntroConfig } from "@/config/illustrated-intro";
 import { royalV2Config, royalV2Assets } from "@/config/royal-v2";
 import type { EntrancePhase } from "@/config/entrance-animation";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
@@ -41,135 +41,252 @@ function jumpToSacredInstant() {
 }
 
 function lockDocumentScroll() {
+  document.documentElement.classList.add("invitation-scroll-locked");
+  document.body.classList.add("invitation-scroll-locked");
   document.documentElement.style.overflow = "hidden";
   document.body.style.overflow = "hidden";
 }
 
 function unlockDocumentScroll() {
+  document.documentElement.classList.remove("invitation-scroll-locked");
+  document.body.classList.remove("invitation-scroll-locked");
   document.documentElement.style.overflow = "";
   document.body.style.overflow = "";
 }
 
 /**
- * Root invitation: fixed cinematic entrance → door open → handoff → Royal V2 journey.
- * Downstream sections stay unmounted until the entrance sequence finishes.
+ * Screen 1 is a fixed full-viewport gate.
+ * Open Invitation mounts Sacred underneath, dissolves through a warm veil,
+ * then unmounts intro — no double-image ghosting, no scroll peek.
  */
 export function InvitationExperience() {
   const reduce = useSafeReducedMotion();
-  const [sceneLocked, setSceneLocked] = useState(true);
+  const [introActive, setIntroActive] = useState(true);
   const [downstreamReady, setDownstreamReady] = useState(false);
-  const [handoffActive, setHandoffActive] = useState(false);
+  const [dissolving, setDissolving] = useState(false);
   const preloadedRef = useRef(false);
   const downstreamPreloadRef = useRef(false);
   const replayRef = useRef<(() => void) | null>(null);
-  const handoffStartedRef = useRef(false);
+  const crossfadeStartedRef = useRef(false);
+  const introGateRef = useRef<HTMLDivElement>(null);
+  const veilRef = useRef<HTMLDivElement>(null);
+  const fadeTweenRef = useRef<gsap.core.Timeline | gsap.core.Tween | null>(
+    null,
+  );
 
   useEffect(() => {
     lockDocumentScroll();
-    return () => unlockDocumentScroll();
+    preloadRoyalArt();
+    return () => {
+      fadeTweenRef.current?.kill();
+      unlockDocumentScroll();
+    };
   }, []);
 
-  const onPhaseChange = useCallback((phase: EntrancePhase) => {
-    if (phase === "preparing" || phase === "opening") {
-      lockDocumentScroll();
-      if (!preloadedRef.current) {
-        preloadedRef.current = true;
-        preloadRoyalArt();
-      }
-    }
+  useEffect(() => {
+    if (!introActive) return;
 
-    if (phase === "entered") {
-      if (!downstreamPreloadRef.current) {
-        downstreamPreloadRef.current = true;
-        preloadRoyalDownstream();
-      }
-      if (!handoffStartedRef.current) {
-        handoffStartedRef.current = true;
-        setHandoffActive(true);
-      }
-    }
+    lockDocumentScroll();
+    window.scrollTo({ top: 0, behavior: "auto" });
 
-    if (phase === "closed") {
-      handoffStartedRef.current = false;
-      setHandoffActive(false);
-      setDownstreamReady(false);
-      setSceneLocked(true);
-      lockDocumentScroll();
-      window.scrollTo({ top: 0, behavior: "auto" });
-    }
+    const block = (event: Event) => {
+      event.preventDefault();
+    };
+    const blockKey = (event: KeyboardEvent) => {
+      const keys = [
+        "ArrowDown",
+        "ArrowUp",
+        "PageDown",
+        "PageUp",
+        "Home",
+        "End",
+        " ",
+      ];
+      if (keys.includes(event.key)) event.preventDefault();
+    };
+
+    document.addEventListener("wheel", block, { passive: false });
+    document.addEventListener("touchmove", block, { passive: false });
+    document.addEventListener("keydown", blockKey, { passive: false });
+
+    return () => {
+      document.removeEventListener("wheel", block);
+      document.removeEventListener("touchmove", block);
+      document.removeEventListener("keydown", blockKey);
+    };
+  }, [introActive]);
+
+  const finishCrossfade = useCallback(() => {
+    setDissolving(false);
+    setIntroActive(false);
+    unlockDocumentScroll();
+    window.requestAnimationFrame(() => jumpToSacredInstant());
   }, []);
 
-  const onComplete = useCallback(() => {
+  const beginCrossfade = useCallback(() => {
+    if (crossfadeStartedRef.current) return;
+    crossfadeStartedRef.current = true;
+
     if (!downstreamPreloadRef.current) {
       downstreamPreloadRef.current = true;
       preloadRoyalDownstream();
     }
-    if (!handoffStartedRef.current) {
-      handoffStartedRef.current = true;
-      setHandoffActive(true);
-    }
-  }, []);
 
-  const onHandoffCovered = useCallback(() => {
     setDownstreamReady(true);
-    window.requestAnimationFrame(() => {
-      jumpToSacredInstant();
-      window.requestAnimationFrame(() => jumpToSacredInstant());
-    });
+    setDissolving(true);
   }, []);
 
-  const onHandoffFinished = useCallback(() => {
-    setHandoffActive(false);
-    setSceneLocked(false);
-    unlockDocumentScroll();
-    window.requestAnimationFrame(() => jumpToSacredInstant());
-  }, []);
+  /** Run dissolve only after Sacred + veil are committed to the DOM. */
+  useEffect(() => {
+    if (!dissolving || !downstreamReady) return;
+
+    const gate = introGateRef.current;
+    const veil = veilRef.current;
+    const total = reduce
+      ? illustratedIntroConfig.timing.crossfade * 0.42
+      : illustratedIntroConfig.timing.crossfade;
+    const cover = total * 0.38;
+    const reveal = total * 0.62;
+
+    jumpToSacredInstant();
+    const raf = window.requestAnimationFrame(() => {
+      jumpToSacredInstant();
+
+      if (!gate) {
+        finishCrossfade();
+        return;
+      }
+
+      fadeTweenRef.current?.kill();
+
+      if (!veil) {
+        fadeTweenRef.current = gsap.to(gate, {
+          opacity: 0,
+          duration: total,
+          ease: "power2.inOut",
+          onComplete: finishCrossfade,
+        });
+        return;
+      }
+
+      gsap.set(veil, { opacity: 0 });
+      gsap.set(gate, { opacity: 1 });
+
+      /**
+       * Warm dissolve: veil covers → hide intro under veil → unveil Sacred.
+       * Avoids muddy double-image of temple + Ganesha at once.
+       */
+      fadeTweenRef.current = gsap
+        .timeline({ onComplete: finishCrossfade })
+        .to(veil, {
+          opacity: 1,
+          duration: cover,
+          ease: "power2.inOut",
+        })
+        .set(gate, { opacity: 0 })
+        .to(veil, {
+          opacity: 0,
+          duration: reveal,
+          ease: "power2.out",
+        });
+    });
+
+    return () => {
+      window.cancelAnimationFrame(raf);
+    };
+  }, [dissolving, downstreamReady, finishCrossfade, reduce]);
+
+  const onPhaseChange = useCallback(
+    (phase: EntrancePhase) => {
+      if (phase === "preparing" || phase === "opening" || phase === "entering") {
+        lockDocumentScroll();
+        if (!preloadedRef.current) {
+          preloadedRef.current = true;
+          preloadRoyalArt();
+        }
+      }
+
+      if (phase === "entered") {
+        beginCrossfade();
+      }
+
+      if (phase === "closed") {
+        fadeTweenRef.current?.kill();
+        crossfadeStartedRef.current = false;
+        setDissolving(false);
+        setDownstreamReady(false);
+        setIntroActive(true);
+        if (introGateRef.current) {
+          gsap.set(introGateRef.current, { opacity: 1 });
+        }
+        lockDocumentScroll();
+        window.scrollTo({ top: 0, behavior: "auto" });
+      }
+    },
+    [beginCrossfade],
+  );
+
+  const onComplete = useCallback(() => {
+    beginCrossfade();
+  }, [beginCrossfade]);
 
   const onReplayReady = useCallback((fn: () => void) => {
     replayRef.current = fn;
   }, []);
 
   const handleReplayEntrance = useCallback(() => {
+    fadeTweenRef.current?.kill();
     lockDocumentScroll();
-    setSceneLocked(true);
+    setIntroActive(true);
     setDownstreamReady(false);
-    setHandoffActive(false);
-    handoffStartedRef.current = false;
+    setDissolving(false);
+    crossfadeStartedRef.current = false;
     window.scrollTo({ top: 0, behavior: "auto" });
-    replayRef.current?.();
+    window.requestAnimationFrame(() => {
+      if (introGateRef.current) {
+        gsap.set(introGateRef.current, { opacity: 1 });
+      }
+      replayRef.current?.();
+    });
   }, []);
-
-  const handoffMs = reduce
-    ? entranceAnimation.handoffReducedMs + 220
-    : entranceAnimation.handoffDurationMs + 380;
 
   return (
     <div
       className="invitation-experience"
-      data-scene-locked={sceneLocked ? "true" : "false"}
+      data-scene-locked={introActive ? "true" : "false"}
       data-downstream={downstreamReady ? "ready" : "gated"}
       data-royal-v2="phase-d"
       data-illustrated-v2="stage-b"
+      data-entrance-mode="illustrated-grand"
+      data-handoff="warm-dissolve"
     >
-      {sceneLocked ? (
+      {introActive && !downstreamReady ? (
         <div className="entrance-scene-spacer" aria-hidden />
       ) : null}
 
-      <GrandEntrance
-        showTemporaryWelcome={false}
-        onComplete={onComplete}
-        onPhaseChange={onPhaseChange}
-        onReplayReady={onReplayReady}
-        sceneLocked={sceneLocked}
-      />
+      {introActive ? (
+        <div
+          ref={introGateRef}
+          className="intro-crossfade-gate"
+          data-intro-gate="true"
+        >
+          <IllustratedSacredIntro
+            onComplete={onComplete}
+            onPhaseChange={onPhaseChange}
+            onReplayReady={onReplayReady}
+            sceneLocked
+          />
+        </div>
+      ) : null}
 
-      <CinematicHandoff
-        active={handoffActive}
-        reducedMotion={reduce}
-        durationMs={handoffMs}
-        onCovered={onHandoffCovered}
-        onFinished={onHandoffFinished}
-      />
+      {dissolving ? (
+        <div
+          ref={veilRef}
+          className="intro-dissolve-veil"
+          data-intro-veil="true"
+          aria-hidden
+        />
+      ) : null}
 
       {downstreamReady ? (
         <div className="invitation-downstream">

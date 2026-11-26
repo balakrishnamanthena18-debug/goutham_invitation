@@ -5,12 +5,7 @@ import { useEffect, useRef } from "react";
 import { royalV2Assets } from "@/config/royal-v2";
 
 /**
- * Fixed-viewport scene dissolve from photoreal temple entrance → Illustrated V2C Sacred Ganesha.
- * Warm ivory/gold wash bridges the style shift so the handoff feels intentional.
- *
- * Uses GSAP-free CSS via the `animation` shorthand (inline) so global
- * reduced-motion resets cannot strip `animation-name` from class rules.
- * Timers drive lifecycle callbacks reliably even if animationend is missed.
+ * Warm dissolve from grand temple arrival (Screen 1) → Sacred Ganesha (Screen 2).
  */
 export function CinematicHandoff({
   active,
@@ -21,17 +16,14 @@ export function CinematicHandoff({
 }: {
   active: boolean;
   reducedMotion: boolean | null;
-  /** Full dissolve cycle duration (in → hold → out). */
   durationMs?: number;
-  /** Fired when overlay fully covers the viewport (safe to jump scroll). */
   onCovered?: () => void;
-  /** Fired when overlay has dissolved away. */
   onFinished?: () => void;
 }) {
   const coveredRef = useRef(false);
   const finishedRef = useRef(false);
   const reduce = Boolean(reducedMotion);
-  const cycleMs = durationMs ?? (reduce ? 520 : 1100);
+  const cycleMs = durationMs ?? (reduce ? 280 : 720);
   const sacredSrc = royalV2Assets.sacred;
 
   useEffect(() => {
@@ -44,8 +36,7 @@ export function CinematicHandoff({
     coveredRef.current = false;
     finishedRef.current = false;
 
-    /* Match cinematic-handoff-cycle peak opacity (~28%) */
-    const coverAt = Math.max(80, Math.round(cycleMs * 0.3));
+    const coverAt = Math.max(60, Math.round(cycleMs * 0.32));
     const coverTimer = window.setTimeout(() => {
       if (coveredRef.current) return;
       coveredRef.current = true;
@@ -56,7 +47,7 @@ export function CinematicHandoff({
       if (finishedRef.current) return;
       finishedRef.current = true;
       onFinished?.();
-    }, cycleMs + 40);
+    }, cycleMs + 30);
 
     return () => {
       window.clearTimeout(coverTimer);
@@ -68,7 +59,7 @@ export function CinematicHandoff({
 
   return (
     <div
-      className="cinematic-handoff cinematic-handoff--illustrated"
+      className="cinematic-handoff cinematic-handoff--illustrated cinematic-handoff--to-ganesha"
       style={{
         zIndex: 80,
         animation: `cinematic-handoff-cycle ${cycleMs}ms cubic-bezier(0.22, 1, 0.36, 1) forwards`,

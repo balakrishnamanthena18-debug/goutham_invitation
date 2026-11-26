@@ -1,0 +1,34 @@
+[
+  {
+    "plateTop": 0,
+    "plateH": 844,
+    "living": true
+  },
+  {
+    "mid": {
+      "veilOpacity": 0.032,
+      "gateOpacity": 0,
+      "sacred": true
+    }
+  },
+  {
+    "introGone": true,
+    "scrollLocked": false
+  },
+  {
+    "name": "01-screen1-living.png",
+    "avg": 121
+  },
+  {
+    "name": "02-camera-push.png",
+    "avg": 127
+  },
+  {
+    "name": "03-crossfade-mid.png",
+    "avg": 54
+  },
+  {
+    "name": "04-screen2-settled.png",
+    "avg": 119
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "capturedAt": "2026-11-26T16:05:44.448Z",
+  "living": {
+    "living": true,
+    "overlays": 9,
+    "petals": 10,
+    "muggu": true,
+    "mode": "temple-courtyard"
+  },
+  "frames": [
+    "01-initial.png",
+    "02-ambient-2s.png",
+    "03-button-ready.png",
+    "04-journey-25.png",
+    "05-journey-50.png",
+    "06-journey-75.png",
+    "07-mandap-approach.png",
+    "08-illustrated-transition.png",
+    "09-sacred-ganesha.png"
+  ],
+  "journey": [
+    "04-journey-25.png",
+    "05-journey-50.png",
+    "06-journey-75.png",
+    "07-mandap-approach.png",
+    "08-illustrated-transition.png",
+    "09-sacred-ganesha.png"
+  ],
+  "viewports": [
+    "closed-320x568.png",
+    "closed-375x667.png",
+    "closed-390x844.png",
+    "closed-430x932.png",
+    "closed-768x1024.png",
+    "closed-1440x900.png"
+  ],
+  "video": "video/full-courtyard-entrance-390.webm",
+  "errors": [],
+  "finalPhase": "entered",
+  "courtyardPhase": "entered"
+}

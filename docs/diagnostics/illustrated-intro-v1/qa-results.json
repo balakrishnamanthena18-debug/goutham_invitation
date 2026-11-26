@@ -1,0 +1,14 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "capturedAt": "2026-11-26T16:21:39.909Z",
+  "mode": "illustrated-sacred",
+  "frames": [
+    "01-intro-idle.png",
+    "02-intro-ambient.png",
+    "03-opening.png",
+    "04-sacred-arrival.png"
+  ],
+  "video": "video/illustrated-intro-390.webm",
+  "errors": [],
+  "finalPhase": "entered"
+}

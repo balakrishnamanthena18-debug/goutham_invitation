@@ -1,0 +1,14 @@
+[
+  {
+    "hasCardBg": false,
+    "scene": "visible"
+  },
+  {
+    "scene": "vanished",
+    "plateGone": true,
+    "muggu": true
+  },
+  {
+    "introGone": true
+  }
+]
