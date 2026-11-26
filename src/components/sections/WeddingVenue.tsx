@@ -14,7 +14,7 @@ import { VenueMuhurtham } from "@/components/venue/VenueMuhurtham";
 import { weddingVenueConfig } from "@/config/wedding-venue";
 
 export function WeddingVenue() {
-  const { sectionId, rsvpBoundaryId, assets, copy } = weddingVenueConfig;
+  const { sectionId, rsvpBoundaryId, assets } = weddingVenueConfig;
 
   return (
     <>
@@ -27,18 +27,20 @@ export function WeddingVenue() {
       >
         <div className="venue-ambiance" aria-hidden />
         <div className="venue-stage-frame relative mx-auto">
-          <div className="pointer-events-none absolute inset-0 opacity-[0.22]" aria-hidden>
-            <SceneBackground
-              assetId={assets.background}
-              preferredWidth={768}
-              objectFit="cover"
-              objectPosition="center center"
-              overlay="none"
-            />
+          <div className="pointer-events-none absolute inset-0" aria-hidden>
+            <div className="absolute inset-0 opacity-35">
+              <SceneBackground
+                assetId={assets.background}
+                preferredWidth={768}
+                objectFit="cover"
+                objectPosition="center top"
+                overlay="none"
+              />
+            </div>
             <div className="venue-stage-wash absolute inset-0" />
           </div>
 
-          <SafeAreaContainer className="venue-content relative z-[1] flex flex-col px-5 pb-16 pt-10">
+          <SafeAreaContainer className="venue-content relative z-[1] flex flex-col px-5 pb-12 pt-9">
             <VenueHeading />
             <VenueMuhurtham />
             <VenueAddress />
@@ -49,21 +51,11 @@ export function WeddingVenue() {
               <GoldDivider
                 variant="lotus"
                 tone="gold"
-                className="mx-auto mt-8 opacity-80"
+                className="mx-auto mt-7 opacity-80"
               />
             </FadeIn>
 
             <VenueHosts />
-
-            <p className="type-caption mx-auto mt-8 max-w-[20rem] text-center leading-relaxed text-[var(--color-muted-brown)]">
-              {copy.atmosphereNote}
-            </p>
-
-            {!copy.showRsvpNavigation ? (
-              <p className="type-caption mt-10 text-center tracking-[0.18em] text-[var(--color-muted-brown)] opacity-70">
-                {copy.rsvpCueEn}
-              </p>
-            ) : null}
           </SafeAreaContainer>
         </div>
       </CinematicSection>

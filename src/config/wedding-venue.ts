@@ -25,10 +25,8 @@ export const weddingVenueConfig = {
     googleCalendar: "Add to Google Calendar",
     googleCalendarNote: "All-day entry · Sumuhurtham listed in details",
     downloadIcs: "Download Calendar Event",
-    pinDisclaimer:
-      "Directions use the printed venue address. The exact map pin has not been independently verified.",
-    atmosphereNote:
-      "Decorative mandap atmosphere — not a photograph of P.M. Convention.",
+    pinDisclaimer: "Directions open from the printed venue address.",
+    atmosphereNote: "",
     hostsLabel: "Invited by",
     complimentsLabel: "With best compliments from",
     showRsvpNavigation: false,

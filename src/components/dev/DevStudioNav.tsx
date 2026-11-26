@@ -9,7 +9,8 @@ type Studio =
   | "family"
   | "sacred"
   | "rituals"
-  | "venue";
+  | "venue"
+  | "premium";
 
 export function DevStudioNav({ current }: { current: Studio }) {
   const linkClass = (active: boolean) =>
@@ -71,6 +72,12 @@ export function DevStudioNav({ current }: { current: Studio }) {
         className={linkClass(current === "venue")}
       >
         Venue Lab
+      </Link>
+      <Link
+        href="/dev/premium-redesign"
+        className={linkClass(current === "premium")}
+      >
+        Premium Redesign
       </Link>
       <Link
         href="/"

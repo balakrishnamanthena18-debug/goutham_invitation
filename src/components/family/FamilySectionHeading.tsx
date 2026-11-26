@@ -1,7 +1,6 @@
 "use client";
 
 import { FadeIn } from "@/components/animation/FadeIn";
-import { GoldDivider } from "@/components/shared/GoldDivider";
 import { TeluguText } from "@/components/shared/TeluguText";
 import { familyConfig } from "@/config/family";
 
@@ -11,39 +10,29 @@ export function FamilySectionHeading() {
   return (
     <header className="mx-auto max-w-md px-2 text-center">
       <FadeIn>
-        <p className="type-eyebrow tracking-[0.28em] text-[var(--color-dark-gold)]">
-          {copy.eyebrow}
-        </p>
-      </FadeIn>
-
-      <FadeIn delay={0.08}>
         <TeluguText
           as="p"
           variant="heading"
-          className="mt-3 text-[clamp(1.35rem,5vw,1.75rem)] text-[var(--color-royal-kumkum)]"
+          className="text-[clamp(1.35rem,4.8vw,1.7rem)] text-[var(--color-royal-kumkum)]"
         >
           {copy.teluguHeading}
         </TeluguText>
       </FadeIn>
 
-      <FadeIn delay={0.12}>
+      <FadeIn delay={0.06}>
         <h2
-          className="mt-3 whitespace-pre-line text-[clamp(1.85rem,6.5vw,2.55rem)] leading-tight text-[var(--color-royal-kumkum)]"
-          style={{ fontFamily: "var(--font-display)" }}
+          className="mt-2 text-[clamp(1.45rem,5vw,1.85rem)] leading-snug"
+          style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "#591c26" }}
         >
-          {copy.headline}
+          Two Families, One Sacred Bond
         </h2>
       </FadeIn>
 
-      <FadeIn delay={0.16}>
-        <p className="type-editorial mt-3 text-[var(--color-rosewood)]">
-          {copy.supporting}
-        </p>
-      </FadeIn>
-
-      <FadeIn delay={0.2}>
-        <GoldDivider variant="lotus" tone="gold" className="mx-auto mt-5 opacity-90" />
-      </FadeIn>
+      <div className="mx-auto mt-4 flex w-36 items-center gap-2" aria-hidden>
+        <span className="h-px flex-1 bg-[color-mix(in_srgb,#c5a064_55%,transparent)]" />
+        <span className="h-1.5 w-1.5 rounded-full bg-[#c5a064]" />
+        <span className="h-px flex-1 bg-[color-mix(in_srgb,#c5a064_55%,transparent)]" />
+      </div>
     </header>
   );
 }

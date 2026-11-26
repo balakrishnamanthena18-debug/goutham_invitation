@@ -1,44 +1,50 @@
 @import "tailwindcss";
 
-/* —— Brand palette —— */
+/* —— Brand palette — Royal Telugu Cinematic Heritage —— */
 :root {
-  --color-royal-kumkum: #651e2c;
-  --color-deep-burgundy: #3b101c;
-  --color-antique-gold: #c3a064;
-  --color-silk-ivory: #f5ebd6;
-  --color-champagne: #e8d6b5;
-  --color-rosewood: #492718;
-  --color-mango-green: #34452c;
-  --color-royal-plum: #24141f;
+  --color-royal-kumkum: #591c26;
+  --color-deep-burgundy: #3a141c;
+  --color-antique-gold: #c5a064;
+  --color-silk-ivory: #f7ebd5;
+  --color-champagne: #e4c68f;
+  --color-rosewood: #4b3022;
+  --color-mango-green: #4d5b35;
+  --color-royal-plum: #251510;
+  --color-deep-espresso: #251510;
 
-  --color-soft-ivory: #fcf7ee;
-  --color-dark-gold: #96713c;
-  --color-muted-brown: #795c3c;
-  --color-warm-sand: #d7c2a1;
-  --color-deep-charcoal: #211817;
-  --color-pale-gold: #e6d1a3;
+  --color-soft-ivory: #faf3e6;
+  --color-dark-gold: #8a6528;
+  --color-muted-brown: #4b3022;
+  --color-warm-sand: #e4c68f;
+  --color-deep-charcoal: #1a100c;
+  --color-pale-gold: #e4c68f;
 
   /* Semantic tokens */
-  --bg-page: var(--color-silk-ivory);
-  --bg-section-light: var(--color-soft-ivory);
+  --bg-page: var(--color-deep-espresso);
+  --bg-section-light: var(--color-silk-ivory);
   --bg-section-champagne: var(--color-champagne);
   --bg-section-dark: var(--color-deep-burgundy);
-  --bg-section-finale: var(--color-royal-plum);
+  --bg-section-finale: var(--color-deep-espresso);
 
   --text-primary: var(--color-rosewood);
-  --text-secondary: var(--color-muted-brown);
-  --text-muted: color-mix(in srgb, var(--color-rosewood) 62%, transparent);
+  --text-secondary: var(--color-rosewood);
+  --text-muted: color-mix(in srgb, var(--color-rosewood) 88%, #1a100c);
   --text-on-dark: var(--color-silk-ivory);
-  --text-on-dark-muted: color-mix(in srgb, var(--color-silk-ivory) 72%, transparent);
-  --text-accent-gold: var(--color-dark-gold);
+  --text-on-dark-muted: color-mix(in srgb, var(--color-champagne) 78%, var(--color-silk-ivory));
+  --text-accent-gold: var(--color-antique-gold);
+  --text-numeral-on-dark: var(--color-champagne);
 
   --ornament-gold: var(--color-antique-gold);
-  --border-decorative: color-mix(in srgb, var(--color-antique-gold) 55%, transparent);
+  --border-decorative: color-mix(in srgb, var(--color-antique-gold) 65%, transparent);
   --action-primary: var(--color-royal-kumkum);
-  --action-primary-hover: var(--color-deep-burgundy);
-  --focus-ring: var(--color-dark-gold);
+  --action-primary-hover: color-mix(in srgb, var(--color-royal-kumkum) 88%, black);
+  --focus-ring: var(--color-antique-gold);
   --state-success: #2f5d3a;
   --state-error: #8b2e2e;
+
+  /* Unified stage — one width contract across chapters */
+  --invitation-stage: min(100%, 26.5rem);
+  --invitation-stage-desktop: min(42rem, 92vw);
 
   /* Spacing */
   --space-1: 0.25rem;
@@ -55,15 +61,15 @@
   --space-24: 6rem;
 
   --pad-content: clamp(1rem, 4vw, 1.75rem);
-  --gap-section: clamp(3rem, 8vh, 6rem);
-  --gap-heading: clamp(0.75rem, 2vw, 1.25rem);
-  --gap-ornament: clamp(1rem, 3vw, 1.75rem);
-  --gap-form: 1rem;
-  --gap-button: 0.75rem;
+  --gap-section: clamp(2rem, 5vh, 3.5rem);
+  --gap-heading: clamp(0.5rem, 1.5vw, 0.9rem);
+  --gap-ornament: clamp(0.75rem, 2vw, 1.25rem);
+  --gap-form: 0.85rem;
+  --gap-button: 0.55rem;
 
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.875rem;
+  --radius-sm: 0.15rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.5rem;
   --border-ornamental: 1px solid var(--border-decorative);
 
   --container-narrow: 26rem;
@@ -74,42 +80,47 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
 
-  /* Typography scales (clamp) */
-  --type-couple: clamp(3rem, 10vw, 4.75rem);
-  --type-hero: clamp(2.25rem, 7vw, 3.25rem);
-  --type-section: clamp(1.75rem, 5vw, 2.5rem);
-  --type-editorial: clamp(1.5rem, 4vw, 2.125rem);
-  --type-date: clamp(4rem, 14vw, 6rem);
-  --type-body: clamp(0.9375rem, 2.4vw, 1.0625rem);
-  --type-telugu: clamp(1.0625rem, 2.8vw, 1.3125rem);
-  --type-eyebrow: clamp(0.625rem, 1.8vw, 0.75rem);
-  --type-form: 1rem;
-  --type-caption: 0.75rem;
+  /* Typography — body stays readable; couple/script reserved */
+  --type-couple: clamp(2.75rem, 11vw, 3.85rem);
+  --type-hero: clamp(1.75rem, 5.5vw, 2.35rem);
+  --type-section: clamp(1.4rem, 4.2vw, 1.9rem);
+  --type-editorial: clamp(1.05rem, 3vw, 1.2rem);
+  --type-date: clamp(2.5rem, 10vw, 3.75rem);
+  --type-body: clamp(0.9375rem, 2.5vw, 1.0625rem);
+  --type-telugu: clamp(1.25rem, 3.8vw, 1.65rem);
+  --type-eyebrow: clamp(0.625rem, 1.6vw, 0.72rem);
+  --type-form: 0.95rem;
+  --type-caption: 0.78rem;
 
-  --leading-tight: 1.15;
-  --leading-snug: 1.3;
-  --leading-body: 1.7;
-  --leading-telugu: 1.85;
+  --leading-tight: 1.12;
+  --leading-snug: 1.28;
+  --leading-body: 1.55;
+  --leading-telugu: 1.55;
 
-  /* Atmosphere */
+  /* Atmosphere — restrained; never wash whole scenes */
   --overlay-readability-light: linear-gradient(
     180deg,
-    rgb(245 235 214 / 0.12) 0%,
-    rgb(245 235 214 / 0.55) 45%,
-    rgb(245 235 214 / 0.78) 100%
+    rgb(247 235 213 / 0.08) 0%,
+    rgb(247 235 213 / 0.22) 55%,
+    rgb(247 235 213 / 0.4) 100%
   );
   --overlay-readability-dark: linear-gradient(
     180deg,
-    rgb(36 20 31 / 0.25) 0%,
-    rgb(59 16 28 / 0.45) 50%,
-    rgb(36 20 31 / 0.72) 100%
+    rgb(37 21 16 / 0.2) 0%,
+    rgb(37 21 16 / 0.35) 50%,
+    rgb(37 21 16 / 0.55) 100%
   );
   --vignette-soft: radial-gradient(
     ellipse at center,
-    transparent 40%,
-    rgb(33 24 23 / 0.28) 100%
+    transparent 48%,
+    rgb(37 21 16 / 0.22) 100%
   );
+}
 
+@media (min-width: 1024px) {
+  :root {
+    --invitation-stage: var(--invitation-stage-desktop);
+  }
 }
 
 @theme inline {
@@ -503,8 +514,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .entrance-stage-frame {
-    width: min(100%, calc(100dvh * 0.62));
-    max-width: 36rem;
+    width: var(--invitation-stage);
+    max-width: none;
     box-shadow:
       0 0 0 1px rgb(195 160 100 / 0.16),
       0 28px 72px rgb(0 0 0 / 0.5),
@@ -536,8 +547,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .cinematic-handoff-stage {
-    width: min(100%, calc(100dvh * 0.62));
-    max-width: 36rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-inline: auto;
   }
 }
@@ -751,8 +762,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .blessings-shell .blessings-stage-frame {
-    width: min(100%, calc(100dvh * 0.62));
-    max-width: 36rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -765,22 +776,17 @@ body:has(.entrance-shell) {
 .blessings-readability {
   background:
     radial-gradient(
-      ellipse 58% 52% at 50% 42%,
-      rgb(252 247 238 / 0.72) 0%,
-      rgb(252 247 238 / 0.28) 48%,
-      transparent 74%
-    ),
-    radial-gradient(
-      ellipse 70% 28% at 50% 78%,
-      rgb(252 247 238 / 0.55) 0%,
-      transparent 70%
+      ellipse 62% 48% at 50% 40%,
+      rgb(247 235 213 / 0.38) 0%,
+      rgb(247 235 213 / 0.12) 52%,
+      transparent 76%
     ),
     linear-gradient(
       180deg,
-      rgb(245 235 214 / 0.15) 0%,
-      transparent 28%,
+      transparent 0%,
       transparent 62%,
-      rgb(245 235 214 / 0.42) 100%
+      color-mix(in srgb, var(--color-silk-ivory) 45%, transparent) 82%,
+      var(--color-silk-ivory) 100%
     );
 }
 
@@ -819,8 +825,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .date-reveal-shell .date-reveal-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -832,17 +838,17 @@ body:has(.entrance-shell) {
 .date-reveal-readability {
   background:
     radial-gradient(
-      ellipse 62% 48% at 50% 36%,
-      rgb(252 247 238 / 0.7) 0%,
-      rgb(252 247 238 / 0.22) 52%,
-      transparent 76%
+      ellipse 64% 46% at 50% 34%,
+      rgb(247 235 213 / 0.32) 0%,
+      rgb(247 235 213 / 0.1) 55%,
+      transparent 78%
     ),
     linear-gradient(
       180deg,
-      rgb(245 235 214 / 0.2) 0%,
-      transparent 30%,
-      transparent 72%,
-      rgb(245 235 214 / 0.4) 100%
+      transparent 0%,
+      transparent 70%,
+      color-mix(in srgb, var(--color-deep-burgundy) 55%, transparent) 88%,
+      var(--color-deep-burgundy) 100%
     );
 }
 
@@ -878,8 +884,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .family-shell .family-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -893,10 +899,9 @@ body:has(.entrance-shell) {
   background:
     linear-gradient(
       180deg,
-      rgb(252 247 238 / 0.55) 0%,
-      rgb(252 247 238 / 0.62) 35%,
-      rgb(252 247 238 / 0.7) 65%,
-      rgb(248 241 226 / 0.78) 100%
+      rgb(247 235 213 / 0.3) 0%,
+      rgb(247 235 213 / 0.4) 40%,
+      rgb(247 235 213 / 0.58) 100%
     );
 }
 
@@ -913,6 +918,16 @@ body:has(.entrance-shell) {
 
 .family-shell .type-caption,
 .family-shell .type-editorial {
+  color: var(--color-rosewood);
+}
+
+.family-shell h3,
+.family-shell .type-couple,
+.family-shell [style*="font-script"] {
+  color: var(--color-royal-kumkum) !important;
+}
+
+.family-content {
   color: var(--color-rosewood);
 }
 
@@ -947,8 +962,8 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .sacred-shell .sacred-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -966,15 +981,47 @@ body:has(.entrance-shell) {
 }
 
 .sacred-readability {
+  /* Keep mandap rich — only gentle top/bottom ivory for kumkum type */
   background:
     linear-gradient(
       180deg,
-      rgb(252 247 238 / 0.58) 0%,
-      rgb(252 247 238 / 0.28) 22%,
-      rgb(252 247 238 / 0.18) 48%,
-      rgb(252 247 238 / 0.4) 72%,
-      rgb(248 236 220 / 0.68) 100%
+      rgb(247 235 213 / 0.48) 0%,
+      rgb(247 235 213 / 0.18) 24%,
+      transparent 42%,
+      transparent 62%,
+      rgb(247 235 213 / 0.28) 82%,
+      rgb(247 235 213 / 0.55) 100%
     );
+}
+
+.sacred-text-panel {
+  margin-inline: auto;
+  max-width: 22rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 0.15rem;
+  background: #f7ebd5;
+  border: 1px solid color-mix(in srgb, #c5a064 45%, transparent);
+  box-shadow: 0 10px 32px rgb(37 21 16 / 0.18);
+  color: #4b3022;
+}
+
+.sacred-text-panel h2,
+.sacred-text-panel p {
+  color: #591c26;
+}
+
+.family-content {
+  background: color-mix(in srgb, #f7ebd5 82%, transparent);
+}
+
+.family-content h3 {
+  color: #591c26 !important;
+  -webkit-text-stroke: 0.2px #591c26;
+}
+
+.family-content p,
+.family-content [lang="te"] {
+  color: #4b3022;
 }
 
 /* Breathing room over mandap altar without covering baked kalasam / deepams */
@@ -1035,14 +1082,13 @@ body:has(.entrance-shell) {
   margin-inline: auto;
   width: 100%;
   min-height: inherit;
-  background:
-    linear-gradient(180deg, rgb(252 247 238 / 0.92) 0%, rgb(248 240 224 / 0.94) 100%);
+  background: var(--color-silk-ivory);
 }
 
 @media (min-width: 1024px) {
   .rituals-shell .rituals-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -1071,9 +1117,9 @@ body:has(.entrance-shell) {
   background:
     linear-gradient(
       180deg,
-      rgb(252 247 238 / 0.78) 0%,
-      rgb(252 247 238 / 0.55) 40%,
-      rgb(248 236 220 / 0.72) 100%
+      rgb(247 235 213 / 0.2) 0%,
+      rgb(247 235 213 / 0.45) 55%,
+      rgb(247 235 213 / 0.82) 100%
     );
 }
 
@@ -1139,6 +1185,35 @@ body:has(.entrance-shell) {
   margin-inline: auto;
 }
 
+.ritual-sacred-steps-vertical {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  max-width: 16rem;
+}
+
+.ritual-sacred-steps-vertical li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.65rem;
+  text-align: left;
+}
+
+.ritual-sacred-steps-vertical .ritual-step-label {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--color-rosewood);
+}
+
+.ritual-sacred-steps-vertical .ritual-step-num {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-antique-gold);
+}
+
+
 .ritual-step-lotus {
   display: inline-flex;
 }
@@ -1170,14 +1245,13 @@ body:has(.entrance-shell) {
   margin-inline: auto;
   width: 100%;
   min-height: inherit;
-  background:
-    linear-gradient(180deg, rgb(252 247 238 / 0.94) 0%, rgb(248 240 224 / 0.96) 100%);
+  background: var(--color-silk-ivory);
 }
 
 @media (min-width: 1024px) {
   .venue-shell .venue-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: var(--invitation-stage);
+    max-width: none;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
@@ -1190,9 +1264,9 @@ body:has(.entrance-shell) {
   background:
     linear-gradient(
       180deg,
-      rgb(252 247 238 / 0.88) 0%,
-      rgb(252 247 238 / 0.72) 45%,
-      rgb(248 236 220 / 0.9) 100%
+      rgb(247 235 213 / 0.62) 0%,
+      rgb(247 235 213 / 0.55) 40%,
+      rgb(247 235 213 / 0.78) 100%
     );
 }
 
@@ -1238,10 +1312,23 @@ body:has(.entrance-shell) {
 }
 
 .venue-action-primary {
-  background: rgb(101 30 44 / 0.92);
-  border-color: transparent;
-  color: var(--color-silk-ivory, #fcf7ee);
+  background: var(--color-royal-kumkum);
+  border-color: color-mix(in srgb, var(--color-antique-gold) 45%, var(--color-royal-kumkum));
+  color: var(--color-silk-ivory);
 }
+
+.venue-actions-secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+@media (max-width: 360px) {
+  .venue-actions-secondary {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 .venue-action-primary:hover,
 .venue-action-primary:focus-visible {
@@ -1267,3 +1354,30 @@ body:has(.entrance-shell) {
 }
 
 /* cache-bust fonts-v2 */
+
+
+/* —— Countdown on dark (heritage) —— */
+.countdown-on-dark {
+  color: var(--text-on-dark);
+  background:
+    radial-gradient(ellipse at 50% 20%, rgb(197 160 100 / 0.12), transparent 50%),
+    linear-gradient(180deg, #3a141c 0%, #251510 55%, #1a100c 100%);
+}
+
+.countdown-on-dark .countdown-numeral {
+  color: var(--text-numeral-on-dark);
+}
+
+.countdown-on-dark .countdown-heading {
+  color: var(--color-silk-ivory);
+}
+
+.countdown-on-dark .type-eyebrow,
+.countdown-on-dark .countdown-unit-label {
+  color: var(--color-antique-gold);
+}
+
+.countdown-on-dark .type-caption,
+.countdown-on-dark .type-editorial {
+  color: var(--text-on-dark-muted);
+}

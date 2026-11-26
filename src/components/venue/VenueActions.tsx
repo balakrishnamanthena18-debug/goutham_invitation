@@ -17,7 +17,7 @@ export function VenueActions() {
   };
 
   return (
-    <div className="mx-auto mt-8 flex w-full max-w-sm flex-col gap-3 px-2">
+    <div className="mx-auto mt-7 flex w-full max-w-sm flex-col gap-3 px-2">
       {directions ? (
         <a
           href={directions}
@@ -29,9 +29,18 @@ export function VenueActions() {
         </a>
       ) : null}
 
-      <button type="button" className="venue-action-btn" onClick={onCopy}>
-        {copy.copyAddress}
-      </button>
+      <div className="venue-actions-secondary">
+        <button type="button" className="venue-action-btn" onClick={onCopy}>
+          {copy.copyAddress}
+        </button>
+        <button
+          type="button"
+          className="venue-action-btn"
+          onClick={() => downloadWeddingIcs()}
+        >
+          {copy.downloadIcs}
+        </button>
+      </div>
 
       <a
         href={buildGoogleCalendarUrl()}
@@ -41,20 +50,9 @@ export function VenueActions() {
       >
         {copy.googleCalendar}
       </a>
-      <p className="type-caption text-center text-[0.62rem] text-[var(--color-muted-brown)]">
-        {copy.googleCalendarNote}
-      </p>
-
-      <button
-        type="button"
-        className="venue-action-btn"
-        onClick={() => downloadWeddingIcs()}
-      >
-        {copy.downloadIcs}
-      </button>
 
       <p
-        className="type-caption min-h-[1.25rem] text-center text-[var(--color-muted-brown)]"
+        className="type-caption min-h-[1.25rem] text-center text-[var(--color-rosewood)]"
         role="status"
         aria-live="polite"
       >

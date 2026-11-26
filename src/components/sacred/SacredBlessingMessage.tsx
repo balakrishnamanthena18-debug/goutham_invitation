@@ -1,8 +1,6 @@
 "use client";
 
 import { FadeIn } from "@/components/animation/FadeIn";
-import { GoldDivider } from "@/components/shared/GoldDivider";
-import { TeluguText } from "@/components/shared/TeluguText";
 import { sacredBeginningConfig } from "@/config/sacred-beginning";
 
 export function SacredBlessingMessage() {
@@ -10,64 +8,28 @@ export function SacredBlessingMessage() {
 
   return (
     <div className="mx-auto max-w-md px-2 text-center">
-      <FadeIn delay={0.08}>
-        <p
-          className="whitespace-pre-line text-[clamp(1.15rem,4.2vw,1.45rem)] leading-relaxed text-[var(--color-royal-kumkum)]"
-          style={{ fontFamily: "var(--font-display)" }}
-        >
-          {copy.message}
-        </p>
-      </FadeIn>
-
-      <FadeIn delay={0.14}>
-        <TeluguText
-          as="p"
-          variant="body"
-          className="mt-4 text-[var(--color-rosewood)]"
-        >
-          {copy.messageTe}
-        </TeluguText>
-      </FadeIn>
-
-      <FadeIn delay={0.18}>
-        <GoldDivider
-          variant="lotus"
-          tone="gold"
-          className="mx-auto mt-8 opacity-85"
-        />
-      </FadeIn>
-
-      <FadeIn delay={0.22}>
-        {copy.showTraditionsNavigation ? (
-          <a
-            href={`#${sacredBeginningConfig.traditionsBoundaryId}`}
-            className="ritual-cue-link mt-6 inline-block"
+      <FadeIn delay={0.06}>
+        <div className="sacred-text-panel">
+          <p
+            className="text-[clamp(0.98rem,3.4vw,1.15rem)] leading-relaxed"
+            style={{ fontFamily: "var(--font-display)", color: "#4b3022", fontWeight: 500 }}
           >
-            <span className="type-caption tracking-[0.2em] text-[var(--color-dark-gold)]">
-              {copy.traditionsCueEn}
-            </span>
-            <TeluguText
-              as="span"
-              variant="body"
-              className="mt-1 block text-[var(--color-rosewood)]"
+            With divine blessings, we begin our sacred journey.
+          </p>
+          {copy.showTraditionsNavigation ? (
+            <a
+              href={`#${sacredBeginningConfig.traditionsBoundaryId}`}
+              className="ritual-cue-link mt-3 inline-block"
             >
-              {copy.traditionsCueTe}
-            </TeluguText>
-          </a>
-        ) : (
-          <>
-            <p className="type-caption mt-6 tracking-[0.2em] text-[var(--color-muted-brown)]">
-              {copy.traditionsCueEn}
-            </p>
-            <TeluguText
-              as="p"
-              variant="body"
-              className="mt-1 text-[var(--color-rosewood)] opacity-80"
-            >
-              {copy.traditionsCueTe}
-            </TeluguText>
-          </>
-        )}
+              <span
+                className="type-caption tracking-[0.16em]"
+                style={{ color: "#8a6528" }}
+              >
+                {copy.traditionsCueEn}
+              </span>
+            </a>
+          ) : null}
+        </div>
       </FadeIn>
     </div>
   );

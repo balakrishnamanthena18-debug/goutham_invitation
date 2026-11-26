@@ -22,8 +22,8 @@ export function FamilyScene({ priority = false }: { priority?: boolean }) {
         }}
       />
 
-      {/* Plate art — soft opacity so typography stays editorial */}
-      <div className="absolute inset-0 opacity-[0.55]">
+      {/* Full-bleed plate — keep photographic detail */}
+      <div className="absolute inset-0 opacity-[0.78]">
         <SceneBackground
           assetId={familyConfig.assets.background}
           preferredWidth={768}

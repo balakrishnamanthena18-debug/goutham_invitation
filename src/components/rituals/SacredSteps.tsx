@@ -16,36 +16,32 @@ export function SacredSteps({ active }: { active: boolean }) {
 
   return (
     <ol
-      className="ritual-sacred-steps mx-auto mt-6 grid w-full max-w-sm grid-cols-7 gap-1 px-1"
+      className="ritual-sacred-steps ritual-sacred-steps-vertical mx-auto mt-5 w-full"
       aria-label="Seven sacred steps of Saptapadi"
     >
       {steps.map((step, i) => (
-        <li key={step.id} className="flex flex-col items-center text-center">
-          <FadeIn delay={reduce ? 0 : 0.08 * i}>
+        <li key={step.id}>
+          <FadeIn delay={reduce ? 0 : 0.05 * i}>
             <span className="ritual-step-lotus" aria-hidden>
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+                <path
+                  d="M14 4.5c1.8 2.2 3.2 3.6 3.2 5.6a3.2 3.2 0 1 1-6.4 0c0-2 1.4-3.4 3.2-5.6Z"
+                  fill="color-mix(in srgb, var(--ornament-gold) 35%, transparent)"
+                  stroke="var(--ornament-gold)"
+                  strokeWidth="1.1"
+                />
                 <path
                   d="M14 23c-3.2-3.2-5.6-5.8-5.6-8.4a5.6 5.6 0 0 1 11.2 0c0 2.6-2.4 5.2-5.6 8.4Z"
                   stroke="var(--ornament-gold)"
-                  strokeWidth="1.2"
-                />
-                <circle
-                  cx="14"
-                  cy="13"
-                  r="2.2"
-                  fill="none"
-                  stroke="var(--ornament-gold)"
-                  strokeWidth="1"
+                  strokeWidth="1.15"
                 />
               </svg>
             </span>
-            <span className="mt-1 block text-[0.55rem] leading-tight tracking-wide text-[var(--color-muted-brown)]">
-              {i + 1}
-            </span>
-            <span className="mt-0.5 block text-[0.5rem] leading-tight text-[var(--color-rosewood)]">
-              {step.label}
-            </span>
           </FadeIn>
+          <div>
+            <span className="ritual-step-num">Step {i + 1}</span>
+            <span className="ritual-step-label mt-0.5 block">{step.label}</span>
+          </div>
         </li>
       ))}
     </ol>

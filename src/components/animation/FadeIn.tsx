@@ -5,6 +5,10 @@ import type { ReactNode } from "react";
 import { animationDurations, animationEasing, reducedMotion } from "@/config/animations";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 
+/**
+ * Soft editorial entrance — never dims essential text/artwork.
+ * Opacity stays at 1 so content remains readable if intersection stalls.
+ */
 export function FadeIn({
   children,
   className = "",
@@ -19,9 +23,9 @@ export function FadeIn({
   return (
     <motion.div
       className={className}
-      initial={reduce ? false : { opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true, amount: 0.35 }}
+      initial={reduce ? false : { y: 12 }}
+      whileInView={{ y: 0 }}
+      viewport={{ once: true, amount: 0.12 }}
       transition={{
         duration: reduce ? reducedMotion.duration : animationDurations.decorative,
         delay: reduce ? 0 : delay,

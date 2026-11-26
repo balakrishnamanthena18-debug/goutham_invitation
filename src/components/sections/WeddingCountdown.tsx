@@ -3,28 +3,26 @@
 import { motion } from "motion/react";
 import { AddToCalendarButton } from "@/components/interactive/AddToCalendarButton";
 import { CinematicSection } from "@/components/sections/CinematicSection";
-import { GoldDivider } from "@/components/shared/GoldDivider";
 import { SafeAreaContainer } from "@/components/shared/SafeAreaContainer";
-import { TeluguText } from "@/components/shared/TeluguText";
 import { dateRevealConfig } from "@/config/date-reveal";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 import { useWeddingCountdown } from "@/hooks/useWeddingCountdown";
 import {
-  coupleDisplayNames,
   getWeddingDateParts,
   pad2,
 } from "@/lib/wedding-date";
+import { weddingConfig } from "@/config/wedding";
 
 function Unit({ value, label }: { value: string; label: string }) {
   return (
-    <div className="flex min-w-[4.25rem] flex-col items-center px-1">
+    <div className="flex min-w-[4.1rem] flex-col items-center px-1">
       <span
-        className="tabular-nums text-[clamp(1.85rem,7vw,2.75rem)] leading-none text-[var(--color-royal-kumkum)]"
-        style={{ fontFamily: "var(--font-display)" }}
+        className="countdown-numeral tabular-nums text-[clamp(2.1rem,8vw,3.1rem)] leading-none"
+        style={{ fontFamily: "var(--font-display)", fontWeight: 600 }}
       >
         {value}
       </span>
-      <span className="type-eyebrow mt-2 tracking-[0.22em] text-[var(--color-dark-gold)]">
+      <span className="countdown-unit-label type-eyebrow mt-2 tracking-[0.2em]">
         {label}
       </span>
     </div>
@@ -43,6 +41,7 @@ export function WeddingCountdown({
   const { phase, parts, mounted } = useWeddingCountdown(nowOverrideMs);
   const { copy, countdownSectionId } = dateRevealConfig;
   const dateParts = getWeddingDateParts();
+  const time = weddingConfig.muhurtham.timeDisplayEn;
 
   return (
     <CinematicSection
@@ -50,104 +49,81 @@ export function WeddingCountdown({
       theme="finale"
       minHeight="comfortable"
       ariaLabel="Wedding countdown"
-      className="date-reveal-shell"
+      className="countdown-on-dark"
     >
-      <div className="date-reveal-ambiance" aria-hidden />
       <div className="date-reveal-stage-frame relative mx-auto">
         <SafeAreaContainer className="flex flex-col items-center px-5 py-12 text-center">
           <motion.div
-            initial={{ opacity: 0, y: reduce ? 0 : 12 }}
+            initial={false}
             animate={
-              visible ? { opacity: 1, y: 0 } : { opacity: 0.35, y: reduce ? 0 : 8 }
+              visible
+                ? { opacity: 1, y: 0 }
+                : { opacity: 1, y: 0 }
             }
-            transition={{ duration: reduce ? 0.2 : 0.55, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: reduce ? 0.15 : 0.45, ease: [0.22, 1, 0.36, 1] }}
             className="w-full max-w-md"
-            aria-hidden={!visible}
+            style={{ opacity: visible ? 1 : 1 }}
           >
-            <p className="type-eyebrow tracking-[0.28em] text-[var(--color-dark-gold)]">
-              {copy.countdownEyebrow}
-            </p>
             <h2
-              className="mt-3 text-[clamp(1.75rem,6vw,2.4rem)] text-[var(--color-royal-kumkum)]"
-              style={{ fontFamily: "var(--font-display)" }}
+              className="countdown-heading text-[clamp(1.55rem,5.5vw,2.1rem)]"
+              style={{ fontFamily: "var(--font-display)", fontWeight: 600 }}
             >
-              {copy.countdownHeading}
+              Counting down to our Sumuhurtham
             </h2>
 
-            <GoldDivider variant="lotus" tone="gold" className="mx-auto mt-5 opacity-90" />
+            <div
+              className="mx-auto mt-5 flex w-40 items-center gap-2"
+              aria-hidden
+            >
+              <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_55%,transparent)]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-antique-gold)]" />
+              <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_55%,transparent)]" />
+            </div>
 
             {!mounted ? (
-              <div className="mt-8 flex justify-center gap-2" aria-hidden>
+              <div className="mt-8 flex justify-center gap-1" aria-hidden>
                 <Unit value="--" label="DAYS" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]">·</span>
                 <Unit value="--" label="HOURS" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]">·</span>
                 <Unit value="--" label="MINUTES" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]">·</span>
                 <Unit value="--" label="SECONDS" />
               </div>
             ) : phase === "before" ? (
-              <>
-                <p className="type-caption mt-5 text-[var(--color-muted-brown)]">
-                  {copy.countdownUntil}
-                </p>
-                <div
-                  className="mt-6 flex flex-wrap items-start justify-center gap-y-4"
-                  role="timer"
-                  aria-live="off"
-                  aria-label={`Countdown: ${parts.days} days, ${parts.hours} hours, ${parts.minutes} minutes, ${parts.seconds} seconds`}
-                >
-                  <Unit value={pad2(parts.days)} label="DAYS" />
-                  <span
-                    className="mt-2 text-[1.5rem] text-[var(--color-dark-gold)]"
-                    aria-hidden
-                  >
-                    ·
-                  </span>
-                  <Unit value={pad2(parts.hours)} label="HOURS" />
-                  <span
-                    className="mt-2 text-[1.5rem] text-[var(--color-dark-gold)]"
-                    aria-hidden
-                  >
-                    ·
-                  </span>
-                  <Unit value={pad2(parts.minutes)} label="MINUTES" />
-                  <span
-                    className="mt-2 text-[1.5rem] text-[var(--color-dark-gold)]"
-                    aria-hidden
-                  >
-                    ·
-                  </span>
-                  <Unit value={pad2(parts.seconds)} label="SECONDS" />
-                </div>
-              </>
-            ) : phase === "wedding-day" ? (
-              <p
-                className="mt-8 text-[clamp(1.35rem,5vw,1.85rem)] text-[var(--color-royal-kumkum)]"
-                style={{ fontFamily: "var(--font-display)" }}
+              <div
+                className="mt-8 flex flex-wrap items-start justify-center gap-y-3"
+                role="timer"
+                aria-live="off"
+                aria-label={`Countdown: ${parts.days} days, ${parts.hours} hours, ${parts.minutes} minutes, ${parts.seconds} seconds`}
               >
-                {copy.weddingDayMessage}
-              </p>
+                <Unit value={pad2(parts.days)} label="DAYS" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]" aria-hidden>·</span>
+                <Unit value={pad2(parts.hours)} label="HOURS" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]" aria-hidden>·</span>
+                <Unit value={pad2(parts.minutes)} label="MINUTES" />
+                <span className="mt-2 text-[1.25rem] text-[var(--color-antique-gold)]" aria-hidden>·</span>
+                <Unit value={pad2(parts.seconds)} label="SECONDS" />
+              </div>
             ) : (
               <p
-                className="mt-8 text-[clamp(1.35rem,5vw,1.85rem)] text-[var(--color-royal-kumkum)]"
+                className="countdown-heading mt-8 text-[clamp(1.25rem,4.5vw,1.65rem)]"
                 style={{ fontFamily: "var(--font-display)" }}
               >
-                {copy.afterMessage}
+                {phase === "wedding-day"
+                  ? copy.weddingDayMessage
+                  : copy.afterMessage}
               </p>
             )}
 
-            <p className="type-editorial mt-8 text-[var(--color-rosewood)]">
-              {`${dateParts.weekdayEn.charAt(0)}${dateParts.weekdayEn.slice(1).toLowerCase()} · ${dateParts.displayEn}`}
+            <p className="mt-8 text-[clamp(1.05rem,3.5vw,1.25rem)] text-[var(--color-silk-ivory)]" style={{ fontFamily: "var(--font-display)", fontWeight: 600 }}>
+              {dateParts.dayNum}{" "}
+              {dateParts.monthEn.charAt(0) + dateParts.monthEn.slice(1).toLowerCase()}{" "}
+              {dateParts.year}
             </p>
-            <p className="type-caption mt-1 text-[var(--color-muted-brown)]">
-              {coupleDisplayNames()}
+            <p className="type-caption mt-1 tracking-[0.08em]">
+              {dateParts.weekdayEn} · {time}
             </p>
-
-            <TeluguText
-              as="p"
-              variant="body"
-              className="mt-4 text-[var(--color-rosewood)]"
-            >
-              {copy.countdownTelugu}
-            </TeluguText>
 
             <div className="mt-8">
               <AddToCalendarButton />

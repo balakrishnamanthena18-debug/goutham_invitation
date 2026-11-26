@@ -12,7 +12,6 @@ import { SceneBackground } from "@/components/shared/SceneBackground";
 import { getAsset } from "@/config/assets";
 import type { RitualDefinition } from "@/config/wedding-rituals";
 import { weddingRitualsConfig } from "@/config/wedding-rituals";
-import { layerStyle } from "@/config/layers";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 import { emitRitualEntered } from "@/lib/ritual-events";
 
@@ -34,7 +33,6 @@ export function RitualStoryScene({
   const hasBg = Boolean(ritual.backgroundAssetId);
   const isTalambralu = ritual.id === "talambralu";
   const isSaptapadi = ritual.id === "saptapadi";
-  const reverse = index % 2 === 1;
 
   useEffect(() => {
     const el = ref.current;
@@ -49,7 +47,7 @@ export function RitualStoryScene({
           }
         }
       },
-      { threshold: 0.35 },
+      { threshold: 0.3 },
     );
     io.observe(el);
     return () => io.disconnect();
@@ -59,7 +57,7 @@ export function RitualStoryScene({
     <article
       ref={ref}
       id={`ritual-${ritual.id}`}
-      className={`ritual-story ${reverse ? "is-reverse" : ""}`}
+      className="ritual-story"
       aria-labelledby={`ritual-title-${ritual.id}`}
     >
       {hasBg ? (
@@ -75,17 +73,10 @@ export function RitualStoryScene({
         </div>
       ) : null}
 
-      <div className="relative z-[1] flex flex-col gap-6 py-8">
-        <div className={reverse ? "order-2" : "order-1"}>
-          <RitualContent ritual={ritual} index={index} total={total} />
-          {/* Hidden anchor for heading association */}
-          <span id={`ritual-title-${ritual.id}`} className="sr-only">
-            {ritual.englishTitle}
-          </span>
-        </div>
-
-        <div className={`relative ${reverse ? "order-1" : "order-2"}`}>
-          <FadeIn delay={0.1}>
+      <div className="relative z-[1] flex flex-col gap-4 py-7">
+        {/* Image first — cinematic ritual storytelling */}
+        <div className="relative order-1">
+          <FadeIn delay={0.05}>
             <div className="relative mx-auto">
               <RitualArtwork ritual={ritual} />
               {isTalambralu ? (
@@ -95,7 +86,7 @@ export function RitualStoryScene({
           </FadeIn>
 
           {isTalambralu && !reduce ? (
-            <div className="mt-4 text-center">
+            <div className="mt-3 text-center">
               <button
                 type="button"
                 className="ritual-replay-btn"
@@ -105,6 +96,13 @@ export function RitualStoryScene({
               </button>
             </div>
           ) : null}
+        </div>
+
+        <div className="order-2">
+          <RitualContent ritual={ritual} index={index} total={total} />
+          <span id={`ritual-title-${ritual.id}`} className="sr-only">
+            {ritual.englishTitle}
+          </span>
         </div>
 
         {isSaptapadi ? (
@@ -118,12 +116,10 @@ export function RitualStoryScene({
         <img
           src={shadow.optimizedPath}
           alt=""
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[22%] w-full object-cover opacity-[0.12] mix-blend-multiply"
-          style={layerStyle("distantDecoration")}
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[18%] w-full object-cover opacity-[0.08] mix-blend-multiply"
           loading="lazy"
           decoding="async"
           draggable={false}
-          aria-hidden
         />
       ) : null}
     </article>

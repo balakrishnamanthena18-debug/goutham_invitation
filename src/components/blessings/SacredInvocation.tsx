@@ -26,7 +26,7 @@ export function SacredInvocation({
       <TeluguText
         as="h2"
         variant="devotional"
-        className="whitespace-normal text-[clamp(0.95rem,3.2vw,1.15rem)] text-[var(--color-royal-kumkum)]"
+        className="whitespace-normal text-[clamp(1.2rem,3.8vw,1.55rem)] text-[var(--color-royal-kumkum)]"
       >
         {copy.namahaTe}
       </TeluguText>
@@ -35,7 +35,8 @@ export function SacredInvocation({
         {copy.invocationLines.map((line) => (
           <p
             key={line}
-            className="type-editorial whitespace-nowrap text-[clamp(0.88rem,3vw,1.05rem)] tracking-[0.02em] text-[var(--color-rosewood)]"
+            className="whitespace-nowrap text-[clamp(0.95rem,3.1vw,1.1rem)] tracking-[0.02em] text-[var(--color-rosewood)]"
+            style={{ fontFamily: "var(--font-display)", fontWeight: 500 }}
           >
             {line}
           </p>
@@ -51,10 +52,6 @@ export function SacredInvocation({
           ))}
         </div>
       ) : null}
-
-      <p className="type-caption mt-4 text-[var(--color-muted-brown)]">
-        {copy.blessing}
-      </p>
     </motion.div>
   );
 }

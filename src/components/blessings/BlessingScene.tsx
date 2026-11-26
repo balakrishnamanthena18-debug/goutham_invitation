@@ -23,7 +23,7 @@ export function BlessingScene({ priority = false }: { priority?: boolean }) {
         priority={priority}
       />
 
-      {/* Soft central ivory wash for burgundy type — not a card */}
+      {/* Localized readability + ivory continuation — not a full wash */}
       <div
         className="blessings-readability absolute inset-0"
         style={layerStyle("readabilityOverlay")}
@@ -34,7 +34,7 @@ export function BlessingScene({ priority = false }: { priority?: boolean }) {
         <img
           src={shadow.optimizedPath}
           alt=""
-          className="absolute inset-x-0 top-0 h-[42%] w-full object-cover opacity-[0.22] mix-blend-multiply"
+          className="absolute inset-x-0 top-0 h-[36%] w-full object-cover opacity-[0.12] mix-blend-multiply"
           style={layerStyle("distantDecoration")}
           loading={priority ? "eager" : "lazy"}
           decoding="async"

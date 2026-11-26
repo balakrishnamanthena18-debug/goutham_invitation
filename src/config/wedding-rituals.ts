@@ -30,15 +30,13 @@ export type RitualDefinition = {
 export const weddingRitualsConfig = {
   sectionId: "wedding-traditions",
   venueBoundaryId: "wedding-venue",
-  disclaimer:
-    "These are traditional Telugu wedding customs shared as cultural storytelling. The families have not yet confirmed which rituals or order will be part of this celebration.",
+  disclaimer: "A celebration of Telugu wedding traditions.",
   copy: {
     eyebrow: "THE BEAUTY OF OUR TRADITIONS",
     teluguHeading: "వివాహ సంప్రదాయాలు",
-    englishTitle: "Sacred Wedding Rituals",
-    supporting:
-      "Every ritual carries a blessing.\nEvery moment becomes a memory.",
-    venueCueEn: "Be a part of our celebration",
+    englishTitle: "The Sacred Traditions",
+    supporting: "",
+    venueCueEn: "Join our celebration",
     venueCueTe: "మా వివాహ వేడుకకు సాదర ఆహ్వానం",
     showVenueNavigation: true,
     replayBlessings: "Replay blessings",
@@ -71,7 +69,7 @@ export const weddingRitualsConfig = {
       englishTitle: "Jeelakarra Bellam",
       subtitle: "An Inseparable Bond",
       descriptionEn:
-        "Cumin and jaggery symbolize an inseparable bond, embracing the different experiences of life together.",
+        "An inseparable bond through life's varied experiences.",
       descriptionTe: null,
       artworkAssetId: "rituals.jeelakarraBellam",
       backgroundAssetId: null,
@@ -87,8 +85,7 @@ export const weddingRitualsConfig = {
       teluguTitle: "మాంగల్యధారణ",
       englishTitle: "Mangalya Dharana",
       subtitle: "The Sacred Promise",
-      descriptionEn:
-        "The tying of the sacred mangalyam represents love, commitment and the beginning of married life.",
+      descriptionEn: "The sacred promise of love and commitment.",
       descriptionTe: null,
       /** No authentic mangalyam photograph in registry — ornamental gold frame + typography */
       artworkAssetId: "dateReveal.frame",
@@ -105,8 +102,7 @@ export const weddingRitualsConfig = {
       teluguTitle: "తలంబ్రాలు",
       englishTitle: "Talambralu",
       subtitle: "A Shower of Blessings",
-      descriptionEn:
-        "A joyful exchange of turmeric-colored rice, expressing blessings for happiness and prosperity.",
+      descriptionEn: "A joyful shower of blessings and prosperity.",
       descriptionTe: null,
       artworkAssetId: "rituals.talambraluBowl",
       backgroundAssetId: null,
@@ -122,8 +118,7 @@ export const weddingRitualsConfig = {
       teluguTitle: "సప్తపది",
       englishTitle: "Saptapadi",
       subtitle: "Seven Steps, One Journey",
-      descriptionEn:
-        "Seven sacred steps symbolize shared commitments and the journey of married life.",
+      descriptionEn: "Seven sacred steps, one shared journey.",
       descriptionTe: null,
       artworkAssetId: "rituals.mandapLamps",
       backgroundAssetId: null,

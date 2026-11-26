@@ -6,9 +6,7 @@ import { RitualSectionHeading } from "@/components/rituals/RitualSectionHeading"
 import { RitualStoryScene } from "@/components/rituals/RitualStoryScene";
 import { RitualTransition } from "@/components/rituals/RitualTransition";
 import { CinematicSection } from "@/components/sections/CinematicSection";
-import { GoldDivider } from "@/components/shared/GoldDivider";
 import { SafeAreaContainer } from "@/components/shared/SafeAreaContainer";
-import { FadeIn } from "@/components/animation/FadeIn";
 import {
   enabledRituals,
   weddingRitualsConfig,
@@ -26,50 +24,40 @@ export function WeddingTraditions() {
   }, []);
 
   return (
-    <>
-      <CinematicSection
-        id={weddingRitualsConfig.sectionId}
-        theme="champagne"
-        minHeight="comfortable"
-        ariaLabel="Telugu wedding traditions and sacred rituals"
-        className="rituals-shell"
-      >
-        <div className="rituals-ambiance" aria-hidden />
-        <div className="rituals-stage-frame relative mx-auto">
-          <SafeAreaContainer className="rituals-content relative z-[1] flex flex-col px-5 pb-16 pt-10">
-            <RitualSectionHeading />
+    <CinematicSection
+      id={weddingRitualsConfig.sectionId}
+      theme="champagne"
+      minHeight="comfortable"
+      ariaLabel="Telugu wedding traditions and sacred rituals"
+      className="rituals-shell"
+    >
+      <div className="rituals-ambiance" aria-hidden />
+      <div className="rituals-stage-frame relative mx-auto">
+        <SafeAreaContainer className="rituals-content relative z-[1] flex flex-col px-5 pb-14 pt-9">
+          <RitualSectionHeading />
 
+          <div className="mt-5">
             <RitualNavigation
               rituals={rituals}
               activeId={activeId}
               onSelect={onSelect}
             />
+          </div>
 
-            <div className="mt-8 space-y-4">
-              {rituals.map((ritual, index) => (
-                <div key={ritual.id}>
-                  <RitualStoryScene
-                    ritual={ritual}
-                    index={index}
-                    total={rituals.length}
-                  />
-                  {index < rituals.length - 1 ? (
-                    <FadeIn>
-                      <GoldDivider
-                        variant="lotus"
-                        tone="gold"
-                        className="mx-auto my-6 opacity-75"
-                      />
-                    </FadeIn>
-                  ) : null}
-                </div>
-              ))}
-            </div>
+          <div className="mt-6 space-y-8">
+            {rituals.map((ritual, index) => (
+              <RitualStoryScene
+                key={ritual.id}
+                ritual={ritual}
+                index={index}
+                total={rituals.length}
+              />
+            ))}
+          </div>
 
-            <RitualTransition />
-          </SafeAreaContainer>
-        </div>
-      </CinematicSection>
-    </>
+          <RitualTransition />
+        </SafeAreaContainer>
+      </div>
+    </CinematicSection>
   );
 }

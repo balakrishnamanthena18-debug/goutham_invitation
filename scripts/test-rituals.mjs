@@ -31,7 +31,10 @@ assert(cfg.includes("enabled: false"), "optional ritual disabled");
 assert(cfg.includes("rituals.jeelakarraBellam"), "jeelakarra asset");
 assert(cfg.includes("rituals.talambraluBowl"), "talambralu asset");
 assert(cfg.includes("authenticMangalyam: true"), "documents mangalyam gap");
-assert(cfg.includes("not yet confirmed"), "cultural disclaimer");
+assert(
+  cfg.includes("A celebration of Telugu wedding traditions"),
+  "cultural disclaimer",
+);
 assert(cfg.includes("showVenueNavigation: true"), "venue nav enabled");
 assert(
   readFileSync(

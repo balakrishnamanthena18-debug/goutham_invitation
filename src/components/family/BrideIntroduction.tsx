@@ -16,25 +16,12 @@ export function BrideIntroduction({
 }) {
   const person = useFamilyPerson("bride");
   const name = displayName(person);
-  const { copy, assets } = familyConfig;
+  const { assets } = familyConfig;
 
   return (
     <article className="mx-auto w-full max-w-md text-center" aria-labelledby="bride-name">
       <FadeIn>
-        <p className="type-eyebrow tracking-[0.28em] text-[var(--color-dark-gold)]">
-          {copy.brideLabel}
-        </p>
-        <TeluguText
-          as="p"
-          variant="body"
-          className="mt-1 text-[var(--color-rosewood)]"
-        >
-          {copy.brideLabelTe}
-        </TeluguText>
-      </FadeIn>
-
-      <FadeIn delay={0.1}>
-        <div className="mt-5">
+        <div className="mt-1">
           <OrnamentalPortraitFrame frameAssetId={assets.brideFrame} tone="lotus">
             <CouplePortrait side="bride" forceMonogram={forceMonogram} />
           </OrnamentalPortraitFrame>
@@ -44,8 +31,8 @@ export function BrideIntroduction({
       <FadeIn delay={0.18}>
         <h3
           id="bride-name"
-          className="mt-5 text-[clamp(2.6rem,11vw,3.6rem)] leading-[1.12] text-[var(--color-royal-kumkum)]"
-          style={{ fontFamily: "var(--font-script)" }}
+          className="mt-4 text-[clamp(2.35rem,9.5vw,3rem)] leading-[1.1] text-[var(--color-royal-kumkum)]"
+          style={{ fontFamily: "var(--font-script)", color: "#591c26" }}
         >
           {name}
         </h3>

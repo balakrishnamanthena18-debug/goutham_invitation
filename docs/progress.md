@@ -2,41 +2,21 @@
 
 ## Current status
 
-**Phase-wise development paused** — cinematic visual correction awaiting manual approval (door 3D + Screen 2 gate fixed).
+**Emergency visual repair** after production redesign broke family/sacred compositing.
 
-- Report: `docs/cinematic-experience-correction.md`
-- Diagnostics: `docs/diagnostics/cinematic-correction/` (see `v2-*.png`)
-- Public: http://localhost:3000/
-- Entrance lab: http://localhost:3000/dev/entrance-lab
+- Hard-restored Family / Sacred / Venue scene structure from checkpoint `92615d2`
+- Opaque ivory text panels on Sacred Beginning
+- Forced kumkum `#591c26` / sandalwood `#4b3022` on family copy
+- Silenced Tailwind `suggestCanonicalClasses` IDE flood via `.vscode/settings.json`
+- Champagne countdown on dark retained
 
-**Do not start Phase 11** until visual approval.
+**Please hard-refresh** http://localhost:3000/ (Cmd+Shift+R).
 
----
-
-## Phase checklist
-
-| Phase | Status |
-| --- | --- |
-| 00–09 | Complete |
-| 10 | Complete |
-| Cinematic correction | Awaiting visual approval |
-| 11+ | Paused |
+Phase 11 still paused.
 
 ---
 
-## Phase 10 notes
+## Known remaining
 
-- Bride: **Madhuri** (corrected)
-- Muhurtham: 08:30 IST · countdown → `2026-12-04T03:00:00Z`
-- Venue: P.M. Convention, Seetharampur, Karimnagar
-- Maps: address-based directions; pin unverified
-- ICS timed start; Google all-day fallback labeled
-- Diagnostics: `docs/diagnostics/phase-10/`
-- Tests: `npm run test:venue`
-
----
-
-## Phase 09 notes
-
-- `#wedding-traditions` — four rituals; Arundhati off
-- Cue now links to `#wedding-venue`
+- Family photo plate still soft under ivory wash (readable type prioritized)
+- 346 Problems panel items were Tailwind IntelliSense suggestions, not `npm run lint` failures — should clear after settings reload

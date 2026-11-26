@@ -48,18 +48,11 @@ export function CouplePortrait({
       aria-label={`${name} monogram`}
     >
       <span
-        className="select-none text-[clamp(3.75rem,22vw,5.25rem)] leading-none text-[var(--color-royal-kumkum)]"
-        style={{ fontFamily: "var(--font-script)" }}
+        className="select-none text-[clamp(3.75rem,22vw,5.25rem)] leading-none"
+        style={{ fontFamily: "var(--font-script)", color: "#591c26" }}
         aria-hidden
       >
         {initial}
-      </span>
-      <span
-        className="mt-2 text-[0.65rem] uppercase tracking-[0.32em]"
-        style={{ color: "#8a6a2f", fontFamily: "var(--font-display)" }}
-        aria-hidden
-      >
-        {side === "groom" ? "Groom" : "Bride"}
       </span>
     </div>
   );
