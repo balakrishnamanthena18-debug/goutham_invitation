@@ -2,19 +2,16 @@
 
 ## Current status
 
-**Royal V2 final storyboard corrections ready for review. NOT design-approved.**  
-**Production unchanged. Phase D not started.**
+**Phase D Royal V2 implementation complete for manual visual acceptance.**  
+**Production design: NOT approved.**
 
-Rollback: **`7950a4a`**
+- Rollback: `7950a4a`
+- Pre-Phase-D checkpoint: `e28c4f1`
+- QA pack: `docs/diagnostics/royal-v2/phase-d-qa/`
 
-### Review pack
+### Validation
 
-`docs/diagnostics/royal-v2/final-corrections/`
-- Frames: `frames/`
-- Contact: `CONTACT-SHEET-FINAL-390.png`
-- Comparisons: `comparisons/`
-- QA: `VISUAL-QA-NOTES.md`
-- Manifest: `ASSET-SOURCE-MANIFEST.md`
-- Open issues: `UNRESOLVED-CONCERNS.md`
+- lint / typecheck / build: **pass**
+- Viewport screenshots + mobile webm recorded
 
-Awaiting explicit final storyboard approval before Phase D.
+Awaiting your live visual acceptance before any further polish/deploy.

@@ -1782,3 +1782,383 @@ body:has(.entrance-shell) {
 .countdown-on-dark .type-editorial {
   color: var(--text-on-dark-muted);
 }
+
+/* —— Royal V2 Phase D cinematic scenes —— */
+.royal-v2-journey {
+  --royal-ivory: #f6e8cd;
+  --royal-gold: #c59b57;
+  --royal-maroon: #562d35;
+  --royal-soft: #5c463c;
+  background: #1a100c;
+}
+
+.royal-scene {
+  position: relative;
+  min-height: 100dvh;
+  min-height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.royal-scene__stage {
+  position: relative;
+  min-height: inherit;
+  width: min(100%, 28rem);
+  margin-inline: auto;
+}
+
+@media (min-width: 900px) {
+  .royal-scene__stage {
+    width: min(26.5rem, 92vw);
+  }
+}
+
+.royal-scene__media {
+  position: absolute;
+  inset: -6% -4%;
+  z-index: 0;
+  will-change: transform;
+}
+
+.royal-scene__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.royal-scene__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgb(26 16 12 / 0.28) 0%, transparent 18%, transparent 72%, rgb(26 16 12 / 0.45) 100%);
+}
+
+.royal-scene--light .royal-scene__veil {
+  background:
+    linear-gradient(180deg, rgb(246 232 205 / 0.22) 0%, transparent 22%, transparent 68%, rgb(40 28 30 / 0.35) 100%);
+}
+
+.royal-scene--dark .royal-scene__veil {
+  background:
+    linear-gradient(180deg, rgb(20 12 14 / 0.45) 0%, transparent 24%, transparent 62%, rgb(20 12 14 / 0.55) 100%);
+}
+
+.royal-scene--fire .royal-scene__veil {
+  background:
+    linear-gradient(180deg, rgb(20 10 8 / 0.4) 0%, transparent 30%, rgb(40 18 10 / 0.25) 100%);
+}
+
+.royal-scene__content {
+  position: relative;
+  z-index: 3;
+  min-height: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding:
+    max(1.25rem, env(safe-area-inset-top))
+    1.15rem
+    max(1.5rem, env(safe-area-inset-bottom));
+}
+
+.royal-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.royal-stack--split {
+  min-height: calc(100dvh - 3rem);
+  justify-content: space-between;
+  padding-block: 0.75rem 1rem;
+}
+
+.royal-stack__top,
+.royal-stack__bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.royal-stack__top {
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.3rem;
+  background: rgb(26 16 12 / 0.35);
+}
+
+.royal-stack__bottom {
+  padding: 0.75rem 0.85rem 0.35rem;
+  border-radius: 0.3rem;
+  background: rgb(26 16 12 / 0.48);
+}
+
+.royal-stack__bottom .royal-line--caption {
+  color: var(--royal-ivory);
+}
+
+.royal-stack--family {
+  margin-block: auto;
+  padding: 1.25rem 0.65rem;
+  max-width: 22rem;
+  gap: 0.55rem;
+  background: linear-gradient(
+    180deg,
+    rgb(246 232 205 / 0.78) 0%,
+    rgb(246 232 205 / 0.7) 100%
+  );
+  border-radius: 0.35rem;
+}
+
+.royal-stack--couple {
+  margin-top: 8vh;
+  gap: 0.2rem;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.35), 0 2px 12px rgb(246 232 205 / 0.45);
+}
+
+.royal-stack--date {
+  margin-block: auto;
+  padding: 1.5rem 0.75rem;
+  gap: 0.45rem;
+  background: rgb(246 232 205 / 0.72);
+  border-radius: 0.35rem;
+  max-width: 21rem;
+}
+
+.royal-stack--finale {
+  min-height: calc(100dvh - 3rem);
+  justify-content: space-between;
+  padding-block: 0.5rem;
+  gap: 0.75rem;
+}
+
+.royal-stack--finale > div:first-child,
+.royal-stack--finale > div:last-child {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.35rem;
+  background: rgb(26 16 12 / 0.55);
+}
+
+.royal-stack--ritual {
+  margin-top: 1rem;
+}
+
+.royal-stack--on-dark .royal-line {
+  color: var(--royal-ivory);
+  text-shadow: 0 1px 8px rgb(0 0 0 / 0.45);
+}
+
+.royal-stack--on-dark .royal-line--caption,
+.royal-stack--on-dark .royal-line--eyebrow {
+  color: var(--royal-gold);
+}
+
+.royal-line {
+  margin: 0;
+  max-width: 22rem;
+  text-wrap: balance;
+}
+
+.royal-line--eyebrow {
+  font-family: var(--font-body);
+  font-size: clamp(0.72rem, 2.8vw, 0.82rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--royal-gold);
+  line-height: 1.35;
+}
+
+.royal-line--title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 5.2vw, 1.55rem);
+  font-weight: 600;
+  color: var(--royal-maroon);
+  line-height: 1.25;
+}
+
+.royal-line--hero {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 9vw, 2.65rem);
+  font-weight: 600;
+  color: var(--royal-maroon);
+  line-height: 1.1;
+}
+
+.royal-line--venue {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 8vw, 2.4rem);
+  font-weight: 700;
+  color: var(--royal-ivory);
+  line-height: 1.15;
+  text-shadow: 0 2px 14px rgb(0 0 0 / 0.55);
+}
+
+.royal-line--body {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 3.8vw, 1.05rem);
+  color: var(--royal-soft);
+  line-height: 1.45;
+}
+
+.royal-line--caption {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 3.8vw, 1.1rem);
+  color: var(--royal-maroon);
+  line-height: 1.35;
+}
+
+.royal-line--telugu {
+  font-family: var(--font-telugu);
+  font-size: clamp(1rem, 4.2vw, 1.2rem);
+  color: var(--royal-maroon);
+  line-height: 1.5;
+}
+
+.royal-finale .royal-line--caption,
+.royal-finale .royal-line--body,
+.royal-finale .royal-line--eyebrow {
+  color: var(--royal-ivory);
+  text-shadow: 0 1px 10px rgb(0 0 0 / 0.55);
+}
+
+.royal-finale .royal-line--eyebrow {
+  color: var(--royal-gold);
+}
+
+.royal-finale__actions {
+  width: 100%;
+  max-width: 22rem;
+  margin-inline: auto;
+  padding: 0.75rem 0.5rem;
+  border-radius: 0.4rem;
+  background: rgb(26 16 12 / 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.royal-finale__actions .venue-action-btn {
+  color: var(--royal-ivory);
+  border-color: color-mix(in srgb, var(--royal-gold) 70%, transparent);
+  background: rgb(86 45 53 / 0.55);
+}
+
+.royal-finale__actions .type-caption {
+  color: var(--royal-gold);
+}
+
+.royal-replay {
+  margin-top: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--royal-gold);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--royal-gold) 55%, transparent);
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+}
+
+.royal-mangalyam {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding-bottom: 1.25rem;
+}
+
+.royal-mangalyam__img {
+  width: min(58%, 12.5rem);
+  height: auto;
+  filter: drop-shadow(0 8px 18px rgb(0 0 0 / 0.45));
+}
+
+.royal-saptapadi-steps {
+  list-style: none;
+  margin: 0.75rem auto 0;
+  padding: 0.65rem 0.85rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 0.75rem;
+  max-width: 21rem;
+  background: rgb(20 12 10 / 0.45);
+  border-radius: 0.35rem;
+  color: var(--royal-ivory);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+}
+
+.royal-saptapadi-steps span {
+  color: var(--royal-gold);
+  margin-right: 0.25rem;
+}
+
+.royal-petals {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.royal-petal {
+  position: absolute;
+  top: -12%;
+  border-radius: 60% 40% 60% 40%;
+  background: linear-gradient(135deg, #f2d6a0, #d78b97 55%, #c45c4a);
+  opacity: 0.55;
+  animation-name: royal-petal-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes royal-petal-fall {
+  0% { transform: translate3d(0, -10%, 0) rotate(0deg); opacity: 0; }
+  12% { opacity: 0.6; }
+  100% { transform: translate3d(18px, 110vh, 0) rotate(160deg); opacity: 0; }
+}
+
+.royal-flames {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.royal-flame {
+  position: absolute;
+  bottom: 11%;
+  width: 0.55rem;
+  height: 1.15rem;
+  border-radius: 50% 50% 40% 40%;
+  background: radial-gradient(circle at 50% 75%, #fff6c8 0%, #ffb347 35%, #e4572e 70%, transparent 100%);
+  filter: blur(0.3px);
+  animation: royal-flame-flicker 1.1s ease-in-out infinite;
+  opacity: 0.85;
+}
+
+.royal-flame--left { left: 11%; }
+.royal-flame--right { right: 11%; animation-delay: 0.35s; }
+
+@keyframes royal-flame-flicker {
+  0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.75; }
+  40% { transform: scaleY(1.18) scaleX(0.92); opacity: 1; }
+  70% { transform: scaleY(0.92) scaleX(1.08); opacity: 0.8; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .royal-petal,
+  .royal-flame {
+    animation: none !important;
+  }
+  .royal-scene__media {
+    transform: none !important;
+  }
+}
