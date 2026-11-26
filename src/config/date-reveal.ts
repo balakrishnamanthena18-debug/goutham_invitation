@@ -25,10 +25,10 @@ export const dateRevealConfig = {
   },
   copy: {
     eyebrow: "SAVE THE DATE",
-    headline: "Forever begins.",
-    supporting: "Two hearts. One sacred journey.",
+    headline: "Forever Begins",
+    supporting: "Scratch gently to reveal the auspicious moment.",
     blessing: "With the blessings of our families.",
-    teluguHeading: "శుభ వివాహ మహోత్సవం",
+    teluguHeading: "శుభ ముహూర్తం",
     scratchHint: "Gently scratch to reveal our wedding date.",
     scratchLabel: "Reveal\nour date",
     scratchCaption: "SCRATCH GENTLY",

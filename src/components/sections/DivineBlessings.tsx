@@ -22,11 +22,14 @@ import {
 export function DivineBlessings({
   active,
   revealKey = 0,
+  onReplayEntrance,
 }: {
   /** True after entrance reaches `entered`. */
   active: boolean;
   /** Bump on entrance replay to remount reveal animations. */
   revealKey?: number;
+  /** Discreet replay — restored after cinematic handoff settles. */
+  onReplayEntrance?: () => void;
 }) {
   const reduce = useSafeReducedMotion();
   const headingId = useId();
@@ -119,7 +122,7 @@ export function DivineBlessings({
                 <WeddingAnnouncement active={active} delay={2.5} />
               </div>
 
-              <div className="mt-auto flex flex-col items-center pt-5 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+              <div className="mt-auto flex flex-col items-center gap-3 pt-5 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
                 <motion.div
                   initial={{ opacity: 0 }}
                   animate={active ? { opacity: 1 } : { opacity: 0 }}
@@ -135,7 +138,6 @@ export function DivineBlessings({
                       className="text-[var(--color-dark-gold)]"
                     />
                   ) : (
-                    /* Phase 06 CTA hidden until date reveal exists — ornamental cue only */
                     <span
                       className="inline-flex flex-col items-center gap-0.5 text-[var(--color-dark-gold)]/70"
                       aria-hidden
@@ -145,6 +147,23 @@ export function DivineBlessings({
                     </span>
                   )}
                 </motion.div>
+
+                {onReplayEntrance ? (
+                  <motion.button
+                    type="button"
+                    className="type-caption text-[var(--color-muted-brown)] underline-offset-4 hover:text-[var(--color-dark-gold)] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)]"
+                    onClick={onReplayEntrance}
+                    aria-label="Replay the entrance"
+                    initial={{ opacity: 0 }}
+                    animate={active ? { opacity: 1 } : { opacity: 0 }}
+                    transition={{
+                      duration: reduce ? 0.15 : 0.35,
+                      delay: reduce ? 0 : 3.25,
+                    }}
+                  >
+                    Replay entrance
+                  </motion.button>
+                ) : null}
               </div>
             </motion.div>
           </SafeAreaContainer>

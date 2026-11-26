@@ -16,6 +16,11 @@ export function CinematicSection({
   minHeight = "auto",
   className = "",
   ariaLabel,
+  /**
+   * CSS 3D door leaves require ancestors without overflow:hidden / isolate,
+   * which flatten preserve-3d in WebKit/Blink.
+   */
+  allowOverflow = false,
 }: {
   id?: string;
   children: ReactNode;
@@ -23,6 +28,7 @@ export function CinematicSection({
   minHeight?: "auto" | "screen" | "comfortable";
   className?: string;
   ariaLabel?: string;
+  allowOverflow?: boolean;
 }) {
   const heightClass =
     minHeight === "screen"
@@ -31,11 +37,13 @@ export function CinematicSection({
         ? "min-h-[70dvh]"
         : "";
 
+  const containment = allowOverflow ? "overflow-visible" : "isolate overflow-hidden";
+
   return (
     <section
       id={id}
       aria-label={ariaLabel}
-      className={`relative isolate overflow-hidden ${themeClass[theme]} ${heightClass} ${className}`.trim()}
+      className={`relative ${containment} ${themeClass[theme]} ${heightClass} ${className}`.trim()}
     >
       {children}
     </section>

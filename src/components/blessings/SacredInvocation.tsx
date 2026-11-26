@@ -26,16 +26,16 @@ export function SacredInvocation({
       <TeluguText
         as="h2"
         variant="devotional"
-        className="text-[var(--color-royal-kumkum)]"
+        className="whitespace-normal text-[clamp(0.95rem,3.2vw,1.15rem)] text-[var(--color-royal-kumkum)]"
       >
         {copy.namahaTe}
       </TeluguText>
 
-      <div className="mt-3 space-y-0.5">
+      <div className="mt-3 space-y-1">
         {copy.invocationLines.map((line) => (
           <p
             key={line}
-            className="type-editorial text-[clamp(0.95rem,3.4vw,1.15rem)] text-[var(--color-rosewood)]"
+            className="type-editorial whitespace-nowrap text-[clamp(0.88rem,3vw,1.05rem)] tracking-[0.02em] text-[var(--color-rosewood)]"
           >
             {line}
           </p>

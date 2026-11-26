@@ -8,18 +8,16 @@ import { layerStyle } from "@/config/layers";
 export function EntranceControls({
   phase,
   onOpen,
-  onReplay,
   onSkip,
   busy = false,
 }: {
   phase: EntrancePhase;
   onOpen: () => void;
-  onReplay: () => void;
+  /** Replay lives discreetly after the cinematic handoff — not here. */
   onSkip?: () => void;
   busy?: boolean;
 }) {
   const showOpen = phase === "closed";
-  const showReplay = phase === "entered";
   const showSkip =
     Boolean(onSkip) &&
     (phase === "preparing" ||
@@ -48,18 +46,6 @@ export function EntranceControls({
             <span className="entrance-invite-ornament" aria-hidden>
               ❋
             </span>
-          </ElegantButton>
-        ) : null}
-
-        {showReplay ? (
-          <ElegantButton
-            variant="gold-outline"
-            className="min-w-[10rem] bg-[rgb(36_20_31_/0.35)] text-[var(--color-silk-ivory)] backdrop-blur-[2px]"
-            onClick={onReplay}
-            disabled={busy}
-            aria-label="Replay the entrance"
-          >
-            Replay entrance
           </ElegantButton>
         ) : null}
 

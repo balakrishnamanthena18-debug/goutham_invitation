@@ -273,7 +273,7 @@ export function EntranceSequenceLab() {
                   {p.label}
                 </LabBtn>
               ))}
-              <LabBtn onClick={skipToEntered}>Inner mandap</LabBtn>
+              <LabBtn onClick={skipToEntered}>Skip to entered</LabBtn>
             </div>
           </div>
 

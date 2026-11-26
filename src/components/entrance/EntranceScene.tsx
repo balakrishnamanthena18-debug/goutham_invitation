@@ -10,6 +10,9 @@ import type { EntranceSceneRefs } from "@/hooks/useEntranceSequence";
  * Layered temple stack with CSS 3D door leaves.
  * Closed look = emptyDoorway under opaque doors + frame — not the baked closed plate.
  * GSAP owns door/camera transforms via refs (not Motion).
+ *
+ * Important: ancestors must NOT use overflow:hidden / isolation during the door
+ * swing — those flatten preserve-3d in WebKit/Blink.
  */
 export function EntranceScene({
   bindRefs,
@@ -25,7 +28,6 @@ export function EntranceScene({
   const leftDoorRef = useRef<HTMLDivElement>(null);
   const rightDoorRef = useRef<HTMLDivElement>(null);
   const openDoorwayRef = useRef<HTMLDivElement>(null);
-  const mandapRef = useRef<HTMLDivElement>(null);
   const readabilityRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -34,7 +36,7 @@ export function EntranceScene({
       leftDoor: leftDoorRef.current,
       rightDoor: rightDoorRef.current,
       openDoorway: openDoorwayRef.current,
-      mandap: mandapRef.current,
+      mandap: null,
       readability: readabilityRef.current,
     });
   }, [bindRefs]);
@@ -53,30 +55,27 @@ export function EntranceScene({
         ref={cameraRef}
         className="entrance-camera absolute inset-0"
         style={{
-          transformOrigin: "50% 48%",
+          transformOrigin: entranceAnimation.camera.origin,
           transformStyle: "preserve-3d",
           willChange: "transform",
         }}
       >
-        {/* 1. Inner mandap */}
-        <div
-          ref={mandapRef}
-          className="absolute inset-0"
-          style={{ ...layerStyle("baseBackground"), opacity: 0 }}
-        >
-          <TempleDoorLayer assetId="entrance.innerMandap" priority />
-        </div>
-
-        {/* 2. Aperture-masked open doorway — always under doors */}
+        {/*
+          Z separation is required: inward rotateY sends free edges to −Z.
+          Without pushing the corridor back, swinging doors disappear behind it.
+        */}
         <div
           ref={openDoorwayRef}
           className="absolute inset-0"
-          style={layerStyle("architecturalBackground")}
+          style={{
+            ...layerStyle("architecturalBackground"),
+            transform: "translateZ(-72px)",
+          }}
         >
           <TempleDoorLayer assetId="entrance.emptyDoorway" priority />
         </div>
 
-        {/* 3–4. Independent door leaves (full-canvas alpha, hinge origins) */}
+        {/* L02–L03 — Door leaves at z≈0; hinge origins + preserve-3d */}
         <div
           ref={leftDoorRef}
           className="entrance-door-leaf absolute inset-0"
@@ -84,7 +83,6 @@ export function EntranceScene({
             ...layerStyle("mainSubject"),
             transformOrigin: hingeOrigin("left"),
             transformStyle: "preserve-3d",
-            backfaceVisibility: "hidden",
             willChange: "transform",
           }}
         >
@@ -97,26 +95,26 @@ export function EntranceScene({
             ...layerStyle("mainSubject"),
             transformOrigin: hingeOrigin("right"),
             transformStyle: "preserve-3d",
-            backfaceVisibility: "hidden",
             willChange: "transform",
           }}
         >
           <TempleDoorLayer assetId="entrance.rightDoor" priority />
         </div>
 
-        {/* 5. Stationary architecture — occludes rotating doors */}
+        {/* L04 — Frame stays in front of swinging leaves */}
         <div
           className="absolute inset-0"
-          style={layerStyle("architecturalForeground")}
+          style={{
+            ...layerStyle("architecturalForeground"),
+            transform: "translateZ(28px)",
+          }}
         >
           <TempleDoorLayer assetId="entrance.doorFrame" priority />
         </div>
 
-        {/* 5b. Atmosphere (flames / petals / dust) — after frame so lamps sit on architecture */}
         {atmosphere}
       </div>
 
-      {/* 6. Readability (fades with typography; outside camera zoom) */}
       <div
         ref={readabilityRef}
         className="entrance-readability pointer-events-none absolute inset-0"
@@ -149,5 +147,4 @@ export function EntranceScene({
   );
 }
 
-/** Helper type for lab particle counters */
 export type ParticleCountRef = MutableRefObject<number>;

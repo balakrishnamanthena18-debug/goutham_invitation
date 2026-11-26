@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useReducedMotion } from "motion/react";
 import { AudioControl } from "@/components/effects/AudioControl";
 import { EntranceAtmosphere } from "@/components/effects/EntranceAtmosphere";
 import { EntranceControls } from "@/components/entrance/EntranceControls";
@@ -9,28 +8,36 @@ import { EntranceScene } from "@/components/entrance/EntranceScene";
 import { EntranceTypography } from "@/components/entrance/EntranceTypography";
 import { CinematicSection } from "@/components/sections/CinematicSection";
 import type { EntrancePhase } from "@/config/entrance-animation";
-import { layerStyle } from "@/config/layers";
 import { weddingConfig } from "@/config/wedding";
 import { useEntranceAudio } from "@/hooks/useEntranceAudio";
 import { useEntranceSequence } from "@/hooks/useEntranceSequence";
+import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 
 export type GrandEntranceProps = {
-  /** Fired once when the entrance reaches `entered` (Phase 05 hook). */
+  /** Fired once when the entrance reaches `entered`. */
   onComplete?: () => void;
   onPhaseChange?: (phase: EntrancePhase) => void;
   /**
-   * Temporary post-enter welcome copy until Phase 05 mounts Ganesha blessings.
-   * Keep true during 04E; Phase 05 can pass false and render after the section.
+   * Temporary post-enter welcome copy — disabled once Divine Blessings owns the reveal.
    */
   showTemporaryWelcome?: boolean;
+  /** Register replay so a discreet post-handoff control can restore the entrance. */
+  onReplayReady?: (replay: () => void) => void;
+  /**
+   * When true, entrance is a fixed full-viewport scene that covers the page
+   * until the cinematic handoff releases it.
+   */
+  sceneLocked?: boolean;
 };
 
 export function GrandEntrance({
   onComplete,
   onPhaseChange,
   showTemporaryWelcome = true,
+  onReplayReady,
+  sceneLocked = false,
 }: GrandEntranceProps = {}) {
-  const reduce = useReducedMotion();
+  const reduce = useSafeReducedMotion();
   const typographyRef = useRef<HTMLDivElement>(null);
   const welcomeRef = useRef<HTMLDivElement>(null);
   const prevPhase = useRef<EntrancePhase>("closed");
@@ -54,6 +61,13 @@ export function GrandEntrance({
   }, [bindRefs, phase]);
 
   useEffect(() => {
+    onReplayReady?.(() => {
+      emit("replay");
+      replay();
+    });
+  }, [emit, onReplayReady, replay]);
+
+  useEffect(() => {
     const prev = prevPhase.current;
     if (phase === "preparing" && prev === "closed") {
       unlock();
@@ -67,14 +81,7 @@ export function GrandEntrance({
     }
     if (phase === "entered" && prev !== "entered") {
       emit("mandap-entered");
-      // Restore document scroll for Phase 05 content below / after entrance.
-      document.documentElement.style.overflow = "";
-      window.requestAnimationFrame(() => {
-        const replayBtn = document.querySelector<HTMLButtonElement>(
-          '[aria-label="Replay the entrance"]',
-        );
-        replayBtn?.focus({ preventScroll: true });
-      });
+      // Scroll unlock is owned by InvitationExperience after handoff — not here.
     }
     if (phase === "closed" && prev === "entered") {
       window.requestAnimationFrame(() => {
@@ -87,11 +94,6 @@ export function GrandEntrance({
     prevPhase.current = phase;
   }, [emit, phase, unlock]);
 
-  const handleReplay = () => {
-    emit("replay");
-    replay();
-  };
-
   const handleOpen = () => {
     void open();
   };
@@ -99,6 +101,11 @@ export function GrandEntrance({
   const { groom, bride } = weddingConfig.couple;
   const names = `${groom.firstName.en} & ${bride.firstName.en}`;
   const entered = phase === "entered";
+  const doorAnimating =
+    phase === "preparing" ||
+    phase === "opening" ||
+    phase === "revealed" ||
+    phase === "entering";
 
   return (
     <CinematicSection
@@ -106,7 +113,14 @@ export function GrandEntrance({
       theme="finale"
       minHeight="screen"
       ariaLabel={`Wedding invitation entrance for ${names}`}
-      className="entrance-shell"
+      allowOverflow
+      className={[
+        "entrance-shell",
+        sceneLocked ? "entrance-shell--scene-locked" : "",
+        doorAnimating ? "entrance-shell--doors-live" : "",
+      ]
+        .filter(Boolean)
+        .join(" ")}
     >
       <div className="entrance-ambiance" aria-hidden />
 
@@ -124,10 +138,7 @@ export function GrandEntrance({
           <div
             ref={welcomeRef}
             className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 text-center"
-            style={{
-              ...layerStyle("mainContent"),
-              opacity: 0,
-            }}
+            style={{ opacity: 0 }}
             aria-live="polite"
             aria-hidden={!showWelcome}
           >
@@ -138,9 +149,6 @@ export function GrandEntrance({
               <p className="type-couple mt-3 text-[var(--color-silk-ivory)]">
                 {names}
               </p>
-              <p className="type-caption mt-4 text-[var(--color-champagne)]">
-                A sacred journey begins.
-              </p>
             </div>
           </div>
         ) : (
@@ -150,7 +158,6 @@ export function GrandEntrance({
         <EntranceControls
           phase={phase}
           onOpen={handleOpen}
-          onReplay={handleReplay}
           onSkip={skipToEntered}
           busy={busy}
         />
@@ -160,7 +167,6 @@ export function GrandEntrance({
         ) : null}
       </div>
 
-      {/* Integration sentinel for Phase 05 — not guest-facing chrome */}
       <div
         id="entrance-integration-boundary"
         className="sr-only"
@@ -169,6 +175,7 @@ export function GrandEntrance({
         data-phase={phase}
         data-complete={entered ? "true" : "false"}
         data-reduced-motion={reduce === true ? "true" : "false"}
+        data-scene-locked={sceneLocked ? "true" : "false"}
       />
     </CinematicSection>
   );

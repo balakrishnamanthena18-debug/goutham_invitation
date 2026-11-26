@@ -128,11 +128,19 @@ export function useEntranceSequence(
 
   const resetTransforms = useCallback(() => {
     const r = refsRef.current;
-    setIf(r.leftDoor, { rotateY: 0, force3D: true });
-    setIf(r.rightDoor, { rotateY: 0, force3D: true });
-    setIf(r.camera, { scale: 1, yPercent: 0, force3D: true });
+    const persp = entranceAnimation.doorTransformPerspective;
+    setIf(r.leftDoor, {
+      rotateY: 0,
+      transformPerspective: persp,
+      force3D: true,
+    });
+    setIf(r.rightDoor, {
+      rotateY: 0,
+      transformPerspective: persp,
+      force3D: true,
+    });
+    setIf(r.camera, { scale: 1, xPercent: 0, yPercent: 0, force3D: true });
     setIf(r.openDoorway, { opacity: 1 });
-    setIf(r.mandap, { opacity: 0 });
     setIf(r.typography, { opacity: 1, y: 0 });
     setIf(r.readability, { opacity: 1 });
     setIf(r.welcome, { opacity: 0, y: 12 });
@@ -155,16 +163,24 @@ export function useEntranceSequence(
   const skipToEntered = useCallback(() => {
     killTimeline();
     const r = refsRef.current;
-    const { leftOpenDeg, rightOpenDeg, camera } = entranceAnimation;
-    setIf(r.leftDoor, { rotateY: leftOpenDeg, force3D: true });
-    setIf(r.rightDoor, { rotateY: rightOpenDeg, force3D: true });
+    const { leftOpenDeg, rightOpenDeg, camera, doorTransformPerspective } =
+      entranceAnimation;
+    setIf(r.leftDoor, {
+      rotateY: leftOpenDeg,
+      transformPerspective: doorTransformPerspective,
+      force3D: true,
+    });
+    setIf(r.rightDoor, {
+      rotateY: rightOpenDeg,
+      transformPerspective: doorTransformPerspective,
+      force3D: true,
+    });
     setIf(r.camera, {
       scale: camera.scale,
       yPercent: camera.yPercent,
       force3D: true,
     });
-    setIf(r.openDoorway, { opacity: 0 });
-    setIf(r.mandap, { opacity: 1 });
+    setIf(r.openDoorway, { opacity: 1 });
     setIf(r.typography, { opacity: 0 });
     setIf(r.readability, { opacity: 0 });
     setIf(r.welcome, { opacity: 1, y: 0 });
@@ -203,11 +219,19 @@ export function useEntranceSequence(
     (leftDeg: number, rightDeg: number) => {
       killTimeline();
       const r = refsRef.current;
-      setIf(r.leftDoor, { rotateY: leftDeg, force3D: true });
-      setIf(r.rightDoor, { rotateY: rightDeg, force3D: true });
-      setIf(r.camera, { scale: 1, yPercent: 0, force3D: true });
+      const persp = entranceAnimation.doorTransformPerspective;
+      setIf(r.leftDoor, {
+        rotateY: leftDeg,
+        transformPerspective: persp,
+        force3D: true,
+      });
+      setIf(r.rightDoor, {
+        rotateY: rightDeg,
+        transformPerspective: persp,
+        force3D: true,
+      });
+      setIf(r.camera, { scale: 1, xPercent: 0, yPercent: 0, force3D: true });
       setIf(r.openDoorway, { opacity: 1 });
-      setIf(r.mandap, { opacity: 0 });
       setIf(r.typography, { opacity: 0 });
       setIf(r.readability, { opacity: 0.35 });
       setIf(r.welcome, { opacity: 0 });
@@ -236,7 +260,24 @@ export function useEntranceSequence(
     killTimeline();
     resetTransforms();
 
+    const t = entranceAnimation.timing;
+    const { leftOpenDeg, rightOpenDeg, camera, doorTransformPerspective } =
+      entranceAnimation;
+
+    // Ensure perspective is stamped before any rotation (ancestor overflow can fail alone)
+    setIf(r.leftDoor, {
+      rotateY: 0,
+      transformPerspective: doorTransformPerspective,
+      force3D: true,
+    });
+    setIf(r.rightDoor, {
+      rotateY: 0,
+      transformPerspective: doorTransformPerspective,
+      force3D: true,
+    });
+
     if (reduce) {
+      const doorDur = entranceAnimation.reducedMotionDoorDuration;
       const tl = gsap.timeline({
         defaults: { ease: "power2.out" },
         onUpdate: () => syncDiagnostics(tl),
@@ -248,35 +289,43 @@ export function useEntranceSequence(
         },
       });
       timelineRef.current = tl;
-      setPhaseSafe("entering");
+      tl.add(() => setPhaseSafe("preparing"), 0);
       tl.to([r.typography, r.readability].filter(Boolean), {
         opacity: 0,
-        duration: entranceAnimation.reducedMotionDuration * 0.4,
-      })
-        .to(
-          r.mandap,
-          {
-            opacity: 1,
-            duration: entranceAnimation.reducedMotionDuration * 0.7,
-          },
-          0.05,
-        )
-        .to(
-          r.openDoorway,
-          {
-            opacity: 0,
-            duration: entranceAnimation.reducedMotionDuration * 0.5,
-          },
-          0.1,
-        )
-        .set(r.leftDoor, { rotateY: entranceAnimation.leftOpenDeg })
-        .set(r.rightDoor, { rotateY: entranceAnimation.rightOpenDeg })
-        .to(r.welcome, { opacity: 1, y: 0, duration: 0.25 }, "-=0.1");
+        duration: entranceAnimation.reducedMotionDuration * 0.45,
+      });
+      tl.add(() => setPhaseSafe("opening"));
+      tl.to(
+        r.leftDoor,
+        {
+          rotateY: leftOpenDeg,
+          duration: doorDur,
+          ease: "power2.out",
+          force3D: true,
+        },
+        "doors",
+      );
+      tl.to(
+        r.rightDoor,
+        {
+          rotateY: rightOpenDeg,
+          duration: doorDur,
+          ease: "power2.out",
+          force3D: true,
+        },
+        "doors",
+      );
+      tl.add(() => setPhaseSafe("revealed"));
+      tl.add(() => setPhaseSafe("entering"));
+      tl.to(r.camera, {
+        scale: camera.scale,
+        yPercent: camera.yPercent,
+        duration: 0.28,
+        force3D: true,
+      });
+      tl.to(r.welcome, { opacity: 1, y: 0, duration: 0.15 }, "-=0.05");
       return;
     }
-
-    const t = entranceAnimation.timing;
-    const { leftOpenDeg, rightOpenDeg, camera } = entranceAnimation;
 
     const tl = gsap.timeline({
       defaults: { ease: "power2.inOut" },
@@ -291,18 +340,17 @@ export function useEntranceSequence(
     });
     timelineRef.current = tl;
 
-    // Stage 1 — typography fade
+    // Typography dissolves; architecture + closed doors stay
     tl.add(() => setPhaseSafe("preparing"), 0);
     tl.to(
       [r.typography, r.readability].filter(Boolean),
-      { opacity: 0, y: -8, duration: t.typographyFade, ease: "power2.out" },
+      { opacity: 0, y: -6, duration: t.typographyFade, ease: "power2.out" },
       0,
     );
 
-    // Stage 2 — anticipation pause
     tl.to({}, { duration: t.anticipation });
 
-    // Stage 3 — doors open inward
+    // Heavy wooden doors open inward — must complete before handoff
     tl.add(() => setPhaseSafe("opening"));
     tl.to(
       r.leftDoor,
@@ -325,11 +373,11 @@ export function useEntranceSequence(
       `doors+=${t.doorStagger}`,
     );
 
-    // Stage 4 — hold revealed corridor
+    // Hold clean open doorway so the corridor is readable
     tl.add(() => setPhaseSafe("revealed"));
     tl.to({}, { duration: t.holdRevealed });
 
-    // Stage 5 — camera enter + mandap crossfade
+    // Camera push only after doors are fully open
     tl.add(() => setPhaseSafe("entering"));
     tl.to(
       r.camera,
@@ -337,28 +385,22 @@ export function useEntranceSequence(
         scale: camera.scale,
         yPercent: camera.yPercent,
         duration: t.cameraEnter,
-        ease: "power2.inOut",
+        ease: "power1.inOut",
         force3D: true,
       },
       "enter",
     );
-    tl.to(
-      r.mandap,
-      { opacity: 1, duration: t.cameraEnter * 0.85, ease: "power2.inOut" },
-      "enter+=0.15",
-    );
-    tl.to(
-      r.openDoorway,
-      { opacity: 0, duration: t.cameraEnter * 0.7, ease: "power2.inOut" },
-      "enter+=0.25",
-    );
 
-    // Stage 6 — settle + welcome
-    tl.to({}, { duration: t.settle * 0.35 });
+    tl.to({}, { duration: t.settle });
     tl.to(
       r.welcome,
-      { opacity: 1, y: 0, duration: t.settle, ease: "power2.out" },
-      "-=0.15",
+      {
+        opacity: 1,
+        y: 0,
+        duration: Math.max(0.15, t.settle),
+        ease: "power2.out",
+      },
+      "-=0.1",
     );
   }, [
     busy,

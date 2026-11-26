@@ -198,32 +198,33 @@ export function effectsActiveForPhase(phase: EntrancePhase): {
       return {
         ambientPetals: true,
         shower: false,
-        dust: true,
+        dust: false,
         flames: true,
         illumination: "closed",
       };
     case "preparing":
       return {
-        ambientPetals: true,
+        ambientPetals: false,
         shower: false,
-        dust: true,
+        dust: false,
         flames: true,
         illumination: "preparing",
       };
     case "opening":
     case "revealed":
       return {
-        ambientPetals: true,
-        shower: true,
-        dust: true,
+        // Keep doorway diagnosis clear — no dust/petals masking architecture
+        ambientPetals: false,
+        shower: false,
+        dust: false,
         flames: true,
         illumination: "opening",
       };
     case "entering":
       return {
-        ambientPetals: true,
-        shower: true,
-        dust: true,
+        ambientPetals: false,
+        shower: false,
+        dust: false,
         flames: true,
         illumination: "opening",
       };
@@ -231,7 +232,7 @@ export function effectsActiveForPhase(phase: EntrancePhase): {
       return {
         ambientPetals: true,
         shower: false,
-        dust: true,
+        dust: false,
         flames: true,
         illumination: "entered",
       };

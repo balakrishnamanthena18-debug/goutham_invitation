@@ -2,12 +2,14 @@
 
 ## Current status
 
-**Phase 10 complete — awaiting approval** — Confirmed printed-invitation content + venue live on `/`.
+**Phase-wise development paused** — cinematic visual correction awaiting manual approval (door 3D + Screen 2 gate fixed).
 
-- Public: http://localhost:3000/#wedding-venue
-- Venue lab: http://localhost:3000/dev/venue-lab
+- Report: `docs/cinematic-experience-correction.md`
+- Diagnostics: `docs/diagnostics/cinematic-correction/` (see `v2-*.png`)
+- Public: http://localhost:3000/
+- Entrance lab: http://localhost:3000/dev/entrance-lab
 
-**Next after approval:** Phase 11 — Functional RSVP (`#rsvp`).
+**Do not start Phase 11** until visual approval.
 
 ---
 
@@ -16,8 +18,9 @@
 | Phase | Status |
 | --- | --- |
 | 00–09 | Complete |
-| 10 | Complete — awaiting approval |
-| 11+ | Waiting |
+| 10 | Complete |
+| Cinematic correction | Awaiting visual approval |
+| 11+ | Paused |
 
 ---
 

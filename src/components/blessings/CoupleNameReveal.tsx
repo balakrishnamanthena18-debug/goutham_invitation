@@ -18,7 +18,7 @@ export function CoupleNameReveal({
   const step = reduce ? 0 : 0.18;
 
   const nameClass =
-    "type-couple block overflow-visible py-[0.12em] leading-[1.12] text-[clamp(3.15rem,14.5vw,4.85rem)] text-[var(--color-royal-kumkum)]";
+    "type-couple block overflow-visible py-[0.08em] leading-[1.14] text-[clamp(2.55rem,11.5vw,3.85rem)] text-[var(--color-royal-kumkum)]";
 
   return (
     <div className="mx-auto flex max-w-[22rem] flex-col items-center px-4 text-center">

@@ -421,15 +421,68 @@ body:has(.entrance-shell) {
     linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
 }
 
+/**
+ * Fixed full-viewport scene until cinematic handoff releases.
+ * Prevents Screen 2 from existing in document flow / peeking underneath.
+ */
+.entrance-shell--scene-locked {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+}
+
+.entrance-scene-spacer {
+  display: block;
+  width: 100%;
+  height: 100dvh;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/**
+ * During door swing: do not clip/flatten CSS 3D (overflow:hidden kills preserve-3d).
+ */
+.entrance-shell--doors-live,
+.entrance-shell--doors-live .entrance-stage-frame {
+  overflow: visible;
+  isolation: auto;
+}
+
 .entrance-ambiance {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 18% 50%, rgb(101 30 44 / 0.35), transparent 42%),
-    radial-gradient(ellipse at 82% 55%, rgb(73 39 24 / 0.3), transparent 40%),
-    linear-gradient(90deg, rgb(18 9 12 / 0.55) 0%, transparent 22%, transparent 78%, rgb(18 9 12 / 0.55) 100%);
+    radial-gradient(ellipse at 50% 42%, rgb(120 70 40 / 0.22), transparent 48%),
+    radial-gradient(ellipse at 12% 48%, rgb(101 30 44 / 0.42), transparent 46%),
+    radial-gradient(ellipse at 88% 52%, rgb(73 39 24 / 0.38), transparent 44%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.72) 0%, rgb(18 9 12 / 0.2) 18%, transparent 32%, transparent 68%, rgb(18 9 12 / 0.2) 82%, rgb(18 9 12 / 0.72) 100%);
   z-index: 0;
+}
+
+.entrance-ambiance::before,
+.entrance-ambiance::after {
+  content: "";
+  position: absolute;
+  top: 8%;
+  bottom: 8%;
+  width: min(18vw, 11rem);
+  pointer-events: none;
+  opacity: 0.35;
+  background:
+    linear-gradient(180deg, transparent 0%, rgb(80 42 28 / 0.55) 35%, rgb(60 28 32 / 0.4) 70%, transparent 100%);
+  filter: blur(18px);
+}
+
+.entrance-ambiance::before {
+  left: 0;
+}
+
+.entrance-ambiance::after {
+  right: 0;
 }
 
 .entrance-stage-frame {
@@ -439,17 +492,74 @@ body:has(.entrance-shell) {
   width: 100%;
   height: 100dvh;
   max-height: 100dvh;
+  /* Default clip for closed/settled; doors-live overrides to visible */
   overflow: hidden;
-  isolation: isolate;
+}
+
+.entrance-shell--scene-locked .entrance-stage-frame {
+  /* Keep 3D readable while locked; ambiance masks side bleed */
+  overflow: visible;
 }
 
 @media (min-width: 1024px) {
   .entrance-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: min(100%, calc(100dvh * 0.62));
+    max-width: 36rem;
     box-shadow:
-      0 0 0 1px rgb(195 160 100 / 0.18),
-      0 24px 64px rgb(0 0 0 / 0.45);
+      0 0 0 1px rgb(195 160 100 / 0.16),
+      0 28px 72px rgb(0 0 0 / 0.5),
+      0 0 120px rgb(120 60 40 / 0.12);
+  }
+}
+
+.cinematic-handoff {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: #12090c;
+  opacity: 0;
+  animation-name: cinematic-handoff-cycle;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: forwards;
+}
+
+.cinematic-handoff-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .cinematic-handoff-stage {
+    width: min(100%, calc(100dvh * 0.62));
+    max-width: 36rem;
+    margin-inline: auto;
+  }
+}
+
+@keyframes cinematic-handoff-cycle {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  62% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-handoff {
+    animation-timing-function: ease-out;
   }
 }
 
@@ -465,7 +575,7 @@ body:has(.entrance-shell) {
 .entrance-camera {
   position: absolute;
   inset: 0;
-  transform-origin: 50% 48%;
+  transform-origin: 50% 42%;
   transform-style: preserve-3d;
   will-change: transform;
 }
@@ -475,7 +585,8 @@ body:has(.entrance-shell) {
   position: absolute;
   inset: 0;
   transform-style: preserve-3d;
-  backface-visibility: hidden;
+  /* Prefer visible foreshortening over early cull during inward swing */
+  backface-visibility: visible;
   will-change: transform;
 }
 
@@ -640,13 +751,14 @@ body:has(.entrance-shell) {
 
 @media (min-width: 1024px) {
   .blessings-shell .blessings-stage-frame {
-    width: min(100%, calc(100dvh * 0.5625));
-    max-width: 30rem;
+    width: min(100%, calc(100dvh * 0.62));
+    max-width: 36rem;
     margin-left: auto;
     margin-right: auto;
     box-shadow:
-      0 0 0 1px rgb(195 160 100 / 0.18),
-      0 24px 64px rgb(0 0 0 / 0.45);
+      0 0 0 1px rgb(195 160 100 / 0.16),
+      0 28px 72px rgb(0 0 0 / 0.5),
+      0 0 120px rgb(120 60 40 / 0.12);
   }
 }
 
@@ -1145,6 +1257,12 @@ body:has(.entrance-shell) {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  /* Short dissolve still runs — timers own lifecycle; keep visible cover brief. */
+  .cinematic-handoff {
+    animation-duration: 420ms !important;
+    animation-iteration-count: 1 !important;
   }
 }
 

@@ -25,6 +25,8 @@ export function EntranceLab() {
   const [bg, setBg] = useState<PreviewBg>("dark");
   const [opacity, setOpacity] = useState(1);
   const [showMasterCompare, setShowMasterCompare] = useState(false);
+  const [alphaOnly, setAlphaOnly] = useState(false);
+  const [fxEnabled, setFxEnabled] = useState(false);
   const [doorState, setDoorState] = useState<EntranceLabDoorState>("closed");
   const [visible, setVisible] = useState<Record<EntranceLabLayerId, boolean>>(
     () =>
@@ -207,6 +209,22 @@ export function EntranceLab() {
                 />
                 Ghost original master
               </label>
+              <label className="flex items-center gap-2 text-xs text-[var(--text-secondary)]">
+                <input
+                  type="checkbox"
+                  checked={alphaOnly}
+                  onChange={(e) => setAlphaOnly(e.target.checked)}
+                />
+                Alpha inspection
+              </label>
+              <label className="flex items-center gap-2 text-xs text-[var(--text-secondary)]">
+                <input
+                  type="checkbox"
+                  checked={fxEnabled}
+                  onChange={(e) => setFxEnabled(e.target.checked)}
+                />
+                Atmosphere FX
+              </label>
             </div>
 
             <div className="mb-3 flex flex-wrap items-center gap-3">
@@ -240,6 +258,12 @@ export function EntranceLab() {
                 if (!visible[layer.id]) return null;
                 if (layer.id === "closedPlate" && showMasterCompare) return null;
                 if (
+                  !fxEnabled &&
+                  (layer.id === "flame" || layer.id === "petals")
+                ) {
+                  return null;
+                }
+                if (
                   (layer.id === "leftDoor" || layer.id === "rightDoor") &&
                   (doorState === "revealed" || doorState === "mandap")
                 ) {
@@ -253,12 +277,20 @@ export function EntranceLab() {
                 const style = isDoor
                   ? {
                       opacity,
+                      ...(alphaOnly
+                        ? { filter: "brightness(0) invert(1)" }
+                        : null),
                       ...doorDiagnosticStyle(
                         layer.id === "leftDoor" ? "left" : "right",
                         doorState,
                       ),
                     }
-                  : { opacity };
+                  : {
+                      opacity,
+                      ...(alphaOnly
+                        ? { filter: "brightness(0) invert(1)" }
+                        : null),
+                    };
 
                 return (
                   <img
@@ -275,7 +307,9 @@ export function EntranceLab() {
               Closed / Opening / Revealed / Entered diagnostic presets. Opening
               uses temporary rotateY only — not production animation. Open
               doorway interior is aperture-masked; master exterior stays on the
-              architecture frame.
+              architecture frame. Alpha inspection silhouettes opaque pixels
+              against the preview background. Atmosphere FX default off for
+              compositing diagnosis.
             </p>
 
             <section className="mt-8">

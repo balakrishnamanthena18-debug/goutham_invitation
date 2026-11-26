@@ -20,10 +20,14 @@ function assert(cond, msg) {
 
 const animPath = resolve(root, "src/config/entrance-animation.ts");
 const anim = readFileSync(animPath, "utf8");
-assert(anim.includes("leftOpenDeg: 84"), "left open +84 (inward)");
-assert(anim.includes("rightOpenDeg: -84"), "right open -84 (inward)");
+assert(anim.includes("leftOpenDeg: 88"), "left open +88 (inward)");
+assert(anim.includes("rightOpenDeg: -88"), "right open -88 (inward)");
 assert(anim.includes('perspectiveOrigin: "50% 46%"'), "perspective origin");
-assert(anim.includes("perspectivePx: 1600"), "perspective 1600");
+assert(anim.includes("perspectivePx: 1200"), "perspective 1200");
+assert(
+  anim.includes("doorTransformPerspective"),
+  "per-door GSAP transformPerspective",
+);
 
 const geom = JSON.parse(
   readFileSync(resolve(root, "src/config/entrance-geometry.json"), "utf8"),
@@ -52,9 +56,9 @@ assert(
 function freeZ(lx, deg) {
   return -lx * Math.sin((deg * Math.PI) / 180);
 }
-assert(freeZ(83, 84) < 0, "left free edge −Z at +84");
-assert(freeZ(-95, -84) < 0, "right free edge −Z at −84");
-assert(freeZ(83, -84) > 0, "left free edge +Z at −84 (rejected)");
+assert(freeZ(83, 88) < 0, "left free edge −Z at +88");
+assert(freeZ(-95, -88) < 0, "right free edge −Z at −88");
+assert(freeZ(83, -88) > 0, "left free edge +Z at −88 (rejected)");
 
 const events = readFileSync(resolve(root, "src/lib/entrance-events.ts"), "utf8");
 assert(
@@ -142,6 +146,59 @@ assert(
     invite.includes("dateSectionId"),
   "Phase 06 date reveal wired",
 );
+assert(invite.includes("CinematicHandoff"), "cinematic handoff mounted");
+assert(
+  !invite.includes("scrollIntoView"),
+  "entrance→blessings does not use visible scrollIntoView",
+);
+assert(invite.includes("onReplayEntrance"), "discreet replay wired to blessings");
+assert(invite.includes("downstreamReady"), "downstream gated until handoff");
+assert(invite.includes("sceneLocked"), "entrance scene lock during sequence");
+assert(
+  invite.includes("lockDocumentScroll") || invite.includes("overflow"),
+  "scroll gated during entrance",
+);
+
+const cinematicSection = readFileSync(
+  resolve(root, "src/components/sections/CinematicSection.tsx"),
+  "utf8",
+);
+assert(
+  cinematicSection.includes("allowOverflow"),
+  "CinematicSection can disable overflow flatten for doors",
+);
+
+const handoff = readFileSync(
+  resolve(root, "src/components/entrance/CinematicHandoff.tsx"),
+  "utf8",
+);
+assert(handoff.includes("BlessingScene"), "handoff dissolves into BlessingScene");
+assert(handoff.includes("cinematic-handoff"), "fixed viewport handoff class");
+
+const entranceCopy = readFileSync(
+  resolve(root, "src/components/entrance/EntranceTypography.tsx"),
+  "utf8",
+);
+assert(entranceCopy.includes("A Sacred Invitation"), "Screen 01 sacred invitation");
+assert(
+  !entranceCopy.includes("You are invited"),
+  "Screen 01 no oversized You are invited",
+);
+assert(
+  !entranceCopy.includes("groom.firstName") &&
+    !entranceCopy.includes("bride.firstName"),
+  "Screen 01 no couple-name block",
+);
+
+const scene = readFileSync(
+  resolve(root, "src/components/entrance/EntranceScene.tsx"),
+  "utf8",
+);
+assert(
+  !scene.includes("entrance.innerMandap"),
+  "mandap not composited inside doorway aperture",
+);
+assert(scene.includes("entrance.emptyDoorway"), "corridor plate under doors");
 
 const divine = readFileSync(
   resolve(root, "src/components/sections/DivineBlessings.tsx"),

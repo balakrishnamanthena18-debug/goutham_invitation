@@ -2,7 +2,8 @@ import entranceGeometry from "@/config/entrance-geometry.json";
 
 /** Phase 04C cinematic door sequence tokens. */
 export const entranceAnimation = {
-  perspectivePx: 1600,
+  /** Stronger perspective makes inward swing readable on mobile. */
+  perspectivePx: 1200,
   perspectiveOrigin: "50% 46%",
   /**
    * Inward open angles (degrees).
@@ -10,8 +11,10 @@ export const entranceAnimation = {
    * Left free edge is +x from hinge → needs +θ so z′ < 0 (into temple).
    * Right free edge is −x from hinge → needs −θ so z′ < 0.
    */
-  leftOpenDeg: 84,
-  rightOpenDeg: -84,
+  leftOpenDeg: 88,
+  rightOpenDeg: -88,
+  /** Per-leaf GSAP transformPerspective — more reliable than ancestor-only perspective. */
+  doorTransformPerspective: 1400,
   hinge: {
     left: {
       x: entranceGeometry.normalized.leftHinge.x,
@@ -23,21 +26,33 @@ export const entranceAnimation = {
     },
   },
   timing: {
-    /** Phase 04E polish — snappier feedback, still cinematic (~3.8s). */
-    typographyFade: 0.35,
-    anticipation: 0.22,
+    /**
+     * Cinematic correction timeline (~0–3.9s to camera settle;
+     * blessings dissolve continues in CinematicHandoff).
+     */
+    typographyFade: 0.4,
+    anticipation: 0.3,
     doorOpen: 1.65,
-    doorStagger: 0.05,
-    holdRevealed: 0.25,
-    cameraEnter: 0.8,
-    settle: 0.35,
+    doorStagger: 0.08,
+    holdRevealed: 0.45,
+    cameraEnter: 0.85,
+    settle: 0.25,
   },
   camera: {
-    /** Mild forward push through doorway (not a full-frame enlarge). */
-    scale: 1.2,
-    yPercent: -3,
+    /**
+     * Push toward corridor vanishing point (arch ≈50%/42%).
+     * Applied only after doors finish opening.
+     */
+    scale: 1.32,
+    yPercent: -4,
+    origin: "50% 42%",
   },
-  reducedMotionDuration: 0.5,
+  /** Short but still visible door swing for reduced-motion (not an instant cut). */
+  reducedMotionDoorDuration: 0.55,
+  reducedMotionDuration: 0.45,
+  /** Fixed-viewport blessings dissolve after doors/camera (not scrollIntoView). */
+  handoffDurationMs: 720,
+  handoffReducedMs: 300,
 } as const;
 
 export type EntrancePhase =
