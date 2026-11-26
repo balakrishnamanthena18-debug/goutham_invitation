@@ -9,10 +9,10 @@ export function SacredBlessingMessage() {
   return (
     <div className="mx-auto max-w-md px-2 text-center">
       <FadeIn delay={0.06}>
-        <div className="sacred-text-panel">
+        <div className="sacred-inscription sacred-inscription--footer">
           <p
             className="text-[clamp(0.98rem,3.4vw,1.15rem)] leading-relaxed"
-            style={{ fontFamily: "var(--font-display)", color: "#4b3022", fontWeight: 500 }}
+            style={{ fontFamily: "var(--font-display)", color: "#3d261c", fontWeight: 500 }}
           >
             With divine blessings, we begin our sacred journey.
           </p>
@@ -23,7 +23,7 @@ export function SacredBlessingMessage() {
             >
               <span
                 className="type-caption tracking-[0.16em]"
-                style={{ color: "#8a6528" }}
+                style={{ color: "#6b4a1e", fontWeight: 600 }}
               >
                 {copy.traditionsCueEn}
               </span>

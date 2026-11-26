@@ -220,6 +220,11 @@ export function useEntranceSequence(
       killTimeline();
       const r = refsRef.current;
       const persp = entranceAnimation.doorTransformPerspective;
+      const openAmt = Math.min(
+        1,
+        Math.max(Math.abs(leftDeg), Math.abs(rightDeg)) /
+          Math.abs(entranceAnimation.leftOpenDeg),
+      );
       setIf(r.leftDoor, {
         rotateY: leftDeg,
         transformPerspective: persp,
@@ -231,12 +236,13 @@ export function useEntranceSequence(
         force3D: true,
       });
       setIf(r.camera, { scale: 1, xPercent: 0, yPercent: 0, force3D: true });
-      setIf(r.openDoorway, { opacity: 1 });
-      setIf(r.typography, { opacity: 0 });
-      setIf(r.readability, { opacity: 0.35 });
+      /* Corridor only through the physical gap — not through wood alpha. */
+      setIf(r.openDoorway, { opacity: 0.55 + openAmt * 0.45 });
+      setIf(r.typography, { opacity: openAmt < 0.08 ? 1 : 0 });
+      setIf(r.readability, { opacity: openAmt < 0.08 ? 1 : 0.15 });
       setIf(r.welcome, { opacity: 0 });
       setAngles({ left: leftDeg, right: rightDeg });
-      setProgress(0);
+      setProgress(openAmt);
       setCameraProgress(0);
       setBusy(false);
       setPhaseSafe(leftDeg === 0 && rightDeg === 0 ? "closed" : "opening");
@@ -377,7 +383,7 @@ export function useEntranceSequence(
     tl.add(() => setPhaseSafe("revealed"));
     tl.to({}, { duration: t.holdRevealed });
 
-    // Camera push only after doors are fully open
+    // Camera push only after doors are fully open (modest scale avoids edge bleed)
     tl.add(() => setPhaseSafe("entering"));
     tl.to(
       r.camera,
@@ -390,6 +396,8 @@ export function useEntranceSequence(
       },
       "enter",
     );
+    /* Keep corridor fully opaque during dolly */
+    tl.set(r.openDoorway, { opacity: 1 }, "enter");
 
     tl.to({}, { duration: t.settle });
     tl.to(

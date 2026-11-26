@@ -28,10 +28,10 @@ export function FamilyIntroduction({
       <div className="family-stage-frame relative mx-auto">
         <FamilyScene />
 
-        <SafeAreaContainer className="family-content relative z-[1] flex flex-col px-5 pb-12 pt-8">
+        <SafeAreaContainer className="family-content relative z-[1] flex flex-col px-5 pb-10 pt-7">
           <FamilySectionHeading />
 
-          <div className="mt-6">
+          <div className="mt-4">
             <GroomIntroduction forceMonogram={forceMonogram} />
           </div>
 
@@ -39,13 +39,13 @@ export function FamilyIntroduction({
             <GoldDivider
               variant="lotus"
               tone="gold"
-              className="mx-auto mt-7 mb-7 opacity-85"
+              className="mx-auto mt-5 mb-5 opacity-90"
             />
           </FadeIn>
 
           <BrideIntroduction forceMonogram={forceMonogram} />
 
-          <div className="mt-8">
+          <div className="mt-6">
             <FamilyBlessingMessage />
           </div>
         </SafeAreaContainer>

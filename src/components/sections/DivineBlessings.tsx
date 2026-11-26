@@ -135,11 +135,11 @@ export function DivineBlessings({
                     <ScrollIndicator
                       label="Reveal our date"
                       onActivate={goToDateBoundary}
-                      className="text-[var(--color-dark-gold)]"
+                      className="blessings-scroll-cue"
                     />
                   ) : (
                     <span
-                      className="inline-flex flex-col items-center gap-0.5 text-[var(--color-dark-gold)]/70"
+                      className="blessings-scroll-cue inline-flex flex-col items-center gap-0.5 opacity-80"
                       aria-hidden
                     >
                       <span className="block h-1.5 w-1.5 rotate-45 border-b border-r border-current" />
@@ -151,7 +151,7 @@ export function DivineBlessings({
                 {onReplayEntrance ? (
                   <motion.button
                     type="button"
-                    className="type-caption text-[var(--color-muted-brown)] underline-offset-4 hover:text-[var(--color-dark-gold)] hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)]"
+                    className="blessings-replay type-caption underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)]"
                     onClick={onReplayEntrance}
                     aria-label="Replay the entrance"
                     initial={{ opacity: 0 }}

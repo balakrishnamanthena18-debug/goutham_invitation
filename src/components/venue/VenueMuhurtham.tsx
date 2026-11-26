@@ -12,7 +12,7 @@ export function VenueMuhurtham() {
   return (
     <FadeIn>
       <div className="venue-plaque mx-auto mt-8 max-w-[18rem] px-4 py-5 text-center">
-        <p className="type-eyebrow tracking-[0.28em] text-[var(--color-dark-gold)]">
+        <p className="type-eyebrow tracking-[0.28em]">
           {parts.weekdayEn}
         </p>
         <p

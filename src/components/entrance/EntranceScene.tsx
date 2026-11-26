@@ -1,10 +1,26 @@
 "use client";
 
-import { useEffect, useRef, type MutableRefObject, type ReactNode } from "react";
+import { useEffect, useRef, type CSSProperties, type MutableRefObject, type ReactNode } from "react";
 import { TempleDoorLayer } from "@/components/entrance/TempleDoorLayer";
+import { getAsset } from "@/config/assets";
 import { hingeOrigin, entranceAnimation } from "@/config/entrance-animation";
 import { layerStyle } from "@/config/layers";
 import type { EntranceSceneRefs } from "@/hooks/useEntranceSequence";
+
+function doorBackplaneStyle(assetId: string): CSSProperties | undefined {
+  const src = getAsset(assetId)?.optimizedPath;
+  if (!src) return undefined;
+  return {
+    WebkitMaskImage: `url(${src})`,
+    maskImage: `url(${src})`,
+    WebkitMaskSize: "cover",
+    maskSize: "cover",
+    WebkitMaskPosition: "center",
+    maskPosition: "center",
+    WebkitMaskRepeat: "no-repeat",
+    maskRepeat: "no-repeat",
+  };
+}
 
 /**
  * Layered temple stack with CSS 3D door leaves.
@@ -69,7 +85,7 @@ export function EntranceScene({
           className="absolute inset-0"
           style={{
             ...layerStyle("architecturalBackground"),
-            transform: "translateZ(-72px)",
+            transform: "translateZ(-88px)",
           }}
         >
           <TempleDoorLayer assetId="entrance.emptyDoorway" priority />
@@ -86,6 +102,12 @@ export function EntranceScene({
             willChange: "transform",
           }}
         >
+          {/* Masked teak fill — blocks corridor glow through soft PNG alpha */}
+          <div
+            className="entrance-door-backplane"
+            style={doorBackplaneStyle("entrance.leftDoor")}
+            aria-hidden
+          />
           <TempleDoorLayer assetId="entrance.leftDoor" priority />
         </div>
         <div
@@ -98,6 +120,11 @@ export function EntranceScene({
             willChange: "transform",
           }}
         >
+          <div
+            className="entrance-door-backplane"
+            style={doorBackplaneStyle("entrance.rightDoor")}
+            aria-hidden
+          />
           <TempleDoorLayer assetId="entrance.rightDoor" priority />
         </div>
 
@@ -114,6 +141,11 @@ export function EntranceScene({
 
         {atmosphere}
       </div>
+
+      {/* Fixed 2D masks outside the camera — cover side/bottom spill without flattening 3D */}
+      <div className="entrance-bleed-mask entrance-bleed-mask--left" aria-hidden />
+      <div className="entrance-bleed-mask entrance-bleed-mask--right" aria-hidden />
+      <div className="entrance-bleed-mask entrance-bleed-mask--bottom" aria-hidden />
 
       <div
         ref={readabilityRef}

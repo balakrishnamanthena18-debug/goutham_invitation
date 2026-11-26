@@ -29,22 +29,24 @@ export function BrideIntroduction({
       </FadeIn>
 
       <FadeIn delay={0.18}>
-        <h3
-          id="bride-name"
-          className="mt-4 text-[clamp(2.35rem,9.5vw,3rem)] leading-[1.1] text-[var(--color-royal-kumkum)]"
-          style={{ fontFamily: "var(--font-script)", color: "#591c26" }}
-        >
-          {name}
-        </h3>
-        {person.teluguName?.trim() ? (
-          <TeluguText
-            as="p"
-            variant="body"
-            className="mt-1 text-[var(--color-rosewood)]"
+        <div className="family-name-block">
+          <h3
+            id="bride-name"
+            className="text-[clamp(2.2rem,9vw,2.85rem)] leading-[1.08] text-[var(--color-royal-kumkum)]"
+            style={{ fontFamily: "var(--font-script)", color: "#591c26" }}
           >
-            {person.teluguName.trim()}
-          </TeluguText>
-        ) : null}
+            {name}
+          </h3>
+          {person.teluguName?.trim() ? (
+            <TeluguText
+              as="p"
+              variant="body"
+              className="mt-0.5 text-[var(--color-rosewood)]"
+            >
+              {person.teluguName.trim()}
+            </TeluguText>
+          ) : null}
+        </div>
       </FadeIn>
 
       <FadeIn delay={0.24}>

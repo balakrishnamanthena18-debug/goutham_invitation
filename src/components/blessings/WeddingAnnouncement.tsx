@@ -22,35 +22,35 @@ export function WeddingAnnouncement({
 
   return (
     <motion.div
-      className="mx-auto flex max-w-[20rem] flex-col items-center px-4 text-center"
+      className="blessings-lower-shade mx-auto flex max-w-[20rem] flex-col items-center px-4 text-center"
       initial={{ opacity: 0, y: reduce ? 0 : 10 }}
       animate={active ? { opacity: 1, y: 0 } : { opacity: 0, y: reduce ? 0 : 10 }}
       transition={{ duration, delay: reduce ? 0 : delay, ease: [0.22, 1, 0.36, 1] }}
     >
       <div className="flex w-36 items-center gap-2" aria-hidden>
-        <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_55%,transparent)]" />
+        <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_65%,transparent)]" />
         <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-antique-gold)]" />
-        <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_55%,transparent)]" />
+        <span className="h-px flex-1 bg-[color-mix(in_srgb,var(--color-antique-gold)_65%,transparent)]" />
       </div>
 
       <TeluguText
         as="h3"
         variant="heading"
-        className="mt-3.5 text-[clamp(1.45rem,5vw,1.85rem)] font-semibold text-[var(--color-royal-kumkum)]"
+        className="blessings-wedding-te mt-3.5 text-[clamp(1.45rem,5vw,1.85rem)] font-semibold"
       >
         {copy.weddingTe}
       </TeluguText>
 
       {showAncestral && ancestral ? (
         <div className="mt-3 max-w-[18rem]">
-          <p className="text-[0.78rem] leading-relaxed tracking-[0.02em] text-[var(--color-rosewood)]">
+          <p className="blessings-ancestral-en text-[0.82rem] leading-relaxed tracking-[0.02em]">
             {ancestral.en}
           </p>
           {ancestral.te ? (
             <TeluguText
               as="p"
               variant="body"
-              className="mt-1.5 text-[0.8rem] leading-relaxed text-[var(--color-rosewood)]"
+              className="blessings-ancestral mt-1.5 text-[0.84rem] leading-relaxed"
             >
               {ancestral.te}
             </TeluguText>

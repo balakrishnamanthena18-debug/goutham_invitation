@@ -41,18 +41,18 @@ export const entranceAnimation = {
   camera: {
     /**
      * Push toward corridor vanishing point (arch ≈50%/42%).
-     * Applied only after doors finish opening.
+     * Kept modest to avoid bottom clipping / side bleed during dolly.
      */
-    scale: 1.32,
-    yPercent: -4,
+    scale: 1.24,
+    yPercent: -2,
     origin: "50% 42%",
   },
   /** Short but still visible door swing for reduced-motion (not an instant cut). */
   reducedMotionDoorDuration: 0.55,
   reducedMotionDuration: 0.45,
   /** Fixed-viewport blessings dissolve after doors/camera (not scrollIntoView). */
-  handoffDurationMs: 720,
-  handoffReducedMs: 300,
+  handoffDurationMs: 900,
+  handoffReducedMs: 360,
 } as const;
 
 export type EntrancePhase =

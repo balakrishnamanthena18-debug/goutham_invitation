@@ -10,7 +10,7 @@ export function SacredHeading() {
   return (
     <header className="mx-auto max-w-md px-2 text-center">
       <FadeIn>
-        <div className="sacred-text-panel">
+        <div className="sacred-inscription">
           <TeluguText
             as="h2"
             variant="heading"

@@ -455,11 +455,18 @@ body:has(.entrance-shell) {
 
 /**
  * During door swing: do not clip/flatten CSS 3D (overflow:hidden kills preserve-3d).
+ * Camera dolly re-enables clipping so scaled plates cannot bleed past the stage.
  */
-.entrance-shell--doors-live,
-.entrance-shell--doors-live .entrance-stage-frame {
+.entrance-shell--doors-swinging,
+.entrance-shell--doors-swinging .entrance-stage-frame {
   overflow: visible;
   isolation: auto;
+}
+
+.entrance-shell--doors-live.entrance-shell--camera-enter .entrance-stage-frame,
+.entrance-shell--doors-live:not(.entrance-shell--doors-swinging) .entrance-stage-frame {
+  overflow: hidden;
+  isolation: isolate;
 }
 
 .entrance-ambiance {
@@ -507,8 +514,12 @@ body:has(.entrance-shell) {
   overflow: hidden;
 }
 
-.entrance-shell--scene-locked .entrance-stage-frame {
-  /* Keep 3D readable while locked; ambiance masks side bleed */
+.entrance-shell--scene-locked:not(.entrance-shell--doors-swinging) .entrance-stage-frame {
+  overflow: hidden;
+}
+
+.entrance-shell--scene-locked.entrance-shell--doors-swinging .entrance-stage-frame {
+  /* Keep 3D readable while leaves swing; bleed masks cover spill */
   overflow: visible;
 }
 
@@ -531,7 +542,10 @@ body:has(.entrance-shell) {
   display: flex;
   align-items: stretch;
   justify-content: center;
-  background: #12090c;
+  /* Warm temple tone — avoid black flash between entrance and blessings */
+  background:
+    radial-gradient(ellipse at 50% 35%, rgb(90 58 36 / 0.55), transparent 55%),
+    linear-gradient(180deg, #2a1814 0%, #1a100e 55%, #140c0a 100%);
   opacity: 0;
   animation-name: cinematic-handoff-cycle;
   animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
@@ -543,6 +557,7 @@ body:has(.entrance-shell) {
   width: 100%;
   height: 100%;
   overflow: hidden;
+  transform-origin: 50% 42%;
 }
 
 @media (min-width: 1024px) {
@@ -556,15 +571,19 @@ body:has(.entrance-shell) {
 @keyframes cinematic-handoff-cycle {
   0% {
     opacity: 0;
+    transform: scale(1.02);
   }
-  35% {
+  28% {
     opacity: 1;
+    transform: scale(1);
   }
-  62% {
+  58% {
     opacity: 1;
+    transform: scale(1);
   }
   100% {
     opacity: 0;
+    transform: scale(1);
   }
 }
 
@@ -599,6 +618,84 @@ body:has(.entrance-shell) {
   /* Prefer visible foreshortening over early cull during inward swing */
   backface-visibility: visible;
   will-change: transform;
+}
+
+.entrance-door-backplane {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, #4a2e1c 0%, #2e1a12 48%, #24140e 100%);
+}
+
+.entrance-bleed-mask {
+  position: absolute;
+  pointer-events: none;
+  z-index: 6;
+}
+
+.entrance-bleed-mask--left,
+.entrance-bleed-mask--right {
+  top: 0;
+  bottom: 0;
+  width: clamp(1.25rem, 4.5vw, 2.75rem);
+  background: linear-gradient(
+    90deg,
+    rgb(18 9 12 / 0.92) 0%,
+    rgb(18 9 12 / 0.45) 55%,
+    transparent 100%
+  );
+}
+
+.entrance-bleed-mask--left {
+  left: 0;
+}
+
+.entrance-bleed-mask--right {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.entrance-bleed-mask--bottom {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(2.5rem, 9vh, 5.5rem);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgb(18 9 12 / 0.35) 45%,
+    rgb(18 9 12 / 0.78) 100%
+  );
+}
+
+/* Soften threshold seam while leaves swing */
+.entrance-shell--doors-live .entrance-camera::after {
+  content: "";
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  bottom: 18%;
+  height: 4.5%;
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgb(30 18 14 / 0.35) 55%,
+    rgb(30 18 14 / 0.55) 100%
+  );
+  filter: blur(1.5px);
+}
+
+.entrance-shell--camera-enter .entrance-bleed-mask--bottom {
+  height: clamp(3.25rem, 11vh, 6.5rem);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgb(18 9 12 / 0.45) 40%,
+    rgb(18 9 12 / 0.88) 100%
+  );
 }
 
 /* Identical fit/position on every registered plate keeps closed composite aligned. */
@@ -758,6 +855,9 @@ body:has(.entrance-shell) {
   margin-inline: auto;
   width: 100%;
   min-height: 100dvh;
+  /* Continue warm stone into shell — avoid taupe strip under stage */
+  background:
+    linear-gradient(180deg, transparent 70%, rgb(36 20 16 / 0.55) 100%);
 }
 
 @media (min-width: 1024px) {
@@ -774,20 +874,74 @@ body:has(.entrance-shell) {
 }
 
 .blessings-readability {
+  /* Soft architectural shading — no hard ivory/taupe floor band */
   background:
     radial-gradient(
-      ellipse 62% 48% at 50% 40%,
-      rgb(247 235 213 / 0.38) 0%,
-      rgb(247 235 213 / 0.12) 52%,
+      ellipse 62% 48% at 50% 38%,
+      rgb(247 235 213 / 0.34) 0%,
+      rgb(247 235 213 / 0.1) 52%,
       transparent 76%
+    ),
+    radial-gradient(
+      ellipse 90% 42% at 50% 92%,
+      rgb(32 16 14 / 0.58) 0%,
+      rgb(32 16 14 / 0.28) 40%,
+      transparent 74%
     ),
     linear-gradient(
       180deg,
       transparent 0%,
-      transparent 62%,
-      color-mix(in srgb, var(--color-silk-ivory) 45%, transparent) 82%,
-      var(--color-silk-ivory) 100%
+      transparent 72%,
+      rgb(36 20 16 / 0.2) 90%,
+      rgb(28 14 12 / 0.38) 100%
     );
+}
+
+.blessings-lower-shade {
+  position: relative;
+  isolation: isolate;
+}
+
+.blessings-lower-shade::before {
+  content: "";
+  position: absolute;
+  inset: -1.5rem -1.75rem -1.85rem;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 46% / 32%;
+  background:
+    radial-gradient(
+      ellipse 78% 72% at 50% 52%,
+      rgb(28 14 12 / 0.72) 0%,
+      rgb(28 14 12 / 0.42) 42%,
+      rgb(28 14 12 / 0.12) 70%,
+      transparent 88%
+    );
+}
+
+.blessings-lower-shade .blessings-ancestral,
+.blessings-lower-shade .blessings-wedding-te {
+  color: var(--color-silk-ivory);
+  text-shadow:
+    0 1px 2px rgb(20 10 8 / 0.55),
+    0 0 18px rgb(20 10 8 / 0.35);
+}
+
+.blessings-lower-shade .blessings-ancestral-en {
+  color: color-mix(in srgb, var(--color-silk-ivory) 92%, var(--color-champagne));
+  text-shadow:
+    0 1px 2px rgb(20 10 8 / 0.5),
+    0 0 14px rgb(20 10 8 / 0.3);
+}
+
+.blessings-scroll-cue {
+  color: color-mix(in srgb, var(--color-champagne) 70%, var(--color-antique-gold)) !important;
+  text-shadow: 0 1px 3px rgb(20 10 8 / 0.45);
+}
+
+.blessings-replay {
+  color: color-mix(in srgb, var(--color-silk-ivory) 78%, var(--color-champagne)) !important;
+  text-shadow: 0 1px 2px rgb(20 10 8 / 0.4);
 }
 
 .blessings-ganesha img {
@@ -894,15 +1048,49 @@ body:has(.entrance-shell) {
   }
 }
 
-/* Full-height ivory wash so long family copy never falls into dark shell */
+/* Warm parchment wash — keep plate richer, type still readable */
 .family-readability {
   background:
+    radial-gradient(
+      ellipse 70% 42% at 50% 18%,
+      rgb(255 236 200 / 0.22) 0%,
+      transparent 70%
+    ),
     linear-gradient(
       180deg,
-      rgb(247 235 213 / 0.3) 0%,
-      rgb(247 235 213 / 0.4) 40%,
-      rgb(247 235 213 / 0.58) 100%
+      rgb(247 235 213 / 0.22) 0%,
+      rgb(247 235 213 / 0.28) 38%,
+      rgb(247 235 213 / 0.42) 100%
     );
+}
+
+.family-arch-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-inline: auto;
+  width: min(100%, 16rem);
+}
+
+.family-arch-ornament::before,
+.family-arch-ornament::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-antique-gold) 70%, transparent)
+  );
+}
+
+.family-arch-ornament span {
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--color-antique-gold) 75%, transparent);
+  transform: rotate(45deg);
+  background: color-mix(in srgb, var(--color-silk-ivory) 55%, transparent);
 }
 
 .family-shell .family-stage-frame > .safe-area,
@@ -981,37 +1169,108 @@ body:has(.entrance-shell) {
 }
 
 .sacred-readability {
-  /* Keep mandap rich — only gentle top/bottom ivory for kumkum type */
+  /* Localized inscription niches — mandap stays rich in the center */
   background:
+    radial-gradient(
+      ellipse 78% 22% at 50% 12%,
+      rgb(247 235 213 / 0.5) 0%,
+      rgb(247 235 213 / 0.18) 55%,
+      transparent 78%
+    ),
+    radial-gradient(
+      ellipse 82% 26% at 50% 90%,
+      rgb(247 235 213 / 0.48) 0%,
+      rgb(247 235 213 / 0.16) 52%,
+      transparent 78%
+    ),
     linear-gradient(
       180deg,
-      rgb(247 235 213 / 0.48) 0%,
-      rgb(247 235 213 / 0.18) 24%,
-      transparent 42%,
-      transparent 62%,
-      rgb(247 235 213 / 0.28) 82%,
-      rgb(247 235 213 / 0.55) 100%
+      rgb(247 235 213 / 0.2) 0%,
+      transparent 28%,
+      transparent 72%,
+      rgb(247 235 213 / 0.18) 100%
     );
 }
 
-.sacred-text-panel {
+/**
+ * Carved stone / silk niche — soft edge blend into mandap, not a card.
+ */
+.sacred-inscription {
+  position: relative;
   margin-inline: auto;
-  max-width: 22rem;
-  padding: 0.95rem 1.1rem;
-  border-radius: 0.15rem;
-  background: #f7ebd5;
-  border: 1px solid color-mix(in srgb, #c5a064 45%, transparent);
-  box-shadow: 0 10px 32px rgb(37 21 16 / 0.18);
-  color: #4b3022;
+  max-width: 21.5rem;
+  padding: 1.05rem 1.5rem 1.15rem;
+  color: #3d261c;
+  background:
+    radial-gradient(
+      ellipse 95% 85% at 50% 42%,
+      rgb(248 236 214 / 0.82) 0%,
+      rgb(236 218 188 / 0.55) 48%,
+      rgb(210 180 140 / 0.12) 78%,
+      transparent 100%
+    );
+  border: none;
+  border-radius: 0;
+  -webkit-mask-image: radial-gradient(
+    ellipse 92% 78% at 50% 50%,
+    #000 42%,
+    rgb(0 0 0 / 0.75) 68%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 92% 78% at 50% 50%,
+    #000 42%,
+    rgb(0 0 0 / 0.75) 68%,
+    transparent 100%
+  );
+  box-shadow: none;
 }
 
-.sacred-text-panel h2,
-.sacred-text-panel p {
+.sacred-inscription::before {
+  content: "";
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 18%;
+  bottom: 18%;
+  pointer-events: none;
+  border-top: 1px solid color-mix(in srgb, var(--color-antique-gold) 38%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-antique-gold) 28%, transparent);
+  opacity: 0.65;
+}
+
+.sacred-inscription h2,
+.sacred-inscription p {
+  position: relative;
+  z-index: 1;
   color: #591c26;
+  text-shadow: 0 1px 0 rgb(255 248 235 / 0.35);
+}
+
+.sacred-inscription--footer {
+  padding-block: 1.1rem 1.2rem;
+  background:
+    radial-gradient(
+      ellipse 95% 88% at 50% 48%,
+      rgb(248 236 214 / 0.86) 0%,
+      rgb(236 218 188 / 0.58) 50%,
+      rgb(210 180 140 / 0.1) 80%,
+      transparent 100%
+    );
 }
 
 .family-content {
-  background: color-mix(in srgb, #f7ebd5 82%, transparent);
+  background:
+    radial-gradient(
+      ellipse 80% 30% at 50% 8%,
+      rgb(255 232 190 / 0.2) 0%,
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, #f7ebd5 42%, transparent) 0%,
+      color-mix(in srgb, #f3e4c8 58%, transparent) 100%
+    );
 }
 
 .family-content h3 {
@@ -1021,7 +1280,16 @@ body:has(.entrance-shell) {
 
 .family-content p,
 .family-content [lang="te"] {
-  color: #4b3022;
+  color: #3d261c;
+}
+
+.family-name-block {
+  margin-top: 0.85rem;
+}
+
+.family-parents {
+  color: #2a1810 !important;
+  font-weight: 600;
 }
 
 /* Breathing room over mandap altar without covering baked kalasam / deepams */
@@ -1271,19 +1539,26 @@ body:has(.entrance-shell) {
 }
 
 .venue-shell .type-eyebrow {
-  color: var(--color-dark-gold);
+  color: #6b4a1e;
 }
 
 .venue-shell .type-caption,
 .venue-shell .type-editorial {
-  color: var(--color-rosewood);
+  color: #3d261c;
+}
+
+.venue-shell .venue-blessing-line {
+  color: #6b4a1e;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 .venue-plaque {
-  border: 1px solid rgb(184 148 80 / 0.35);
+  border: 1px solid rgb(140 100 40 / 0.42);
   border-radius: 0.35rem;
   background:
-    linear-gradient(180deg, rgb(255 250 240 / 0.75), rgb(245 232 210 / 0.55));
+    linear-gradient(180deg, rgb(255 250 240 / 0.88), rgb(245 232 210 / 0.72));
+  box-shadow: inset 0 1px 0 rgb(255 252 245 / 0.65);
 }
 
 .venue-action-btn {

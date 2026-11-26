@@ -1,0 +1,30 @@
+{
+  "checkpointBase": "a0ed8e7",
+  "phase": 11,
+  "capturedAt": "2026-11-26T08:16:23.034Z",
+  "lintOk": true,
+  "typecheckOk": true,
+  "buildOk": true,
+  "results": [
+    {
+      "key": "390x844",
+      "overflow": false
+    },
+    {
+      "key": "320x568",
+      "overflow": false
+    },
+    {
+      "key": "375x667",
+      "overflow": false
+    },
+    {
+      "key": "430x932",
+      "overflow": false
+    },
+    {
+      "key": "desktop-1440",
+      "overflow": false
+    }
+  ]
+}

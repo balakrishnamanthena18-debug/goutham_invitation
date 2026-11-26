@@ -101,11 +101,10 @@ export function GrandEntrance({
   const { groom, bride } = weddingConfig.couple;
   const names = `${groom.firstName.en} & ${bride.firstName.en}`;
   const entered = phase === "entered";
-  const doorAnimating =
-    phase === "preparing" ||
-    phase === "opening" ||
-    phase === "revealed" ||
-    phase === "entering";
+  /** Full swing needs overflow relief; camera dolly re-clips to prevent edge bleed. */
+  const doorsSwinging = phase === "preparing" || phase === "opening";
+  const doorsLive =
+    doorsSwinging || phase === "revealed" || phase === "entering";
 
   return (
     <CinematicSection
@@ -117,7 +116,9 @@ export function GrandEntrance({
       className={[
         "entrance-shell",
         sceneLocked ? "entrance-shell--scene-locked" : "",
-        doorAnimating ? "entrance-shell--doors-live" : "",
+        doorsLive ? "entrance-shell--doors-live" : "",
+        doorsSwinging ? "entrance-shell--doors-swinging" : "",
+        phase === "entering" ? "entrance-shell--camera-enter" : "",
       ]
         .filter(Boolean)
         .join(" ")}

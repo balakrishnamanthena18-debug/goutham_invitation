@@ -18,7 +18,7 @@ export function VenueLunch() {
         >
           {lunch.labelTe}
         </TeluguText>
-        <p className="type-eyebrow mt-2 tracking-[0.22em] text-[var(--color-dark-gold)]">
+        <p className="type-eyebrow mt-2 tracking-[0.22em]">
           {lunch.labelEn}
         </p>
         <p className="type-editorial mt-2 text-[var(--color-rosewood)]">

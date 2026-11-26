@@ -29,7 +29,7 @@ export function SacredBeginning() {
         <SacredScene />
         <SacredFlame />
 
-        <SafeAreaContainer className="sacred-content relative z-[1] flex min-h-[85dvh] flex-col justify-between px-5 pb-14 pt-10">
+        <SafeAreaContainer className="sacred-content relative z-[1] flex min-h-[82dvh] flex-col justify-between px-5 pb-12 pt-8">
           <SacredHeading />
           <CeremonialArrangement />
           <SacredBlessingMessage />

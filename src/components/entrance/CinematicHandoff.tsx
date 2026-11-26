@@ -42,7 +42,8 @@ export function CinematicHandoff({
     coveredRef.current = false;
     finishedRef.current = false;
 
-    const coverAt = Math.max(60, Math.round(cycleMs * 0.38));
+    /* Match cinematic-handoff-cycle peak opacity (~28%) */
+    const coverAt = Math.max(80, Math.round(cycleMs * 0.3));
     const coverTimer = window.setTimeout(() => {
       if (coveredRef.current) return;
       coveredRef.current = true;

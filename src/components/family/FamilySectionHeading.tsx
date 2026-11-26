@@ -28,10 +28,8 @@ export function FamilySectionHeading() {
         </h2>
       </FadeIn>
 
-      <div className="mx-auto mt-4 flex w-36 items-center gap-2" aria-hidden>
-        <span className="h-px flex-1 bg-[color-mix(in_srgb,#c5a064_55%,transparent)]" />
-        <span className="h-1.5 w-1.5 rounded-full bg-[#c5a064]" />
-        <span className="h-px flex-1 bg-[color-mix(in_srgb,#c5a064_55%,transparent)]" />
+      <div className="family-arch-ornament mt-3.5" aria-hidden>
+        <span />
       </div>
     </header>
   );

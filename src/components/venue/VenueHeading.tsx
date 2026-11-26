@@ -18,7 +18,7 @@ export function VenueHeading() {
             {invocation.te.map((line) => (
               <p
                 key={line}
-                className="text-[clamp(0.95rem,3.4vw,1.15rem)] leading-snug text-[var(--color-dark-gold)]"
+                className="venue-blessing-line text-[clamp(0.95rem,3.4vw,1.15rem)] leading-snug"
                 style={{ fontFamily: "var(--font-telugu)" }}
               >
                 {line}
@@ -29,7 +29,7 @@ export function VenueHeading() {
       ) : null}
 
       <FadeIn delay={0.06}>
-        <p className="type-eyebrow tracking-[0.28em] text-[var(--color-dark-gold)]">
+        <p className="type-eyebrow tracking-[0.28em]">
           {copy.eyebrow}
         </p>
       </FadeIn>
