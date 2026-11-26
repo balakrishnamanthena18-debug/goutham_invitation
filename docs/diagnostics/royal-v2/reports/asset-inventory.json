@@ -1,0 +1,369 @@
+{
+  "count": 33,
+  "assets": [
+    {
+      "id": "royal-temple-arch-alpha-candidate",
+      "path": "public/wedding/royal-v2/architecture/royal-temple-arch-alpha-candidate.png",
+      "dims": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "download-alpha"
+    },
+    {
+      "id": "royal-temple-arch",
+      "path": "public/wedding/royal-v2/architecture/royal-temple-arch.jpg",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "couple-reveal-mandap",
+      "path": "public/wedding/royal-v2/backgrounds/couple-reveal-mandap.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "date-muhurtham-background",
+      "path": "public/wedding/royal-v2/backgrounds/date-muhurtham-background.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "family-invitation-background",
+      "path": "public/wedding/royal-v2/backgrounds/family-invitation-background.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "ganesha-sanctum-background",
+      "path": "public/wedding/royal-v2/backgrounds/ganesha-sanctum-background.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "golden-temple-courtyard",
+      "path": "public/wedding/royal-v2/backgrounds/golden-temple-courtyard.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "grand-finale-venue",
+      "path": "public/wedding/royal-v2/backgrounds/grand-finale-venue.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "sacred-blessings-integrated",
+      "path": "public/wedding/royal-v2/backgrounds/sacred-blessings-integrated.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "traditional-brass-deepams",
+      "path": "public/wedding/royal-v2/ceremonial/traditional-brass-deepams.jpg",
+      "dims": [
+        1152,
+        864
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "traditional-brass-temple-bells",
+      "path": "public/wedding/royal-v2/ceremonial/traditional-brass-temple-bells.jpg",
+      "dims": [
+        1152,
+        864
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "traditional-gold-mangalyam",
+      "path": "public/wedding/royal-v2/ceremonial/traditional-gold-mangalyam.png",
+      "dims": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "user-supplied"
+    },
+    {
+      "id": "traditional-telugu-muggu",
+      "path": "public/wedding/royal-v2/ceremonial/traditional-telugu-muggu.jpg",
+      "dims": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "couple-walking-toward-temple",
+      "path": "public/wedding/royal-v2/couples/couple-walking-toward-temple.jpg",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "traditional-telugu-couple",
+      "path": "public/wedding/royal-v2/couples/traditional-telugu-couple.jpg",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "couple-walking-toward-temple",
+      "path": "public/wedding/royal-v2/cutouts/couple-walking-toward-temple.png",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "golden-ganesha-idol",
+      "path": "public/wedding/royal-v2/cutouts/golden-ganesha-idol.png",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "mamidi-toranam",
+      "path": "public/wedding/royal-v2/cutouts/mamidi-toranam.png",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "royal-temple-arch",
+      "path": "public/wedding/royal-v2/cutouts/royal-temple-arch.png",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "traditional-brass-deepams",
+      "path": "public/wedding/royal-v2/cutouts/traditional-brass-deepams.png",
+      "dims": [
+        1152,
+        864
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "traditional-brass-temple-bells",
+      "path": "public/wedding/royal-v2/cutouts/traditional-brass-temple-bells.png",
+      "dims": [
+        1152,
+        864
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "traditional-telugu-couple",
+      "path": "public/wedding/royal-v2/cutouts/traditional-telugu-couple.png",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "wedding-floral-foreground",
+      "path": "public/wedding/royal-v2/cutouts/wedding-floral-foreground.png",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGBA",
+      "real_alpha": true,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "wedding-flower-petals",
+      "path": "public/wedding/royal-v2/cutouts/wedding-flower-petals.png",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGBA",
+      "real_alpha": false,
+      "source": "soft-key-cutout"
+    },
+    {
+      "id": "golden-ganesha-idol",
+      "path": "public/wedding/royal-v2/deities/golden-ganesha-idol.jpg",
+      "dims": [
+        864,
+        1152
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "mamidi-toranam",
+      "path": "public/wedding/royal-v2/florals/mamidi-toranam.jpg",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "wedding-floral-foreground",
+      "path": "public/wedding/royal-v2/florals/wedding-floral-foreground.jpg",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "wedding-flower-petals",
+      "path": "public/wedding/royal-v2/particles/wedding-flower-petals.jpg",
+      "dims": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "homam-ceremony",
+      "path": "public/wedding/royal-v2/rituals/homam-ceremony.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "jeelakarra-bellam-ceremony",
+      "path": "public/wedding/royal-v2/rituals/jeelakarra-bellam-ceremony.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "mangalyadharana-ceremony",
+      "path": "public/wedding/royal-v2/rituals/mangalyadharana-ceremony.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "saptapadi-ceremony",
+      "path": "public/wedding/royal-v2/rituals/saptapadi-ceremony.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    },
+    {
+      "id": "talambralu-ceremony",
+      "path": "public/wedding/royal-v2/rituals/talambralu-ceremony.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage"
+    }
+  ],
+  "note": "GenerateImage outputs JPG without native alpha; cutouts use soft-key/rembg where possible; mangalyam has true user-supplied alpha"
+}
