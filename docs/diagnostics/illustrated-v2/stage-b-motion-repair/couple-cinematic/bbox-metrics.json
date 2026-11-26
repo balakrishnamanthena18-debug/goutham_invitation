@@ -1,0 +1,70 @@
+{
+  "boxes": [
+    {
+      "t": 0,
+      "titleBottomPct": 15.4,
+      "nameOpacity": [
+        "0",
+        "0"
+      ],
+      "nameText": [
+        "Goutham",
+        "Madhuri"
+      ],
+      "fontSize": "37.44px"
+    },
+    {
+      "t": 1,
+      "titleBottomPct": 15.4,
+      "nameOpacity": [
+        "0",
+        "0"
+      ],
+      "nameText": [
+        "Goutham",
+        "Madhuri"
+      ],
+      "fontSize": "37.44px"
+    },
+    {
+      "t": 2,
+      "titleBottomPct": 15.4,
+      "nameOpacity": [
+        "0.673613",
+        "0"
+      ],
+      "nameText": [
+        "Goutham",
+        "Madhuri"
+      ],
+      "fontSize": "37.44px"
+    },
+    {
+      "t": 3,
+      "titleBottomPct": 15.4,
+      "nameOpacity": [
+        "1",
+        "0.996454"
+      ],
+      "nameText": [
+        "Goutham",
+        "Madhuri"
+      ],
+      "fontSize": "37.44px"
+    },
+    {
+      "t": 5,
+      "titleBottomPct": 15.4,
+      "nameOpacity": [
+        "1",
+        "1"
+      ],
+      "nameText": [
+        "Goutham",
+        "Madhuri"
+      ],
+      "fontSize": "37.44px"
+    }
+  ],
+  "at": "2026-11-26T15:14:58.029Z"
+}

@@ -1,0 +1,146 @@
+{
+  "collection": "illustrated-v1",
+  "count": 10,
+  "assets": [
+    {
+      "id": "01-sacred-ganesha",
+      "path": "public/wedding/illustrated-v1/scenes/01-sacred-ganesha.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "02-family-invitation",
+      "path": "public/wedding/illustrated-v1/scenes/02-family-invitation.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "03-couple-reveal",
+      "path": "public/wedding/illustrated-v1/scenes/03-couple-reveal.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "04-jeelakarra-bellam",
+      "path": "public/wedding/illustrated-v1/scenes/04-jeelakarra-bellam.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "05-mangalyadharana",
+      "path": "public/wedding/illustrated-v1/scenes/05-mangalyadharana.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "06-talambralu",
+      "path": "public/wedding/illustrated-v1/scenes/06-talambralu.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "07-homam",
+      "path": "public/wedding/illustrated-v1/scenes/07-homam.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "08-saptapadi",
+      "path": "public/wedding/illustrated-v1/scenes/08-saptapadi.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "09-date-muhurtham",
+      "path": "public/wedding/illustrated-v1/scenes/09-date-muhurtham.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    },
+    {
+      "id": "10-grand-finale",
+      "path": "public/wedding/illustrated-v1/scenes/10-grand-finale.jpg",
+      "dims": [
+        720,
+        1280
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "real_alpha": false,
+      "source": "cursor-GenerateImage",
+      "style": "hand-painted illustration (intended)",
+      "note": "Generator returns JPG; no genuine alpha claimed"
+    }
+  ]
+}

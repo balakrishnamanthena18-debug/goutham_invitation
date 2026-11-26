@@ -2,23 +2,13 @@
 
 ## Current status
 
-**Illustrated V2C Stage B: integrated into post-door production flow.**  
-**Art direction: approved.**  
-**Production design: NOT final-approved — awaiting live visual sign-off.**
+**Couple Reveal cinematic finish ready for visual review.**  
+Character illustration approved. **Live Couple Reveal design NOT approved.**
 
-Doors + audio preserved. Photographic Royal V2 assets retained on disk (inactive).
+Evidence: `docs/diagnostics/illustrated-v2/stage-b-motion-repair/couple-cinematic/`
 
-Checkpoints: `7950a4a` · `e28c4f1` · `82820b0`
+Checkpoints preserved: `7950a4a` · `e28c4f1` · `82820b0` · `259b1ab`
 
-### Live review
+### Checks
 
-- `docs/diagnostics/illustrated-v2/stage-b-qa/CONTACT-SHEET-STAGE-B-390.png`
-- `docs/diagnostics/illustrated-v2/stage-b-qa/LIVE-REVIEW.md`
-- `docs/diagnostics/illustrated-v2/stage-b-qa/390x844/`
-
-### Checks (Stage B)
-
-- lint ✅
-- typecheck ✅
-- production build ✅
-- Playwright live QA ✅
+- lint ✅ · typecheck ✅ · build ✅ · Couple cinematic QA ✅

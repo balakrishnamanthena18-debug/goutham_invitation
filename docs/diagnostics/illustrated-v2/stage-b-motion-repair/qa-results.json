@@ -1,0 +1,79 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "typography": [
+    {
+      "vp": "320x568",
+      "ready": true,
+      "metrics": {
+        "sectionH": 612,
+        "safeBottomPct": 7.8,
+        "blessingTopPct": 89.6,
+        "nameTexts": [],
+        "safeMaxH": "62.48px"
+      }
+    },
+    {
+      "vp": "375x667",
+      "ready": true,
+      "metrics": {
+        "sectionH": 711,
+        "safeBottomPct": 7.2,
+        "blessingTopPct": 91,
+        "nameTexts": [],
+        "safeMaxH": "80.04px"
+      }
+    },
+    {
+      "vp": "390x844",
+      "ready": true,
+      "metrics": {
+        "sectionH": 888,
+        "safeBottomPct": 5.9,
+        "blessingTopPct": 92.8,
+        "nameTexts": [],
+        "safeMaxH": "92px"
+      }
+    },
+    {
+      "vp": "430x932",
+      "ready": true,
+      "metrics": {
+        "sectionH": 976,
+        "safeBottomPct": 5.6,
+        "blessingTopPct": 93.4,
+        "nameTexts": [],
+        "safeMaxH": "92px"
+      }
+    },
+    {
+      "vp": "768x1024",
+      "ready": true,
+      "metrics": {
+        "sectionH": 1068,
+        "safeBottomPct": 5.5,
+        "blessingTopPct": 93.8,
+        "nameTexts": [],
+        "safeMaxH": "92px"
+      }
+    },
+    {
+      "vp": "1440x900",
+      "ready": true,
+      "metrics": {
+        "sectionH": 944,
+        "safeBottomPct": 6.2,
+        "blessingTopPct": 92.9,
+        "nameTexts": [],
+        "safeMaxH": "92px"
+      }
+    }
+  ],
+  "motion": {
+    "ready": true
+  },
+  "scenes": {
+    "ready": true
+  },
+  "recorded": true,
+  "at": "2026-11-26T14:55:22.522Z"
+}

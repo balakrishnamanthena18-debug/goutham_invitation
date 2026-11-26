@@ -1814,10 +1814,6 @@ body:has(.entrance-shell) {
     );
 }
 
-[data-illustrated-v2="stage-b"] .royal-stack--couple {
-  margin-top: 6vh;
-}
-
 [data-illustrated-v2="stage-b"] .royal-stack--ritual {
   margin-top: 0.65rem;
   padding: 0.45rem 0.7rem;
@@ -1827,6 +1823,242 @@ body:has(.entrance-shell) {
 
 [data-illustrated-v2="stage-b"] .royal-stack--on-dark.royal-stack--ritual {
   background: rgb(20 12 10 / 0.42);
+}
+
+/* —— Couple Reveal: luxurious stacked names in the arch/sky pocket —— */
+.royal-couple-layout {
+  min-height: inherit;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  pointer-events: none;
+}
+
+.royal-couple-title-safe {
+  pointer-events: none;
+  width: min(100%, 22rem);
+  margin: 0.85rem auto 0;
+  padding:
+    max(0.2rem, env(safe-area-inset-top))
+    0.85rem
+    0.15rem;
+  max-height: min(28vh, 14rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.02rem;
+  text-align: center;
+  overflow: visible;
+}
+
+.royal-couple-name {
+  display: block;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.15rem, 9.6vw, 2.85rem);
+  line-height: 1.05;
+  letter-spacing: 0.012em;
+  color: var(--royal-maroon);
+  text-shadow:
+    0 1px 0 rgb(255 255 255 / 0.65),
+    0 3px 14px rgb(246 232 205 / 0.55);
+}
+
+.royal-couple-amp {
+  display: block;
+  margin: 0.02rem 0 0.06rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 4vw, 1.25rem);
+  line-height: 1;
+  color: var(--royal-maroon);
+  opacity: 0.88;
+}
+
+@media (max-height: 640px) {
+  .royal-couple-title-safe {
+    max-height: min(24vh, 11rem);
+    margin-top: 0.55rem;
+  }
+  .royal-couple-name {
+    font-size: clamp(1.85rem, 8.2vw, 2.35rem);
+  }
+}
+
+/* Upper-weighted crop: arch + names + faces; crop excess lower plate */
+.royal-scene--romantic .royal-scene__media {
+  inset: -3% -5% -20% -5%;
+}
+
+.royal-scene--romantic .royal-scene__image {
+  object-position: center 8%;
+}
+
+.royal-scene--romantic .illu-layer--garland-sides .illu-garland-side {
+  opacity: 0.32;
+  width: 18%;
+  max-width: 4.25rem;
+  top: 2%;
+}
+
+.royal-scene--romantic .illu-layer--garland-sides .illu-garland-side--left {
+  left: -1%;
+}
+
+.royal-scene--romantic .illu-layer--garland-sides .illu-garland-side--right {
+  right: -1%;
+}
+
+/* —— Independent motion layers —— */
+.illu-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.illu-layer--atmosphere {
+  z-index: 1;
+}
+
+.illu-atmosphere--warm {
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 18%, rgb(255 236 190 / 0.28), transparent 70%),
+    radial-gradient(ellipse 50% 35% at 50% 88%, rgb(197 155 87 / 0.12), transparent 70%);
+}
+
+.illu-atmosphere--sacred {
+  background:
+    radial-gradient(ellipse 65% 40% at 50% 20%, rgb(255 220 160 / 0.2), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 50% 90%, rgb(20 10 8 / 0.25), transparent 70%);
+}
+
+.illu-atmosphere--fire {
+  background:
+    radial-gradient(ellipse 55% 40% at 50% 78%, rgb(255 140 60 / 0.22), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 50% 70%, rgb(255 210 120 / 0.15), transparent 65%);
+}
+
+.illu-petal {
+  position: absolute;
+  top: -8%;
+  filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.15));
+  opacity: 0.8;
+}
+
+.illu-garland {
+  position: absolute;
+  top: -1%;
+  left: 50%;
+  width: min(118%, 28rem);
+  transform: translateX(-50%);
+  transform-origin: top center;
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+}
+
+.illu-garland-side {
+  position: absolute;
+  top: 0;
+  width: 22%;
+  max-width: 5.5rem;
+  opacity: 0.42;
+  transform-origin: top center;
+  mix-blend-mode: multiply;
+}
+
+.illu-garland-side--left {
+  left: -2%;
+}
+
+.illu-garland-side--right {
+  right: -2%;
+  transform: scaleX(-1);
+}
+
+.illu-flame {
+  position: absolute;
+  bottom: 9%;
+  width: clamp(2.4rem, 12vw, 3.4rem);
+  height: auto;
+  filter: drop-shadow(0 0 10px rgb(255 160 60 / 0.45));
+  mix-blend-mode: screen;
+  opacity: 0.7;
+}
+
+.illu-flame--left { left: 7%; }
+.illu-flame--right { right: 7%; }
+.illu-flame--altar-a {
+  left: 38%;
+  bottom: 14%;
+  width: clamp(2.8rem, 14vw, 4rem);
+}
+.illu-flame--altar-b {
+  left: 52%;
+  bottom: 15%;
+  width: clamp(2.2rem, 11vw, 3.2rem);
+}
+
+.illu-layer--rice {
+  z-index: 2;
+}
+
+.illu-rice-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.illu-ember {
+  position: absolute;
+  bottom: 0;
+  width: 0.28rem;
+  height: 0.28rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe7a0 0%, #ff8a3a 70%, transparent 100%);
+  filter: blur(0.4px);
+}
+
+.royal-scene--romantic .royal-scene__veil {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(246 232 205 / 0.18) 0%,
+      rgb(255 236 190 / 0.1) 12%,
+      transparent 26%,
+      transparent 78%,
+      rgb(40 28 30 / 0.18) 100%
+    );
+}
+
+.royal-scene--romantic .illu-atmosphere--warm {
+  animation: royal-warm-breathe 5s ease-in-out 1s both;
+}
+
+@keyframes royal-warm-breathe {
+  0% { opacity: 0.2; }
+  35% { opacity: 0.55; }
+  100% { opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .royal-scene--romantic .illu-atmosphere--warm {
+    animation: none !important;
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .illu-petal,
+  .illu-garland,
+  .illu-garland-side,
+  .illu-flame,
+  .illu-ember {
+    animation: none !important;
+  }
 }
 
 .royal-scene {

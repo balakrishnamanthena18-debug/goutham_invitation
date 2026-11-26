@@ -1,6 +1,9 @@
 "use client";
 
 import { FadeIn } from "@/components/animation/FadeIn";
+import { RevealText } from "@/components/animation/RevealText";
+import { StaggerGroup } from "@/components/animation/StaggerGroup";
+import { CoupleRevealTitles } from "@/components/royal-v2/CoupleRevealTitles";
 import { RoyalSceneShell } from "@/components/royal-v2/RoyalSceneShell";
 import { RoyalLine, RoyalStack } from "@/components/royal-v2/RoyalText";
 import { VenueActions } from "@/components/venue/VenueActions";
@@ -10,9 +13,9 @@ import { weddingRitualsConfig } from "@/config/wedding-rituals";
 const { sectionIds: id, assets, copy } = royalV2Config;
 
 /**
- * Stage B — post-door Illustrated V2C chapters (same journey shell as Royal Phase D).
+ * Stage B repair — Illustrated V2C cinematic chapters.
  * Doors / entrance / audio remain in GrandEntrance.
- * Scene plates: illustrated-v2; copy stays website-layered (no baked-in image text).
+ * Plates stay still artworks; motion via overlay layers + camera + type choreography.
  */
 export function RoyalV2Journey({
   onReplayEntrance,
@@ -20,7 +23,7 @@ export function RoyalV2Journey({
   onReplayEntrance?: () => void;
 }) {
   return (
-    <div className="royal-v2-journey">
+    <div className="royal-v2-journey" data-cinematic="illustrated-v2c">
       {/* 01 Sacred — no couple names */}
       <RoyalSceneShell
         id={id.sacred}
@@ -28,21 +31,20 @@ export function RoyalV2Journey({
         imageSrc={assets.sacred}
         imageAlt="Hand-painted Lord Ganesha in a warm ivory temple sanctum"
         tone="dark"
-        showFlames
-        showPetals
+        motionPreset="devotional"
       >
         <RoyalStack className="royal-stack--split">
           <div className="royal-stack__top">
-            <FadeIn>
+            <RevealText>
               <RoyalLine variant="telugu" as="h2">
                 {copy.sacred.invocationTe}
               </RoyalLine>
-            </FadeIn>
+            </RevealText>
           </div>
           <div className="royal-stack__bottom">
-            <FadeIn delay={0.12}>
+            <RevealText delay={0.15}>
               <RoyalLine variant="caption">{copy.sacred.blessingEn}</RoyalLine>
-            </FadeIn>
+            </RevealText>
             {onReplayEntrance ? (
               <button
                 type="button"
@@ -63,25 +65,30 @@ export function RoyalV2Journey({
         imageSrc={assets.family}
         imageAlt="Illustrated ivory and gold Telugu family invitation architecture"
         tone="light"
+        motionPreset="invitation"
       >
         <RoyalStack className="royal-stack--family royal-stack--illustrated-panel">
-          <FadeIn>
-            <RoyalLine variant="eyebrow">{copy.familyHosts.ancestralEn}</RoyalLine>
-            <RoyalLine variant="eyebrow">{copy.familyHosts.eyebrow}</RoyalLine>
-          </FadeIn>
-          <FadeIn delay={0.08}>
-            <RoyalLine variant="title" as="h2">
-              {copy.familyHosts.hostsLine}
-            </RoyalLine>
-            <RoyalLine variant="body">{copy.familyHosts.inviteLead}</RoyalLine>
-          </FadeIn>
-          <FadeIn delay={0.14}>
-            <RoyalLine variant="caption">{copy.familyHosts.groomLead}</RoyalLine>
-            <RoyalLine variant="hero" as="h3">
-              {copy.familyHosts.groomName}
-            </RoyalLine>
-            <RoyalLine variant="telugu">{copy.familyHosts.groomTe}</RoyalLine>
-          </FadeIn>
+          <StaggerGroup>
+            {[
+              <div key="a">
+                <RoyalLine variant="eyebrow">{copy.familyHosts.ancestralEn}</RoyalLine>
+                <RoyalLine variant="eyebrow">{copy.familyHosts.eyebrow}</RoyalLine>
+              </div>,
+              <div key="b">
+                <RoyalLine variant="title" as="h2">
+                  {copy.familyHosts.hostsLine}
+                </RoyalLine>
+                <RoyalLine variant="body">{copy.familyHosts.inviteLead}</RoyalLine>
+              </div>,
+              <div key="c">
+                <RoyalLine variant="caption">{copy.familyHosts.groomLead}</RoyalLine>
+                <RoyalLine variant="hero" as="h3">
+                  {copy.familyHosts.groomName}
+                </RoyalLine>
+                <RoyalLine variant="telugu">{copy.familyHosts.groomTe}</RoyalLine>
+              </div>,
+            ]}
+          </StaggerGroup>
         </RoyalStack>
       </RoyalSceneShell>
 
@@ -92,57 +99,52 @@ export function RoyalV2Journey({
         imageSrc={assets.family}
         imageAlt="Illustrated ivory and gold Telugu family invitation architecture"
         tone="light"
+        motionPreset="invitation"
       >
         <RoyalStack className="royal-stack--family royal-stack--illustrated-panel">
-          <FadeIn>
-            <RoyalLine variant="caption">{copy.familyBride.with}</RoyalLine>
-            <RoyalLine variant="hero" as="h2">
-              {copy.familyBride.brideName}
-            </RoyalLine>
-            <RoyalLine variant="telugu">{copy.familyBride.brideTe}</RoyalLine>
-          </FadeIn>
-          <FadeIn delay={0.1}>
-            <RoyalLine variant="caption">{copy.familyBride.relation}</RoyalLine>
-            <RoyalLine variant="title">{copy.familyBride.brideParents}</RoyalLine>
-            <RoyalLine variant="body">{copy.familyBride.place}</RoyalLine>
-          </FadeIn>
-          <FadeIn delay={0.16}>
-            <RoyalLine variant="body">{copy.familyBride.solicit}</RoyalLine>
-          </FadeIn>
+          <StaggerGroup>
+            {[
+              <div key="a">
+                <RoyalLine variant="caption">{copy.familyBride.with}</RoyalLine>
+                <RoyalLine variant="hero" as="h2">
+                  {copy.familyBride.brideName}
+                </RoyalLine>
+                <RoyalLine variant="telugu">{copy.familyBride.brideTe}</RoyalLine>
+              </div>,
+              <div key="b">
+                <RoyalLine variant="caption">{copy.familyBride.relation}</RoyalLine>
+                <RoyalLine variant="title">{copy.familyBride.brideParents}</RoyalLine>
+                <RoyalLine variant="body">{copy.familyBride.place}</RoyalLine>
+              </div>,
+              <div key="c">
+                <RoyalLine variant="body">{copy.familyBride.solicit}</RoyalLine>
+              </div>,
+            ]}
+          </StaggerGroup>
         </RoyalStack>
       </RoyalSceneShell>
 
-      {/* 03 Couple Reveal — only large name reveal */}
+      {/* 03 Couple Reveal — left-composition stacked hierarchy; no Telugu strip */}
       <RoyalSceneShell
         id={id.couple}
         ariaLabel="Couple reveal — Goutham and Madhuri"
         imageSrc={assets.couple}
         imageAlt="Illustrated traditional Telugu bride and groom in a wedding mandap"
         tone="light"
-        showPetals
-        showFlames
+        motionPreset="romantic"
+        layers={{ garland: true, petals: true, flames: true, atmosphere: true }}
       >
-        <RoyalStack className="royal-stack--couple">
-          <FadeIn>
-            <RoyalLine variant="hero" as="h1">
-              {copy.couple.groom}
-            </RoyalLine>
-            <RoyalLine variant="caption">&</RoyalLine>
-            <RoyalLine variant="hero" as="h1">
-              {copy.couple.bride}
-            </RoyalLine>
-            <RoyalLine variant="telugu">{copy.couple.telugu}</RoyalLine>
-          </FadeIn>
-        </RoyalStack>
+        <CoupleRevealTitles groom={copy.couple.groom} bride={copy.couple.bride} />
       </RoyalSceneShell>
 
-      {/* 04 Jeelakarra — authentic cumin-jaggery ceremony plate */}
+      {/* 04 Jeelakarra */}
       <RoyalSceneShell
         id={id.jeelakarra}
         ariaLabel="Jeelakarra Bellam ritual"
         imageSrc={assets.jeelakarra}
         imageAlt="Illustrated Jeelakarra Bellam with cumin and jaggery tray"
         tone="light"
+        motionPreset="ritual"
       >
         <RitualCaption
           title={copy.jeelakarra.title}
@@ -151,13 +153,15 @@ export function RoyalV2Journey({
         />
       </RoyalSceneShell>
 
-      {/* 05 Mangalyadharana */}
+      {/* 05 Mangalyadharana — no oversized floating Mangalyam overlay */}
       <RoyalSceneShell
         id={id.mangalyadharana}
         ariaLabel="Mangalyadharana ceremony"
         imageSrc={assets.mangalyadharana}
         imageAlt="Illustrated Mangalyadharana — groom tying the sacred Mangalyam"
         tone="dark"
+        motionPreset="ritual"
+        layers={{ petals: true, atmosphere: true, flames: true }}
       >
         <RitualCaption
           title={copy.mangalyadharana.title}
@@ -165,26 +169,16 @@ export function RoyalV2Journey({
           caption={copy.mangalyadharana.caption}
           dark
         />
-        <div className="royal-mangalyam">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={assets.mangalyam}
-            alt="Authentic traditional Telugu gold Mangalyam"
-            className="royal-mangalyam__img"
-            decoding="async"
-            loading="lazy"
-          />
-        </div>
       </RoyalSceneShell>
 
-      {/* 06 Talambralu */}
+      {/* 06 Talambralu — strongest particle motion */}
       <RoyalSceneShell
         id={id.talambralu}
         ariaLabel="Talambralu ceremony"
         imageSrc={assets.talambralu}
         imageAlt="Illustrated Talambralu — couple showering turmeric rice"
         tone="light"
-        showPetals
+        motionPreset="celebration"
       >
         <RitualCaption
           title={copy.talambralu.title}
@@ -193,14 +187,14 @@ export function RoyalV2Journey({
         />
       </RoyalSceneShell>
 
-      {/* 07a Homam */}
+      {/* 07 Homam */}
       <RoyalSceneShell
         id={id.homam}
         ariaLabel="Homam sacred fire"
         imageSrc={assets.homam}
         imageAlt="Illustrated Homam — couple offering into the sacred fire"
         tone="fire"
-        showFlames
+        motionPreset="fire"
       >
         <RitualCaption
           title={copy.homam.title}
@@ -210,13 +204,14 @@ export function RoyalV2Journey({
         />
       </RoyalSceneShell>
 
-      {/* 07b Saptapadi — distinct steps beside fire */}
+      {/* 08 Saptapadi */}
       <RoyalSceneShell
         id={id.saptapadi}
         ariaLabel="Saptapadi seven sacred steps"
         imageSrc={assets.saptapadi}
         imageAlt="Illustrated Saptapadi — couple walking the sacred steps beside the fire"
         tone="fire"
+        motionPreset="steps"
       >
         <RitualCaption
           title={copy.saptapadi.title}
@@ -233,36 +228,49 @@ export function RoyalV2Journey({
         </ol>
       </RoyalSceneShell>
 
-      {/* 08 Date / Muhurtham */}
+      {/* 09 Date / Muhurtham */}
       <RoyalSceneShell
         id={id.date}
         ariaLabel="Wedding date and Sumuhurtham"
         imageSrc={assets.date}
         imageAlt="Illustrated ivory temple arch for wedding date and muhurtham"
         tone="light"
+        motionPreset="architecture"
       >
         <RoyalStack className="royal-stack--date royal-stack--illustrated-panel">
-          <FadeIn>
-            <RoyalLine variant="eyebrow">{copy.date.weekday}</RoyalLine>
-            <RoyalLine variant="hero" as="h2">
-              {copy.date.display}
-            </RoyalLine>
-            <RoyalLine variant="caption">{copy.date.sumuhurtham}</RoyalLine>
-            <RoyalLine variant="title">{copy.date.time}</RoyalLine>
-            <RoyalLine variant="body">{copy.date.lagnam}</RoyalLine>
-            <RoyalLine variant="telugu">{copy.date.hasthaTe}</RoyalLine>
-          </FadeIn>
+          <StaggerGroup>
+            {[
+              <RoyalLine key="w" variant="eyebrow">
+                {copy.date.weekday}
+              </RoyalLine>,
+              <RoyalLine key="d" variant="hero" as="h2">
+                {copy.date.display}
+              </RoyalLine>,
+              <RoyalLine key="s" variant="caption">
+                {copy.date.sumuhurtham}
+              </RoyalLine>,
+              <RoyalLine key="t" variant="title">
+                {copy.date.time}
+              </RoyalLine>,
+              <RoyalLine key="l" variant="body">
+                {copy.date.lagnam}
+              </RoyalLine>,
+              <RoyalLine key="h" variant="telugu">
+                {copy.date.hasthaTe}
+              </RoyalLine>,
+            ]}
+          </StaggerGroup>
         </RoyalStack>
       </RoyalSceneShell>
 
-      {/* 09 Finale / Venue — directions + calendar preserved */}
+      {/* 10 Finale / Venue */}
       <RoyalSceneShell
         id={id.finale}
         ariaLabel="Wedding venue and invitation closing"
         imageSrc={assets.finale}
         imageAlt="Illustrated couple walking toward temple gopurams at golden hour"
         tone="dark"
-        showFlames
+        motionPreset="finale"
         className="royal-finale"
       >
         <RoyalStack className="royal-stack--finale">
@@ -300,14 +308,22 @@ function RitualCaption({
   dark?: boolean;
 }) {
   return (
-    <RoyalStack className={`royal-stack--ritual${dark ? " royal-stack--on-dark" : ""}`}>
-      <FadeIn>
-        <RoyalLine variant="title" as="h2">
-          {title}
-        </RoyalLine>
-        <RoyalLine variant="telugu">{te}</RoyalLine>
-        <RoyalLine variant="caption">{caption}</RoyalLine>
-      </FadeIn>
+    <RoyalStack
+      className={`royal-stack--ritual${dark ? " royal-stack--on-dark" : ""}`}
+    >
+      <StaggerGroup>
+        {[
+          <RoyalLine key="t" variant="title" as="h2">
+            {title}
+          </RoyalLine>,
+          <RoyalLine key="te" variant="telugu">
+            {te}
+          </RoyalLine>,
+          <RoyalLine key="c" variant="caption">
+            {caption}
+          </RoyalLine>,
+        ]}
+      </StaggerGroup>
     </RoyalStack>
   );
 }
