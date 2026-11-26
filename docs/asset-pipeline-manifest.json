@@ -1,0 +1,2360 @@
+{
+  "generatedAt": "2026-11-25T11:06:35.962Z",
+  "totals": {
+    "optimizedMasters": 70,
+    "responsiveVariants": 111,
+    "totalOriginalBytes": 106988192,
+    "totalOptimizedMasterBytes": 12444738
+  },
+  "assets": [
+    {
+      "id": "entrance.primaryBackground",
+      "source": "Ornate Indian Temple Wedding Entrance.png",
+      "role": "background",
+      "screens": [
+        "01"
+      ],
+      "alt": "Ornate temple wedding entrance with carved wooden doors, red drapes, and brass lamps",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Selected primary closed-door entrance. Clear center seam, red curtains, banana leaves, floor deepams baked in.",
+      "originalBytes": 3180679,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/temple-wedding-entrance.webp",
+      "optimizedBytes": 417590,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 86.9,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/temple-wedding-entrance-480.webp",
+        "768": "/assets/backgrounds/entrance/temple-wedding-entrance-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.alternateGate",
+      "source": "Ornate Indian Palace Temple Gate.png",
+      "role": "background",
+      "screens": [
+        "01"
+      ],
+      "alt": "Palace temple gate with carved teak doors and peacock-elephant motifs",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Strong alternate closed-door plate; clearer door carvings; fewer curtain layers than primary.",
+      "originalBytes": 3118231,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/palace-temple-gate.webp",
+      "optimizedBytes": 387450,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 87.6,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/palace-temple-gate-480.webp",
+        "768": "/assets/backgrounds/entrance/palace-temple-gate-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.openArchitecture",
+      "source": "Ornate Indian Wedding Temple Entrance.png",
+      "role": "background",
+      "screens": [
+        "01",
+        "02"
+      ],
+      "alt": "Temple entrance with wooden doors open revealing light interior",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Doors already open with beige void — useful as open-state / reveal plate, not as closed dual-leaf source.",
+      "originalBytes": 2673857,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/temple-entrance-open-doors.webp",
+      "optimizedBytes": 279090,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 89.6,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/temple-entrance-open-doors-480.webp",
+        "768": "/assets/backgrounds/entrance/temple-entrance-open-doors-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.curtains",
+      "source": "Ornate Red Velvet Theater Curtain Frame.png",
+      "role": "decoration",
+      "screens": [
+        "01",
+        "06",
+        "10"
+      ],
+      "alt": "Red velvet stage curtains with gold trim on dark backdrop",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 40,
+      "flameAnchors": null,
+      "visualInspection": "Black studio center/outside — suitable for black-key transparent derivative.",
+      "originalBytes": 2396208,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/decorations/curtains/red-velvet-curtain-frame.webp",
+      "optimizedBytes": 281294,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 88.3,
+      "variants": {
+        "480": "/assets/decorations/curtains/red-velvet-curtain-frame-480.webp",
+        "768": "/assets/decorations/curtains/red-velvet-curtain-frame-768.webp",
+        "1080": "/assets/decorations/curtains/red-velvet-curtain-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.toranGarland",
+      "source": "Traditional Indian Floral Garland Display.png",
+      "role": "decoration",
+      "screens": [
+        "01",
+        "rituals"
+      ],
+      "alt": "Traditional floral garland display",
+      "objectFit": "contain",
+      "objectPosition": "center top",
+      "layerOrder": 30,
+      "flameAnchors": null,
+      "visualInspection": "Inspected as decorative garland plate; black-key candidate if backdrop is solid.",
+      "originalBytes": 2381490,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/decorations/flowers/floral-garland-display.webp",
+      "optimizedBytes": 396046,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 83.4,
+      "variants": {
+        "480": "/assets/decorations/flowers/floral-garland-display-480.webp",
+        "768": "/assets/decorations/flowers/floral-garland-display-768.webp",
+        "1080": "/assets/decorations/flowers/floral-garland-display-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.hangingLamps",
+      "source": "Symmetrical Golden Peacock Oil Lamps.png",
+      "role": "lamp",
+      "screens": [
+        "01",
+        "02"
+      ],
+      "alt": "Pair of symmetrical hanging brass peacock oil lamps",
+      "objectFit": "contain",
+      "objectPosition": "center top",
+      "layerOrder": 35,
+      "flameAnchors": [
+        {
+          "x": 0.22,
+          "y": 0.42,
+          "label": "left-cluster"
+        },
+        {
+          "x": 0.78,
+          "y": 0.42,
+          "label": "right-cluster"
+        }
+      ],
+      "visualInspection": "Isolated pair on black; flame clusters mid-bowl on each lamp.",
+      "originalBytes": 1675708,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/decorations/lamps/symmetrical-peacock-hanging-lamps.webp",
+      "optimizedBytes": 204056,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 87.8,
+      "variants": {
+        "480": "/assets/decorations/lamps/symmetrical-peacock-hanging-lamps-480.webp",
+        "768": "/assets/decorations/lamps/symmetrical-peacock-hanging-lamps-768.webp",
+        "1080": "/assets/decorations/lamps/symmetrical-peacock-hanging-lamps-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.standingDeepam",
+      "source": "Ornate Brass Peacock Deepam Lamp.png",
+      "role": "lamp",
+      "screens": [
+        "01",
+        "02",
+        "03"
+      ],
+      "alt": "Standing ornate brass peacock deepam with lit wicks",
+      "objectFit": "contain",
+      "objectPosition": "bottom center",
+      "layerOrder": 36,
+      "flameAnchors": [
+        {
+          "x": 0.5,
+          "y": 0.22,
+          "label": "wick-ring"
+        }
+      ],
+      "visualInspection": "Single standing deepam on black; flame ring near top bowl.",
+      "originalBytes": 1764566,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/decorations/lamps/brass-peacock-deepam.webp",
+      "optimizedBytes": 175882,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 90,
+      "variants": {
+        "480": "/assets/decorations/lamps/brass-peacock-deepam-480.webp",
+        "768": "/assets/decorations/lamps/brass-peacock-deepam-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.bananaBorder",
+      "source": "Tropical Banana Leaf Floral Border.png",
+      "role": "decoration",
+      "screens": [
+        "01",
+        "05"
+      ],
+      "alt": "Tropical banana leaf and floral border",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 25,
+      "flameAnchors": null,
+      "visualInspection": "Foliage border plate for side framing.",
+      "originalBytes": 2516921,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/decorations/foliage/banana-leaf-floral-border.webp",
+      "optimizedBytes": 365556,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 85.5,
+      "variants": {
+        "480": "/assets/decorations/foliage/banana-leaf-floral-border-480.webp",
+        "768": "/assets/decorations/foliage/banana-leaf-floral-border-768.webp",
+        "1080": "/assets/decorations/foliage/banana-leaf-floral-border-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.diyaBokeh",
+      "source": "Festive Floral Diya Bokeh Border.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Festive floral diya bokeh border effect",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 50,
+      "flameAnchors": null,
+      "visualInspection": "Soft bokeh/border effect layer.",
+      "originalBytes": 1279249,
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "optimizedPath": "/assets/effects/bokeh/floral-diya-bokeh-border.webp",
+      "optimizedBytes": 121102,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 467,
+      "format": "webp",
+      "compressionPercent": 90.5,
+      "variants": {
+        "480": "/assets/effects/bokeh/floral-diya-bokeh-border-480.webp",
+        "768": "/assets/effects/bokeh/floral-diya-bokeh-border-768.webp",
+        "1080": "/assets/effects/bokeh/floral-diya-bokeh-border-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "blessings.background",
+      "source": "Ornate Temple Wedding Mandap in Golden Light.png",
+      "role": "background",
+      "screens": [
+        "02"
+      ],
+      "alt": "Sunlit temple mandap archway with floral garlands and brass lamps",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Open arch with golden god-rays; strong blessings atmosphere; lamps baked in.",
+      "originalBytes": 2440547,
+      "originalWidth": 941,
+      "originalHeight": 1671,
+      "optimizedPath": "/assets/backgrounds/blessings/temple-mandap-golden-light.webp",
+      "optimizedBytes": 216096,
+      "optimizedWidth": 901,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 91.1,
+      "variants": {
+        "480": "/assets/backgrounds/blessings/temple-mandap-golden-light-480.webp",
+        "768": "/assets/backgrounds/blessings/temple-mandap-golden-light-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "blessings.ganesha",
+      "source": "Ornate Golden Ganesha with Oil Lamps.png",
+      "role": "decoration",
+      "screens": [
+        "02"
+      ],
+      "alt": "Seated golden Ganesha on lotus pedestal flanked by brass oil lamps",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 20,
+      "flameAnchors": [
+        {
+          "x": 0.18,
+          "y": 0.72,
+          "label": "left-lamp"
+        },
+        {
+          "x": 0.82,
+          "y": 0.72,
+          "label": "right-lamp"
+        }
+      ],
+      "visualInspection": "Ganesha NOT isolated alone — lamps and floral base baked into plate on solid black backdrop.",
+      "originalBytes": 2026555,
+      "originalWidth": 1292,
+      "originalHeight": 1217,
+      "optimizedPath": "/assets/decorations/architecture/golden-ganesha-with-lamps.webp",
+      "optimizedBytes": 390880,
+      "optimizedWidth": 1292,
+      "optimizedHeight": 1217,
+      "format": "webp",
+      "compressionPercent": 80.7,
+      "variants": {
+        "480": "/assets/decorations/architecture/golden-ganesha-with-lamps-480.webp",
+        "768": "/assets/decorations/architecture/golden-ganesha-with-lamps-768.webp",
+        "1080": "/assets/decorations/architecture/golden-ganesha-with-lamps-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "meaningful"
+    },
+    {
+      "id": "blessings.archwayDiyas",
+      "source": "Ornate Indian Temple Archway with Diyas.png",
+      "role": "background",
+      "screens": [
+        "02"
+      ],
+      "alt": "Ornate temple archway decorated with diyas",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Alternate blessings/arch plate.",
+      "originalBytes": 1765924,
+      "originalWidth": 1166,
+      "originalHeight": 1349,
+      "optimizedPath": "/assets/backgrounds/blessings/temple-archway-with-diyas.webp",
+      "optimizedBytes": 346782,
+      "optimizedWidth": 1166,
+      "optimizedHeight": 1349,
+      "format": "webp",
+      "compressionPercent": 80.4,
+      "variants": {
+        "480": "/assets/backgrounds/blessings/temple-archway-with-diyas-480.webp",
+        "768": "/assets/backgrounds/blessings/temple-archway-with-diyas-768.webp",
+        "1080": "/assets/backgrounds/blessings/temple-archway-with-diyas-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "blessings.botanicalShadow",
+      "source": "Sunlit Botanical Shadow Overlay.png",
+      "role": "effect",
+      "screens": [
+        "02",
+        "03",
+        "05"
+      ],
+      "alt": "Sunlit botanical leaf shadow overlay",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 45,
+      "flameAnchors": null,
+      "visualInspection": "Shadow overlay candidate for atmosphere.",
+      "originalBytes": 2637384,
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "optimizedPath": "/assets/effects/shadows/sunlit-botanical-shadow.webp",
+      "optimizedBytes": 377796,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 788,
+      "format": "webp",
+      "compressionPercent": 85.7,
+      "variants": {
+        "480": "/assets/effects/shadows/sunlit-botanical-shadow-480.webp",
+        "768": "/assets/effects/shadows/sunlit-botanical-shadow-768.webp",
+        "1080": "/assets/effects/shadows/sunlit-botanical-shadow-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "blessings.goldDividers",
+      "source": "Ornate Golden Dividers Collection.png",
+      "role": "decoration",
+      "screens": [
+        "02",
+        "05",
+        "06"
+      ],
+      "alt": "Collection of ornate golden divider ornaments",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 28,
+      "flameAnchors": null,
+      "visualInspection": "Multiple divider ornaments on dark plate; use selectively in UI.",
+      "originalBytes": 1754332,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/decorations/frames/golden-dividers-collection.webp",
+      "optimizedBytes": 275462,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 84.3,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "blessings.peacockLamp",
+      "source": "Ornate Golden Peacock Oil Lamp.png",
+      "role": "lamp",
+      "screens": [
+        "02",
+        "03"
+      ],
+      "alt": "Ornate golden peacock oil lamp",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 34,
+      "flameAnchors": [
+        {
+          "x": 0.5,
+          "y": 0.28,
+          "label": "primary"
+        }
+      ],
+      "visualInspection": "Canonical peacock lamp (duplicate of (1) excluded).",
+      "originalBytes": 1932963,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/decorations/lamps/golden-peacock-oil-lamp.webp",
+      "optimizedBytes": 300396,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 84.5,
+      "variants": {
+        "480": "/assets/decorations/lamps/golden-peacock-oil-lamp-480.webp",
+        "768": "/assets/decorations/lamps/golden-peacock-oil-lamp-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "dateReveal.background",
+      "source": "Golden Temple Courtyard with Brass Lamps.png",
+      "role": "background",
+      "screens": [
+        "03",
+        "04"
+      ],
+      "alt": "Sunlit golden temple courtyard with red drape and brass lamps",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Primary date-reveal scene — cream wall negative space, red drape, lamps baked in. Shared for before/after states.",
+      "originalBytes": 2299719,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/date-reveal/golden-courtyard-brass-lamps.webp",
+      "optimizedBytes": 177862,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 92.3,
+      "variants": {
+        "480": "/assets/backgrounds/date-reveal/golden-courtyard-brass-lamps-480.webp",
+        "768": "/assets/backgrounds/date-reveal/golden-courtyard-brass-lamps-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "dateReveal.alternateCourtyard",
+      "source": "Sunlit Indian Wedding Courtyard Decor.png",
+      "role": "background",
+      "screens": [
+        "03",
+        "04"
+      ],
+      "alt": "Sunlit Indian wedding courtyard with leaf shadows",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Alternate courtyard with strong leaf-shadow wall for typography.",
+      "originalBytes": 2229987,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/date-reveal/sunlit-courtyard-decor.webp",
+      "optimizedBytes": 175948,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 92.1,
+      "variants": {
+        "480": "/assets/backgrounds/date-reveal/sunlit-courtyard-decor-480.webp",
+        "768": "/assets/backgrounds/date-reveal/sunlit-courtyard-decor-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "dateReveal.frame",
+      "source": "Ornate Gold Indian Wedding Frame.png",
+      "role": "frame",
+      "screens": [
+        "03",
+        "04"
+      ],
+      "alt": "Ornate gold Indian wedding frame for date reveal",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 20,
+      "flameAnchors": null,
+      "visualInspection": "Scratch/date frame candidate; programmatic date text later.",
+      "originalBytes": 2261148,
+      "originalWidth": 1198,
+      "originalHeight": 1313,
+      "optimizedPath": "/assets/frames/date/gold-wedding-frame.webp",
+      "optimizedBytes": 237652,
+      "optimizedWidth": 1198,
+      "optimizedHeight": 1313,
+      "format": "webp",
+      "compressionPercent": 89.5,
+      "variants": {
+        "480": "/assets/frames/date/gold-wedding-frame-480.webp",
+        "768": "/assets/frames/date/gold-wedding-frame-768.webp",
+        "1080": "/assets/frames/date/gold-wedding-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "dateReveal.ivoryFrame",
+      "source": "Elegant Ivory Gold Floral Wedding Frame.png",
+      "role": "frame",
+      "screens": [
+        "03",
+        "04",
+        "05"
+      ],
+      "alt": "Elegant ivory and gold floral wedding frame",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 20,
+      "flameAnchors": null,
+      "visualInspection": "Alternate soft frame for date or family cards.",
+      "originalBytes": 2229195,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/frames/date/ivory-gold-floral-frame.webp",
+      "optimizedBytes": 154238,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 93.1,
+      "variants": {
+        "480": "/assets/frames/date/ivory-gold-floral-frame-480.webp",
+        "768": "/assets/frames/date/ivory-gold-floral-frame-768.webp",
+        "1080": "/assets/frames/date/ivory-gold-floral-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "dateReveal.floralCorners",
+      "source": "Elegant Floral Corner Border with Roses and Marigolds.png",
+      "role": "decoration",
+      "screens": [
+        "03",
+        "05",
+        "07"
+      ],
+      "alt": "Floral corner border with roses and marigolds",
+      "objectFit": "contain",
+      "objectPosition": "top left",
+      "layerOrder": 30,
+      "flameAnchors": null,
+      "visualInspection": "Corner floral ornament.",
+      "originalBytes": 1384786,
+      "originalWidth": 1254,
+      "originalHeight": 1254,
+      "optimizedPath": "/assets/decorations/flowers/floral-corner-roses-marigolds.webp",
+      "optimizedBytes": 257468,
+      "optimizedWidth": 1254,
+      "optimizedHeight": 1254,
+      "format": "webp",
+      "compressionPercent": 81.4,
+      "variants": {
+        "480": "/assets/decorations/flowers/floral-corner-roses-marigolds-480.webp",
+        "768": "/assets/decorations/flowers/floral-corner-roses-marigolds-768.webp",
+        "1080": "/assets/decorations/flowers/floral-corner-roses-marigolds-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "family.background",
+      "source": "Golden Temple Wedding Invitation Background.png",
+      "role": "background",
+      "screens": [
+        "05"
+      ],
+      "alt": "Ivory golden temple invitation background with hanging lamps",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Strong negative space for family typography.",
+      "originalBytes": 2492349,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/family/golden-invitation-background.webp",
+      "optimizedBytes": 160550,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 93.6,
+      "variants": {
+        "480": "/assets/backgrounds/family/golden-invitation-background-480.webp",
+        "768": "/assets/backgrounds/family/golden-invitation-background-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "family.transparentBorder",
+      "source": "Elegant Indian Wedding Border on Transparent Canvas.png",
+      "role": "frame",
+      "screens": [
+        "05",
+        "07"
+      ],
+      "alt": "Elegant Indian wedding border on transparent canvas",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 25,
+      "flameAnchors": null,
+      "visualInspection": "Filename suggests transparency — audit will confirm alpha.",
+      "originalBytes": 1589348,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/frames/family/wedding-border-transparent.webp",
+      "optimizedBytes": 183442,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 88.5,
+      "variants": {
+        "480": "/assets/frames/family/wedding-border-transparent-480.webp",
+        "768": "/assets/frames/family/wedding-border-transparent-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "sacred.background",
+      "source": "Opulent Indian Wedding Invitation Frame.png",
+      "role": "background",
+      "screens": [
+        "06"
+      ],
+      "alt": "Opulent maroon Indian wedding invitation atmosphere with gold arch",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Rich burgundy sacred letter background; no unrelated portraits used as couple.",
+      "originalBytes": 2284185,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/sacred/opulent-invitation-frame.webp",
+      "optimizedBytes": 129596,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 94.3,
+      "variants": {
+        "480": "/assets/backgrounds/sacred/opulent-invitation-frame-480.webp",
+        "768": "/assets/backgrounds/sacred/opulent-invitation-frame-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "sacred.maroonArch",
+      "source": "Ornate Maroon Palace Arch Overlay.png",
+      "role": "decoration",
+      "screens": [
+        "06",
+        "02"
+      ],
+      "alt": "Maroon palace arch overlay with floral urns",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 22,
+      "flameAnchors": null,
+      "visualInspection": "Visually inspected as arch overlay with transparent center void.",
+      "originalBytes": 1605831,
+      "originalWidth": 1199,
+      "originalHeight": 1312,
+      "optimizedPath": "/assets/decorations/architecture/maroon-palace-arch-overlay.webp",
+      "optimizedBytes": 358600,
+      "optimizedWidth": 1199,
+      "optimizedHeight": 1312,
+      "format": "webp",
+      "compressionPercent": 77.7,
+      "variants": {
+        "480": "/assets/decorations/architecture/maroon-palace-arch-overlay-480.webp",
+        "768": "/assets/decorations/architecture/maroon-palace-arch-overlay-768.webp",
+        "1080": "/assets/decorations/architecture/maroon-palace-arch-overlay-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "sacred.burgundyMandap",
+      "source": "Luxurious Burgundy Mandap Wedding Decor.png",
+      "role": "background",
+      "screens": [
+        "06",
+        "09",
+        "10"
+      ],
+      "alt": "Luxurious burgundy mandap wedding decor",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Shared burgundy atmosphere for sacred/RSVP/finale accents.",
+      "originalBytes": 1974768,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/backgrounds/sacred/burgundy-mandap-decor.webp",
+      "optimizedBytes": 109920,
+      "optimizedWidth": 1024,
+      "optimizedHeight": 1536,
+      "format": "webp",
+      "compressionPercent": 94.4,
+      "variants": {
+        "480": "/assets/backgrounds/sacred/burgundy-mandap-decor-480.webp",
+        "768": "/assets/backgrounds/sacred/burgundy-mandap-decor-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "sacred.glitterWave",
+      "source": "Golden Glitter Wave Overlay.png",
+      "role": "effect",
+      "screens": [
+        "06",
+        "09",
+        "10"
+      ],
+      "alt": "Golden glitter wave overlay",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 48,
+      "flameAnchors": null,
+      "visualInspection": "Particle/glitter overlay — use sparingly.",
+      "originalBytes": 1991767,
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "optimizedPath": "/assets/effects/particles/golden-glitter-wave.webp",
+      "optimizedBytes": 404434,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 788,
+      "format": "webp",
+      "compressionPercent": 79.7,
+      "variants": {
+        "480": "/assets/effects/particles/golden-glitter-wave-480.webp",
+        "768": "/assets/effects/particles/golden-glitter-wave-768.webp",
+        "1080": "/assets/effects/particles/golden-glitter-wave-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rituals.jeelakarraBellam",
+      "source": "Festive Brass Tray Ritual Offerings.png",
+      "role": "ritual",
+      "screens": [
+        "rituals"
+      ],
+      "alt": "Brass tray with betel leaves, cumin and jaggery ritual offerings",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Visually confirmed Jeelakarra Bellam style offering (cumin+jaggery on betel leaves) — not filename-only.",
+      "originalBytes": 2445388,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/rituals/brass-tray-ritual-offerings.webp",
+      "optimizedBytes": 197362,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 91.9,
+      "variants": {
+        "480": "/assets/rituals/brass-tray-ritual-offerings-480.webp",
+        "768": "/assets/rituals/brass-tray-ritual-offerings-768.webp",
+        "1080": "/assets/rituals/brass-tray-ritual-offerings-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "meaningful"
+    },
+    {
+      "id": "rituals.talambraluBowl",
+      "source": "Ornate Brass Bowl with Floral Rice Offering.png",
+      "role": "ritual",
+      "screens": [
+        "rituals"
+      ],
+      "alt": "Ornate brass bowl with floral rice offering",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Rice/floral brass bowl — suitable as Talambralu-adjacent ritual still; flag cultural label for manual copy review.",
+      "originalBytes": 2743052,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/rituals/brass-bowl-floral-rice.webp",
+      "optimizedBytes": 346028,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 87.4,
+      "variants": {
+        "480": "/assets/rituals/brass-bowl-floral-rice-480.webp",
+        "768": "/assets/rituals/brass-bowl-floral-rice-768.webp",
+        "1080": "/assets/rituals/brass-bowl-floral-rice-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "meaningful"
+    },
+    {
+      "id": "rituals.toran",
+      "source": "Vibrant Marigold and Jasmine Toran.png",
+      "role": "decoration",
+      "screens": [
+        "rituals",
+        "01"
+      ],
+      "alt": "Vibrant marigold and jasmine toran garland",
+      "objectFit": "contain",
+      "objectPosition": "top center",
+      "layerOrder": 32,
+      "flameAnchors": null,
+      "visualInspection": "Horizontal toran with mango leaves — strong entrance/ritual header.",
+      "originalBytes": 1893083,
+      "originalWidth": 2149,
+      "originalHeight": 732,
+      "optimizedPath": "/assets/decorations/flowers/marigold-jasmine-toran.webp",
+      "optimizedBytes": 213348,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 477,
+      "format": "webp",
+      "compressionPercent": 88.7,
+      "variants": {
+        "480": "/assets/decorations/flowers/marigold-jasmine-toran-480.webp",
+        "768": "/assets/decorations/flowers/marigold-jasmine-toran-768.webp",
+        "1080": "/assets/decorations/flowers/marigold-jasmine-toran-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rituals.bellChandelier",
+      "source": "Ornate Antique Brass Temple Bell Chandelier.png",
+      "role": "decoration",
+      "screens": [
+        "rituals",
+        "10"
+      ],
+      "alt": "Antique brass temple bell chandelier",
+      "objectFit": "contain",
+      "objectPosition": "top center",
+      "layerOrder": 33,
+      "flameAnchors": null,
+      "visualInspection": "Hanging temple bells cluster.",
+      "originalBytes": 2009449,
+      "originalWidth": 1122,
+      "originalHeight": 1402,
+      "optimizedPath": "/assets/decorations/bells/brass-temple-bell-chandelier.webp",
+      "optimizedBytes": 525146,
+      "optimizedWidth": 1120,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 73.9,
+      "variants": {
+        "480": "/assets/decorations/bells/brass-temple-bell-chandelier-480.webp",
+        "768": "/assets/decorations/bells/brass-temple-bell-chandelier-768.webp",
+        "1080": "/assets/decorations/bells/brass-temple-bell-chandelier-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rituals.mandapLamps",
+      "source": "Ornate Indian Wedding Mandap with Golden Lamps.png",
+      "role": "background",
+      "screens": [
+        "rituals"
+      ],
+      "alt": "Ornate Indian wedding mandap with golden lamps",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Full mandap ceremony atmosphere for rituals section.",
+      "originalBytes": 3054795,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/rituals/wedding-mandap-golden-lamps.webp",
+      "optimizedBytes": 439510,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 85.6,
+      "variants": {
+        "480": "/assets/backgrounds/rituals/wedding-mandap-golden-lamps-480.webp",
+        "768": "/assets/backgrounds/rituals/wedding-mandap-golden-lamps-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.background",
+      "source": "Ornate Indian Wedding Archway.png",
+      "role": "background",
+      "screens": [
+        "07",
+        "08"
+      ],
+      "alt": "Ornate Indian wedding archway",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Ivory/gold arch atmosphere for venue section.",
+      "originalBytes": 2342716,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/venue/wedding-archway.webp",
+      "optimizedBytes": 179534,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 92.3,
+      "variants": {
+        "480": "/assets/backgrounds/venue/wedding-archway-480.webp",
+        "768": "/assets/backgrounds/venue/wedding-archway-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.infoCard",
+      "source": "Luxury Gold Wedding Information Card.png",
+      "role": "frame",
+      "screens": [
+        "07",
+        "08"
+      ],
+      "alt": "Luxury gold wedding information card frame",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 20,
+      "flameAnchors": null,
+      "visualInspection": "Decorative info card only — live HTML content later; not fake map.",
+      "originalBytes": 2007587,
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "optimizedPath": "/assets/frames/venue/gold-information-card.webp",
+      "optimizedBytes": 141712,
+      "optimizedWidth": 1050,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 92.9,
+      "variants": {
+        "480": "/assets/frames/venue/gold-information-card-480.webp",
+        "768": "/assets/frames/venue/gold-information-card-768.webp",
+        "1080": "/assets/frames/venue/gold-information-card-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.goldTrimFrame",
+      "source": "Elegant Gold-Trimmed Floral Invitation Frame.png",
+      "role": "frame",
+      "screens": [
+        "07",
+        "08"
+      ],
+      "alt": "Elegant gold-trimmed floral invitation frame",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 18,
+      "flameAnchors": null,
+      "visualInspection": "Venue framing ornament.",
+      "originalBytes": 1972341,
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "optimizedPath": "/assets/frames/venue/gold-trimmed-floral-frame.webp",
+      "optimizedBytes": 134010,
+      "optimizedWidth": 1050,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 93.2,
+      "variants": {
+        "480": "/assets/frames/venue/gold-trimmed-floral-frame-480.webp",
+        "768": "/assets/frames/venue/gold-trimmed-floral-frame-768.webp",
+        "1080": "/assets/frames/venue/gold-trimmed-floral-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.jasmineCorner",
+      "source": "Jasmine Floral Corner Frame.png",
+      "role": "decoration",
+      "screens": [
+        "07",
+        "05"
+      ],
+      "alt": "Jasmine floral corner frame",
+      "objectFit": "contain",
+      "objectPosition": "top left",
+      "layerOrder": 30,
+      "flameAnchors": null,
+      "visualInspection": "Corner jasmine motif.",
+      "originalBytes": 835252,
+      "originalWidth": 1312,
+      "originalHeight": 1199,
+      "optimizedPath": "/assets/decorations/flowers/jasmine-floral-corner.webp",
+      "optimizedBytes": 224688,
+      "optimizedWidth": 1312,
+      "optimizedHeight": 1199,
+      "format": "webp",
+      "compressionPercent": 73.1,
+      "variants": {
+        "480": "/assets/decorations/flowers/jasmine-floral-corner-480.webp",
+        "768": "/assets/decorations/flowers/jasmine-floral-corner-768.webp",
+        "1080": "/assets/decorations/flowers/jasmine-floral-corner-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.archBorder",
+      "source": "Ornate Indian Wedding Arch Border.png",
+      "role": "frame",
+      "screens": [
+        "07",
+        "08"
+      ],
+      "alt": "Ornate Indian wedding arch border",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 19,
+      "flameAnchors": null,
+      "visualInspection": "Canonical arch border (duplicate excluded).",
+      "originalBytes": 1381801,
+      "originalWidth": 2172,
+      "originalHeight": 724,
+      "optimizedPath": "/assets/frames/venue/wedding-arch-border.webp",
+      "optimizedBytes": 130078,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 467,
+      "format": "webp",
+      "compressionPercent": 90.6,
+      "variants": {
+        "480": "/assets/frames/venue/wedding-arch-border-480.webp",
+        "768": "/assets/frames/venue/wedding-arch-border-768.webp",
+        "1080": "/assets/frames/venue/wedding-arch-border-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "venue.mapFrameDecorative",
+      "source": "Ornate Pastel Map Invitation Frame.png",
+      "role": "frame",
+      "screens": [
+        "07",
+        "08"
+      ],
+      "alt": "Decorative pastel map invitation frame — not a real map",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 17,
+      "flameAnchors": null,
+      "visualInspection": "DECORATIVE ONLY — never use as navigation. Real Google Maps links later.",
+      "originalBytes": 1637274,
+      "originalWidth": 1858,
+      "originalHeight": 846,
+      "optimizedPath": "/assets/frames/venue/pastel-map-invitation-frame.webp",
+      "optimizedBytes": 66830,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 637,
+      "format": "webp",
+      "compressionPercent": 95.9,
+      "variants": {
+        "480": "/assets/frames/venue/pastel-map-invitation-frame-480.webp",
+        "768": "/assets/frames/venue/pastel-map-invitation-frame-768.webp",
+        "1080": "/assets/frames/venue/pastel-map-invitation-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rsvp.panel",
+      "source": "Elegant Indian Wedding Invitation Panel.png",
+      "role": "frame",
+      "screens": [
+        "09"
+      ],
+      "alt": "Elegant Indian wedding invitation panel frame",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 10,
+      "flameAnchors": null,
+      "visualInspection": "Decorative panel framing only.",
+      "originalBytes": 2153030,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/frames/rsvp/invitation-panel.webp",
+      "optimizedBytes": 94084,
+      "optimizedWidth": 788,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 95.6,
+      "variants": {
+        "480": "/assets/frames/rsvp/invitation-panel-480.webp",
+        "768": "/assets/frames/rsvp/invitation-panel-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rsvp.cardDecorative",
+      "source": "Elegant Ivory Gold Wedding RSVP Card.png",
+      "role": "frame",
+      "screens": [
+        "09"
+      ],
+      "alt": "Decorative ivory gold RSVP card artwork — form fields are not functional",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 5,
+      "flameAnchors": null,
+      "visualInspection": "Contains baked fake form UI — use as style reference/frame only. Live RSVP form is HTML later.",
+      "originalBytes": 1908961,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/frames/rsvp/ivory-gold-rsvp-card-decorative.webp",
+      "optimizedBytes": 115078,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 94,
+      "variants": {
+        "480": "/assets/frames/rsvp/ivory-gold-rsvp-card-decorative-480.webp",
+        "768": "/assets/frames/rsvp/ivory-gold-rsvp-card-decorative-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "rsvp.tasselGarlands",
+      "source": "Ornate Indian Wedding Tassel Garlands.png",
+      "role": "decoration",
+      "screens": [
+        "09",
+        "01"
+      ],
+      "alt": "Ornate Indian wedding tassel garlands",
+      "objectFit": "contain",
+      "objectPosition": "top center",
+      "layerOrder": 30,
+      "flameAnchors": null,
+      "visualInspection": "Tassel garland decoration for RSVP/entrance.",
+      "originalBytes": 2120291,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/decorations/flowers/tassel-garlands.webp",
+      "optimizedBytes": 323910,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 84.7,
+      "variants": {
+        "480": "/assets/decorations/flowers/tassel-garlands-480.webp",
+        "768": "/assets/decorations/flowers/tassel-garlands-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "finale.background",
+      "source": "Luxury Indian Wedding Mandap Backdrop.png",
+      "role": "background",
+      "screens": [
+        "10"
+      ],
+      "alt": "Luxury Indian wedding mandap backdrop with burgundy atmosphere",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Dark cinematic finale backdrop; space for future real couple photo.",
+      "originalBytes": 1907092,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/finale/luxury-mandap-backdrop.webp",
+      "optimizedBytes": 103608,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 94.6,
+      "variants": {
+        "480": "/assets/backgrounds/finale/luxury-mandap-backdrop-480.webp",
+        "768": "/assets/backgrounds/finale/luxury-mandap-backdrop-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "finale.portraitFrame",
+      "source": "Glowing Golden Floral Portrait Frame.png",
+      "role": "frame",
+      "screens": [
+        "10"
+      ],
+      "alt": "Glowing golden floral portrait frame",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 20,
+      "flameAnchors": null,
+      "visualInspection": "Portrait frame reserved for real couple photography later — no fake couple.",
+      "originalBytes": 2900044,
+      "originalWidth": 1199,
+      "originalHeight": 1312,
+      "optimizedPath": "/assets/frames/portrait/glowing-golden-floral-portrait-frame.webp",
+      "optimizedBytes": 610250,
+      "optimizedWidth": 1199,
+      "optimizedHeight": 1312,
+      "format": "webp",
+      "compressionPercent": 79,
+      "variants": {
+        "480": "/assets/frames/portrait/glowing-golden-floral-portrait-frame-480.webp",
+        "768": "/assets/frames/portrait/glowing-golden-floral-portrait-frame-768.webp",
+        "1080": "/assets/frames/portrait/glowing-golden-floral-portrait-frame-1080.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.leftDoor",
+      "source": "entrance-v2/entrance-door-left.png",
+      "role": "door-layer",
+      "screens": [
+        "01"
+      ],
+      "alt": "Left temple door leaf with true alpha, extracted from master entrance",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 15,
+      "flameAnchors": null,
+      "visualInspection": "Phase 04A.1 Sharp mask from Ornate Indian Temple Wedding Entrance.png. Full-canvas registration. Closed-state reconstruction mean RGB diff 0.",
+      "originalBytes": 574376,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/door-left.webp",
+      "optimizedBytes": 119476,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 79.2,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.rightDoor",
+      "source": "entrance-v2/entrance-door-right.png",
+      "role": "door-layer",
+      "screens": [
+        "01"
+      ],
+      "alt": "Right temple door leaf with true alpha, extracted from master entrance",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 15,
+      "flameAnchors": null,
+      "visualInspection": "Phase 04A.1 Sharp mask from master. Pairs with left leaf at seam ≈0.4835.",
+      "originalBytes": 573155,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/door-right.webp",
+      "optimizedBytes": 84916,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 85.2,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.doorFrame",
+      "source": "entrance-v2/entrance-architecture-frame.png",
+      "role": "background",
+      "screens": [
+        "01"
+      ],
+      "alt": "Stationary temple entrance architecture with transparent doorway aperture",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 5,
+      "flameAnchors": null,
+      "visualInspection": "Master plate with wooden door leaves removed to true alpha. Curtains, lamps, foliage, floor preserved.",
+      "originalBytes": 4862271,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/architecture-frame.webp",
+      "optimizedBytes": 504316,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 89.6,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/architecture-frame-480.webp",
+        "768": "/assets/backgrounds/entrance/architecture-frame-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.emptyDoorway",
+      "source": "entrance-v2/entrance-open-doorway-aperture.png",
+      "role": "background",
+      "screens": [
+        "01"
+      ],
+      "alt": "Temple doorway interior corridor revealed through the original aperture mask",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 1,
+      "flameAnchors": null,
+      "visualInspection": "Derived from entrance-open-doorway.png (941×1672) masked to architecture-frame aperture. AI exterior differences discarded; master exterior preserved by entrance.doorFrame. Original full plate kept as entrance-v2/entrance-open-doorway.png.",
+      "originalBytes": 1160681,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/open-doorway-aperture.webp",
+      "optimizedBytes": 199212,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 82.8,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/open-doorway-aperture-480.webp",
+        "768": "/assets/backgrounds/entrance/open-doorway-aperture-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "entrance.innerMandap",
+      "source": "entrance-v2/entrance-inner-mandap.png",
+      "role": "background",
+      "screens": [
+        "01",
+        "02"
+      ],
+      "alt": "Inner Telugu wedding mandapam corridor after entering through the temple doorway",
+      "objectFit": "cover",
+      "objectPosition": "center",
+      "layerOrder": 0,
+      "flameAnchors": null,
+      "visualInspection": "Imported entrance-inner-mandap.png normalized to 941×1672. Warm sandstone corridor with central negative space for Ganesha/typography. No people or deity statues. Continuity with open-doorway interior lighting and materials approved for Phase 04B.",
+      "originalBytes": 4367704,
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "optimizedPath": "/assets/backgrounds/entrance/inner-mandap.webp",
+      "optimizedBytes": 353648,
+      "optimizedWidth": 900,
+      "optimizedHeight": 1600,
+      "format": "webp",
+      "compressionPercent": 91.9,
+      "variants": {
+        "480": "/assets/backgrounds/entrance/inner-mandap-480.webp",
+        "768": "/assets/backgrounds/entrance/inner-mandap-768.webp"
+      },
+      "transparency": {
+        "sourceHasAlpha": false,
+        "keyedBlack": false,
+        "preservedOrCreatedAlpha": false
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.transparentFlame",
+      "source": "entrance-v2/Golden Spirit Flame.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "02"
+      ],
+      "alt": "Independent golden oil-lamp flame sprite with true alpha",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 55,
+      "flameAnchors": null,
+      "visualInspection": "Imported Golden Spirit Flame.png. Genuine alpha (~82% transparent). Soft residual near-black keyed. Soft luminous edges preserved for deepam flicker overlays in Phase 04D.",
+      "originalBytes": 2059555,
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "optimizedPath": "/assets/effects/flames/golden-spirit-flame.webp",
+      "optimizedBytes": 62822,
+      "optimizedWidth": 933,
+      "optimizedHeight": 1400,
+      "format": "webp",
+      "compressionPercent": 96.9,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.floatingPetals",
+      "source": "entrance-v2/Floating Multicolored Flower Petals.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Source sheet of multicolored flower petals and jasmine blossoms on transparent canvas",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 52,
+      "flameAnchors": null,
+      "visualInspection": "Imported Floating Multicolored Flower Petals.png. Genuine alpha (~72% transparent). Source sheet for individual sprite extraction.",
+      "originalBytes": 2054108,
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "optimizedPath": "/assets/effects/petals/floating-petals-sheet.webp",
+      "optimizedBytes": 211814,
+      "optimizedWidth": 1400,
+      "optimizedHeight": 933,
+      "format": "webp",
+      "compressionPercent": 89.7,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal01",
+      "source": "entrance-v2/petals/petal-01.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 01",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 157978,
+      "originalWidth": 260,
+      "originalHeight": 224,
+      "optimizedPath": "/assets/effects/petals/petal-01.webp",
+      "optimizedBytes": 11716,
+      "optimizedWidth": 260,
+      "optimizedHeight": 224,
+      "format": "webp",
+      "compressionPercent": 92.6,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal02",
+      "source": "entrance-v2/petals/petal-02.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 02",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 74228,
+      "originalWidth": 168,
+      "originalHeight": 191,
+      "optimizedPath": "/assets/effects/petals/petal-02.webp",
+      "optimizedBytes": 6226,
+      "optimizedWidth": 168,
+      "optimizedHeight": 191,
+      "format": "webp",
+      "compressionPercent": 91.6,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal03",
+      "source": "entrance-v2/petals/petal-03.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 03",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 136180,
+      "originalWidth": 259,
+      "originalHeight": 222,
+      "optimizedPath": "/assets/effects/petals/petal-03.webp",
+      "optimizedBytes": 11184,
+      "optimizedWidth": 259,
+      "optimizedHeight": 222,
+      "format": "webp",
+      "compressionPercent": 91.8,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal04",
+      "source": "entrance-v2/petals/petal-04.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 04",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 154063,
+      "originalWidth": 278,
+      "originalHeight": 190,
+      "optimizedPath": "/assets/effects/petals/petal-04.webp",
+      "optimizedBytes": 12584,
+      "optimizedWidth": 278,
+      "optimizedHeight": 190,
+      "format": "webp",
+      "compressionPercent": 91.8,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal05",
+      "source": "entrance-v2/petals/petal-05.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 05",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 90018,
+      "originalWidth": 194,
+      "originalHeight": 190,
+      "optimizedPath": "/assets/effects/petals/petal-05.webp",
+      "optimizedBytes": 7822,
+      "optimizedWidth": 194,
+      "optimizedHeight": 190,
+      "format": "webp",
+      "compressionPercent": 91.3,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal06",
+      "source": "entrance-v2/petals/petal-06.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 06",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 95166,
+      "originalWidth": 184,
+      "originalHeight": 194,
+      "optimizedPath": "/assets/effects/petals/petal-06.webp",
+      "optimizedBytes": 8752,
+      "optimizedWidth": 184,
+      "optimizedHeight": 194,
+      "format": "webp",
+      "compressionPercent": 90.8,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal07",
+      "source": "entrance-v2/petals/petal-07.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 07",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 76093,
+      "originalWidth": 184,
+      "originalHeight": 157,
+      "optimizedPath": "/assets/effects/petals/petal-07.webp",
+      "optimizedBytes": 7328,
+      "optimizedWidth": 184,
+      "optimizedHeight": 157,
+      "format": "webp",
+      "compressionPercent": 90.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal08",
+      "source": "entrance-v2/petals/petal-08.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 08",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 139955,
+      "originalWidth": 233,
+      "originalHeight": 243,
+      "optimizedPath": "/assets/effects/petals/petal-08.webp",
+      "optimizedBytes": 10448,
+      "optimizedWidth": 233,
+      "optimizedHeight": 243,
+      "format": "webp",
+      "compressionPercent": 92.5,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal09",
+      "source": "entrance-v2/petals/petal-09.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 09",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 67784,
+      "originalWidth": 172,
+      "originalHeight": 162,
+      "optimizedPath": "/assets/effects/petals/petal-09.webp",
+      "optimizedBytes": 5688,
+      "optimizedWidth": 172,
+      "optimizedHeight": 162,
+      "format": "webp",
+      "compressionPercent": 91.6,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal10",
+      "source": "entrance-v2/petals/petal-10.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 10",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 67820,
+      "originalWidth": 204,
+      "originalHeight": 145,
+      "optimizedPath": "/assets/effects/petals/petal-10.webp",
+      "optimizedBytes": 6084,
+      "optimizedWidth": 204,
+      "optimizedHeight": 145,
+      "format": "webp",
+      "compressionPercent": 91,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal11",
+      "source": "entrance-v2/petals/petal-11.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 11",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 124823,
+      "originalWidth": 244,
+      "originalHeight": 200,
+      "optimizedPath": "/assets/effects/petals/petal-11.webp",
+      "optimizedBytes": 9440,
+      "optimizedWidth": 244,
+      "optimizedHeight": 200,
+      "format": "webp",
+      "compressionPercent": 92.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal12",
+      "source": "entrance-v2/petals/petal-12.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 12",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 68687,
+      "originalWidth": 213,
+      "originalHeight": 131,
+      "optimizedPath": "/assets/effects/petals/petal-12.webp",
+      "optimizedBytes": 6358,
+      "optimizedWidth": 213,
+      "optimizedHeight": 131,
+      "format": "webp",
+      "compressionPercent": 90.7,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal13",
+      "source": "entrance-v2/petals/petal-13.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 13",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 132437,
+      "originalWidth": 217,
+      "originalHeight": 201,
+      "optimizedPath": "/assets/effects/petals/petal-13.webp",
+      "optimizedBytes": 10142,
+      "optimizedWidth": 217,
+      "optimizedHeight": 201,
+      "format": "webp",
+      "compressionPercent": 92.3,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal14",
+      "source": "entrance-v2/petals/petal-14.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 14",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 108131,
+      "originalWidth": 207,
+      "originalHeight": 193,
+      "optimizedPath": "/assets/effects/petals/petal-14.webp",
+      "optimizedBytes": 9144,
+      "optimizedWidth": 207,
+      "optimizedHeight": 193,
+      "format": "webp",
+      "compressionPercent": 91.5,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal15",
+      "source": "entrance-v2/petals/petal-15.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 15",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 93510,
+      "originalWidth": 193,
+      "originalHeight": 177,
+      "optimizedPath": "/assets/effects/petals/petal-15.webp",
+      "optimizedBytes": 8028,
+      "optimizedWidth": 193,
+      "optimizedHeight": 177,
+      "format": "webp",
+      "compressionPercent": 91.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal16",
+      "source": "entrance-v2/petals/petal-16.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 16",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 110765,
+      "originalWidth": 199,
+      "originalHeight": 212,
+      "optimizedPath": "/assets/effects/petals/petal-16.webp",
+      "optimizedBytes": 8716,
+      "optimizedWidth": 199,
+      "optimizedHeight": 212,
+      "format": "webp",
+      "compressionPercent": 92.1,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal17",
+      "source": "entrance-v2/petals/petal-17.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 17",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 97200,
+      "originalWidth": 185,
+      "originalHeight": 207,
+      "optimizedPath": "/assets/effects/petals/petal-17.webp",
+      "optimizedBytes": 8610,
+      "optimizedWidth": 185,
+      "optimizedHeight": 207,
+      "format": "webp",
+      "compressionPercent": 91.1,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal18",
+      "source": "entrance-v2/petals/petal-18.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 18",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 51388,
+      "originalWidth": 193,
+      "originalHeight": 109,
+      "optimizedPath": "/assets/effects/petals/petal-18.webp",
+      "optimizedBytes": 4944,
+      "optimizedWidth": 193,
+      "optimizedHeight": 109,
+      "format": "webp",
+      "compressionPercent": 90.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal19",
+      "source": "entrance-v2/petals/petal-19.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 19",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 71497,
+      "originalWidth": 168,
+      "originalHeight": 186,
+      "optimizedPath": "/assets/effects/petals/petal-19.webp",
+      "optimizedBytes": 6150,
+      "optimizedWidth": 168,
+      "optimizedHeight": 186,
+      "format": "webp",
+      "compressionPercent": 91.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal20",
+      "source": "entrance-v2/petals/petal-20.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 20",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 127804,
+      "originalWidth": 245,
+      "originalHeight": 181,
+      "optimizedPath": "/assets/effects/petals/petal-20.webp",
+      "optimizedBytes": 10972,
+      "optimizedWidth": 245,
+      "optimizedHeight": 181,
+      "format": "webp",
+      "compressionPercent": 91.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    },
+    {
+      "id": "effects.petal21",
+      "source": "entrance-v2/petals/petal-21.png",
+      "role": "effect",
+      "screens": [
+        "01",
+        "10"
+      ],
+      "alt": "Individual floating flower petal sprite 21",
+      "objectFit": "contain",
+      "objectPosition": "center",
+      "layerOrder": 53,
+      "flameAnchors": null,
+      "visualInspection": "Connected-component crop from Floating Multicolored Flower Petals.png. True alpha, no black-opaque artifacts, natural edges preserved.",
+      "originalBytes": 90962,
+      "originalWidth": 236,
+      "originalHeight": 159,
+      "optimizedPath": "/assets/effects/petals/petal-21.webp",
+      "optimizedBytes": 7834,
+      "optimizedWidth": 236,
+      "optimizedHeight": 159,
+      "format": "webp",
+      "compressionPercent": 91.4,
+      "variants": {},
+      "transparency": {
+        "sourceHasAlpha": true,
+        "keyedBlack": true,
+        "preservedOrCreatedAlpha": true
+      },
+      "decorativeMeaning": "decorative"
+    }
+  ]
+}

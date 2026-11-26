@@ -1,0 +1,11 @@
+{
+  "dimensions": {
+    "width": 941,
+    "height": 1672
+  },
+  "aperturePercent": 22.88,
+  "meanExteriorRgbDiffOpenVsMaster": 15.75,
+  "meanInteriorRgbDiffOpenVsMaster": 61.09,
+  "meanThresholdBandDiff": 90.77,
+  "closedReconstructionMeanDiff": 0
+}

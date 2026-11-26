@@ -1,0 +1,52 @@
+---
+description: Always-on rules for the Goutham & Maduri Telugu wedding invitation project
+alwaysApply: true
+---
+
+# Goutham & Maduri Wedding Invitation
+
+Premium cinematic Telugu wedding invitation — not a SaaS landing page, generic template, or card grid.
+
+## Confirmed facts only
+
+- Groom: Goutham · Bride: Maduri · Date: Friday 4 December 2026 · TZ: Asia/Kolkata · EN + TE
+- Never invent family names, venue, muhurtham, event timings, or other unconfirmed details
+- All wedding copy/data lives in one centralized config (e.g. `src/config/wedding.ts`) once the app exists
+
+## Workflow
+
+- Work **phase by phase**; stop and wait after each phase
+- Inspect existing files before editing; preserve completed functionality; no unrelated refactors
+- After every implementation phase: lint + typecheck + production build; report real results
+- Do **not** claim a phase complete if checks fail
+- Do **not** deploy, push, or publish without explicit user approval
+
+## Assets & references (verified in-repo)
+
+- `source-assets/` — decorative PNG plates (preserve originals; never delete/rename without approval)
+- `references/` — ten UX screenshots; inspect content, never filename-guess
+- Never use reference people as the couple; never copy creator watermarks/logos (e.g. Zubizo)
+- Never flatten interactive text/controls into images
+- Prefer existing assets before requesting new ones; exact duplicate filenames with `(1)` may exist — keep files, use one path in code
+
+## Experience & tech
+
+Build toward: temple doors → Ganesha → couple → scratch date → countdown → families → sacred statement → rituals/functions → venue → RSVP → thank-you + audio control.
+
+Stack: Next.js App Router, strict TypeScript, Tailwind + custom CSS, Motion (GSAP only for advanced sequencing), CSS 3D doors, Canvas scratch, Supabase RSVP, Vercel later.
+
+## Design & quality
+
+- Mobile-first; luxury invitation feel (teak, brass deepams, jasmine, mango toran, red silk, ivory, warm light)
+- Avoid excessive animation/gold, generic gradients, unnecessary cards
+- Respect `prefers-reduced-motion`; no fake maps or fake RSVP success
+- Never expose database secrets or commit `.env` credentials
+- Missing optional assets (photos, music, venue media) must not block app initialization
+
+## Docs of record
+
+- Brief: `docs/project-brief.md`
+- Roadmap: `docs/implementation-roadmap.md`
+- Progress: `docs/progress.md` (update after each phase)
+- References: `docs/reference-analysis.md`
+- Phase 01: `docs/phase-01-implementation.md`

@@ -1,0 +1,175 @@
+{
+  "source": "source-assets/entrance-v2/Floating Multicolored Flower Petals.png",
+  "componentsFound": 21,
+  "spritesWritten": 21,
+  "sprites": [
+    {
+      "id": "petal-01",
+      "minX": 1090,
+      "minY": 21,
+      "maxX": 1341,
+      "maxY": 236,
+      "count": 31323
+    },
+    {
+      "id": "petal-02",
+      "minX": 825,
+      "minY": 38,
+      "maxX": 984,
+      "maxY": 220,
+      "count": 13916
+    },
+    {
+      "id": "petal-03",
+      "minX": 116,
+      "minY": 88,
+      "maxX": 366,
+      "maxY": 301,
+      "count": 38916
+    },
+    {
+      "id": "petal-04",
+      "minX": 464,
+      "minY": 91,
+      "maxX": 733,
+      "maxY": 272,
+      "count": 31661
+    },
+    {
+      "id": "petal-05",
+      "minX": 1279,
+      "minY": 214,
+      "maxX": 1464,
+      "maxY": 395,
+      "count": 14564
+    },
+    {
+      "id": "petal-06",
+      "minX": 1061,
+      "minY": 243,
+      "maxX": 1236,
+      "maxY": 428,
+      "count": 14349
+    },
+    {
+      "id": "petal-07",
+      "minX": 362,
+      "minY": 260,
+      "maxX": 537,
+      "maxY": 408,
+      "count": 8119
+    },
+    {
+      "id": "petal-08",
+      "minX": 753,
+      "minY": 263,
+      "maxX": 977,
+      "maxY": 497,
+      "count": 39359
+    },
+    {
+      "id": "petal-09",
+      "minX": 129,
+      "minY": 351,
+      "maxX": 292,
+      "maxY": 504,
+      "count": 11328
+    },
+    {
+      "id": "petal-10",
+      "minX": 435,
+      "minY": 413,
+      "maxX": 630,
+      "maxY": 549,
+      "count": 13623
+    },
+    {
+      "id": "petal-11",
+      "minX": 1204,
+      "minY": 450,
+      "maxX": 1439,
+      "maxY": 641,
+      "count": 30996
+    },
+    {
+      "id": "petal-12",
+      "minX": 690,
+      "minY": 524,
+      "maxX": 894,
+      "maxY": 646,
+      "count": 11735
+    },
+    {
+      "id": "petal-13",
+      "minX": 75,
+      "minY": 534,
+      "maxX": 283,
+      "maxY": 726,
+      "count": 28564
+    },
+    {
+      "id": "petal-14",
+      "minX": 963,
+      "minY": 545,
+      "maxX": 1161,
+      "maxY": 729,
+      "count": 20885
+    },
+    {
+      "id": "petal-15",
+      "minX": 440,
+      "minY": 599,
+      "maxX": 624,
+      "maxY": 767,
+      "count": 25110
+    },
+    {
+      "id": "petal-16",
+      "minX": 183,
+      "minY": 664,
+      "maxX": 373,
+      "maxY": 867,
+      "count": 14425
+    },
+    {
+      "id": "petal-17",
+      "minX": 664,
+      "minY": 696,
+      "maxX": 840,
+      "maxY": 894,
+      "count": 13124
+    },
+    {
+      "id": "petal-18",
+      "minX": 1296,
+      "minY": 701,
+      "maxX": 1480,
+      "maxY": 801,
+      "count": 12844
+    },
+    {
+      "id": "petal-19",
+      "minX": 1114,
+      "minY": 768,
+      "maxX": 1273,
+      "maxY": 945,
+      "count": 11701
+    },
+    {
+      "id": "petal-20",
+      "minX": 391,
+      "minY": 815,
+      "maxX": 627,
+      "maxY": 987,
+      "count": 26897
+    },
+    {
+      "id": "petal-21",
+      "minX": 809,
+      "minY": 815,
+      "maxX": 1036,
+      "maxY": 965,
+      "count": 15904
+    }
+  ]
+}

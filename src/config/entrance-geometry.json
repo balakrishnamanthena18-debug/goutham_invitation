@@ -1,0 +1,95 @@
+{
+  "sourceFilename": "Ornate Indian Temple Wedding Entrance.png",
+  "optimizedMaster": "/assets/backgrounds/entrance/temple-wedding-entrance.webp",
+  "masterWidth": 900,
+  "masterHeight": 1600,
+  "originalWidth": 941,
+  "originalHeight": 1672,
+  "method": "Phase 04A.1 Sharp wood/brass flood-fill masks from the original PNG at native resolution. Hinges derived from leaf bounds. Closed-state reconstruction mean RGB diff 0 vs master.",
+  "normalized": {
+    "doorBox": {
+      "x": 0.2699,
+      "y": 0.2195,
+      "w": 0.458,
+      "h": 0.5472
+    },
+    "centerSeamX": 0.4835,
+    "leftHinge": {
+      "x": 0.2699,
+      "y": 0.4931
+    },
+    "rightHinge": {
+      "x": 0.7279,
+      "y": 0.4931
+    },
+    "topArchBoundaryY": 0.2195,
+    "bottomThresholdY": 0.7667,
+    "leftHandle": {
+      "x": 0.445,
+      "y": 0.5
+    },
+    "rightHandle": {
+      "x": 0.555,
+      "y": 0.5
+    },
+    "leftDoorBox": {
+      "x": 0.2699,
+      "y": 0.2195,
+      "w": 0.2338,
+      "h": 0.5472
+    },
+    "rightDoorBox": {
+      "x": 0.5027,
+      "y": 0.2195,
+      "w": 0.2253,
+      "h": 0.5472
+    },
+    "perspective": "Near front-facing; full-canvas door leaves register at original pixel positions.",
+    "occlusionBoundaries": {
+      "bakedForeground": [
+        "red curtains",
+        "banana leaves",
+        "standing deepams",
+        "floor urulis",
+        "scattered petals",
+        "hanging lamps",
+        "toran/garlands"
+      ],
+      "note": "Preserved on entrance.doorFrame. Do not duplicate overlays on closed composite."
+    }
+  },
+  "extractedAssets": {
+    "leftDoor": "entrance-v2/entrance-door-left.png",
+    "rightDoor": "entrance-v2/entrance-door-right.png",
+    "architectureFrame": "entrance-v2/entrance-architecture-frame.png",
+    "openDoorwaySource": "entrance-v2/entrance-open-doorway.png",
+    "openDoorwayAperture": "entrance-v2/entrance-open-doorway-aperture.png",
+    "innerMandap": "entrance-v2/entrance-inner-mandap.png",
+    "closedReconstructionDiff": 0,
+    "openExteriorMeanRgbDiffVsMaster": 15.75,
+    "alignmentQuality": "excellent"
+  },
+  "provisionalCrops": {
+    "status": "superseded",
+    "note": "Phase 02 rectangular crops replaced by Phase 04A.1 full-canvas alpha masks."
+  },
+  "feasibility": {
+    "convincingCss3dWithCurrentCrops": true,
+    "requiresEdgeAccurateMasksFromSamePlate": false,
+    "closedStateCompositeReady": true,
+    "emptyDoorwayMatchingCamera": true,
+    "innerMandapMatchingCamera": true,
+    "flameSpriteReady": true,
+    "petalSpritesReady": true,
+    "petalSpriteCount": 21,
+    "phase04BBlockedBy": [],
+    "phase04BReady": true,
+    "awaitingVisualApproval": true
+  },
+  "optionalEffects": {
+    "flame": "entrance-v2/Golden Spirit Flame.png",
+    "petalSheet": "entrance-v2/Floating Multicolored Flower Petals.png",
+    "petalSpritesDir": "entrance-v2/petals/",
+    "petalCount": 21
+  }
+}

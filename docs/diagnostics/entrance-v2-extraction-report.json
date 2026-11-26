@@ -1,0 +1,86 @@
+{
+  "master": {
+    "width": 941,
+    "height": 1672
+  },
+  "extracted": {
+    "left": {
+      "w": 941,
+      "h": 1672,
+      "bytes": 574201,
+      "near0": 88.7,
+      "near255": 11.3,
+      "bounds": {
+        "minX": 254,
+        "minY": 367,
+        "maxX": 474,
+        "maxY": 1282,
+        "n": 177916
+      }
+    },
+    "right": {
+      "w": 941,
+      "h": 1672,
+      "bytes": 573102,
+      "near0": 88.4,
+      "near255": 11.6,
+      "bounds": {
+        "minX": 473,
+        "minY": 367,
+        "maxX": 685,
+        "maxY": 1282,
+        "n": 182537
+      }
+    },
+    "frame": {
+      "w": 941,
+      "h": 1672,
+      "bytes": 4862309,
+      "near0": 22.9,
+      "near255": 77.1
+    }
+  },
+  "refinedGeometry": {
+    "centerSeamX": 0.4835,
+    "leftHinge": {
+      "x": 0.2699,
+      "y": 0.4931
+    },
+    "rightHinge": {
+      "x": 0.7279,
+      "y": 0.4931
+    },
+    "leftDoorBox": {
+      "x": 0.2699,
+      "y": 0.2195,
+      "w": 0.2338,
+      "h": 0.5472
+    },
+    "rightDoorBox": {
+      "x": 0.5027,
+      "y": 0.2195,
+      "w": 0.2253,
+      "h": 0.5472
+    },
+    "doorBoxCombined": {
+      "x": 0.2699,
+      "y": 0.2195,
+      "w": 0.458,
+      "h": 0.5472
+    },
+    "topArchBoundaryY": 0.2195,
+    "bottomThresholdY": 0.7667
+  },
+  "closedReconstruction": {
+    "meanAbsRgbDiff": 0,
+    "maxAbsRgbDiff": 0,
+    "comparedOpaquePixels": 1573352,
+    "alignmentQuality": "excellent"
+  },
+  "pendingImport": [
+    "entrance-open-doorway.png",
+    "entrance-inner-mandap.png",
+    "Golden Spirit Flame.png",
+    "Floating Multicolored Flower Petals.png"
+  ]
+}

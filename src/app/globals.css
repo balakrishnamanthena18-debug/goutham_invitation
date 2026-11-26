@@ -1,0 +1,1151 @@
+@import "tailwindcss";
+
+/* —— Brand palette —— */
+:root {
+  --color-royal-kumkum: #651e2c;
+  --color-deep-burgundy: #3b101c;
+  --color-antique-gold: #c3a064;
+  --color-silk-ivory: #f5ebd6;
+  --color-champagne: #e8d6b5;
+  --color-rosewood: #492718;
+  --color-mango-green: #34452c;
+  --color-royal-plum: #24141f;
+
+  --color-soft-ivory: #fcf7ee;
+  --color-dark-gold: #96713c;
+  --color-muted-brown: #795c3c;
+  --color-warm-sand: #d7c2a1;
+  --color-deep-charcoal: #211817;
+  --color-pale-gold: #e6d1a3;
+
+  /* Semantic tokens */
+  --bg-page: var(--color-silk-ivory);
+  --bg-section-light: var(--color-soft-ivory);
+  --bg-section-champagne: var(--color-champagne);
+  --bg-section-dark: var(--color-deep-burgundy);
+  --bg-section-finale: var(--color-royal-plum);
+
+  --text-primary: var(--color-rosewood);
+  --text-secondary: var(--color-muted-brown);
+  --text-muted: color-mix(in srgb, var(--color-rosewood) 62%, transparent);
+  --text-on-dark: var(--color-silk-ivory);
+  --text-on-dark-muted: color-mix(in srgb, var(--color-silk-ivory) 72%, transparent);
+  --text-accent-gold: var(--color-dark-gold);
+
+  --ornament-gold: var(--color-antique-gold);
+  --border-decorative: color-mix(in srgb, var(--color-antique-gold) 55%, transparent);
+  --action-primary: var(--color-royal-kumkum);
+  --action-primary-hover: var(--color-deep-burgundy);
+  --focus-ring: var(--color-dark-gold);
+  --state-success: #2f5d3a;
+  --state-error: #8b2e2e;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --pad-content: clamp(1rem, 4vw, 1.75rem);
+  --gap-section: clamp(3rem, 8vh, 6rem);
+  --gap-heading: clamp(0.75rem, 2vw, 1.25rem);
+  --gap-ornament: clamp(1rem, 3vw, 1.75rem);
+  --gap-form: 1rem;
+  --gap-button: 0.75rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --border-ornamental: 1px solid var(--border-decorative);
+
+  --container-narrow: 26rem;
+  --container-readable: 36rem;
+  --container-wide: 48rem;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+
+  /* Typography scales (clamp) */
+  --type-couple: clamp(3rem, 10vw, 4.75rem);
+  --type-hero: clamp(2.25rem, 7vw, 3.25rem);
+  --type-section: clamp(1.75rem, 5vw, 2.5rem);
+  --type-editorial: clamp(1.5rem, 4vw, 2.125rem);
+  --type-date: clamp(4rem, 14vw, 6rem);
+  --type-body: clamp(0.9375rem, 2.4vw, 1.0625rem);
+  --type-telugu: clamp(1.0625rem, 2.8vw, 1.3125rem);
+  --type-eyebrow: clamp(0.625rem, 1.8vw, 0.75rem);
+  --type-form: 1rem;
+  --type-caption: 0.75rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-body: 1.7;
+  --leading-telugu: 1.85;
+
+  /* Atmosphere */
+  --overlay-readability-light: linear-gradient(
+    180deg,
+    rgb(245 235 214 / 0.12) 0%,
+    rgb(245 235 214 / 0.55) 45%,
+    rgb(245 235 214 / 0.78) 100%
+  );
+  --overlay-readability-dark: linear-gradient(
+    180deg,
+    rgb(36 20 31 / 0.25) 0%,
+    rgb(59 16 28 / 0.45) 50%,
+    rgb(36 20 31 / 0.72) 100%
+  );
+  --vignette-soft: radial-gradient(
+    ellipse at center,
+    transparent 40%,
+    rgb(33 24 23 / 0.28) 100%
+  );
+
+}
+
+@theme inline {
+  --color-kumkum: var(--color-royal-kumkum);
+  --color-burgundy: var(--color-deep-burgundy);
+  --color-gold: var(--color-antique-gold);
+  --color-ivory: var(--color-silk-ivory);
+  --color-champagne: var(--color-champagne);
+  --color-rosewood: var(--color-rosewood);
+  --color-mango: var(--color-mango-green);
+  --color-plum: var(--color-royal-plum);
+  --color-soft-ivory: var(--color-soft-ivory);
+  --color-dark-gold: var(--color-dark-gold);
+  --color-sand: var(--color-warm-sand);
+  --color-charcoal: var(--color-deep-charcoal);
+}
+
+/* Non-inline so --font-* CSS variables exist for .type-* rules */
+@theme {
+  --font-script: var(--font-great-vibes), "Apple Chancery", "Segoe Script", cursive;
+  --font-display: var(--font-cormorant), "Palatino Linotype", Palatino, serif;
+  --font-body: var(--font-libre), "Iowan Old Style", "Times New Roman", serif;
+  --font-telugu: var(--font-noto-telugu), "Noto Serif Telugu", "Gayathri", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  min-height: 100dvh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  /* next/font vars are set on body; stacks resolve at computed-value time */
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  overflow-x: clip;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-antique-gold) 45%, transparent);
+  color: var(--color-deep-charcoal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* —— Typography roles —— */
+.type-couple {
+  font-family: var(--font-script);
+  font-size: var(--type-couple);
+  line-height: var(--leading-tight);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.type-hero {
+  font-family: var(--font-display);
+  font-size: var(--type-hero);
+  line-height: var(--leading-snug);
+  font-weight: 600;
+}
+
+.type-section {
+  font-family: var(--font-display);
+  font-size: var(--type-section);
+  line-height: var(--leading-snug);
+  font-weight: 600;
+}
+
+.type-editorial {
+  font-family: var(--font-display);
+  font-size: var(--type-editorial);
+  line-height: var(--leading-snug);
+  font-weight: 500;
+}
+
+.type-body {
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+.type-romantic {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+.type-eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--type-eyebrow);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.type-date-numeral {
+  font-family: var(--font-display);
+  font-size: var(--type-date);
+  line-height: 1;
+  font-weight: 600;
+}
+
+.type-calendar-label {
+  font-family: var(--font-display);
+  font-size: var(--type-eyebrow);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.type-caption {
+  font-family: var(--font-body);
+  font-size: var(--type-caption);
+  line-height: 1.5;
+}
+
+.type-button {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.type-form-label {
+  font-family: var(--font-display);
+  font-size: var(--type-eyebrow);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.type-telugu-heading {
+  font-family: var(--font-telugu);
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  line-height: var(--leading-telugu);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.type-telugu-devotional {
+  font-family: var(--font-telugu);
+  font-size: var(--type-telugu);
+  line-height: var(--leading-telugu);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.type-telugu-body {
+  font-family: var(--font-telugu);
+  font-size: var(--type-body);
+  line-height: var(--leading-telugu);
+  letter-spacing: 0;
+}
+
+.type-monogram {
+  font-family: var(--font-script);
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1;
+}
+
+/* Theme text helpers */
+.theme-light {
+  color: var(--text-primary);
+}
+
+.theme-dark {
+  color: var(--text-on-dark);
+}
+
+.theme-dark .type-eyebrow,
+.theme-dark .type-caption,
+.theme-dark .type-romantic {
+  color: var(--text-on-dark-muted);
+}
+
+/* Atmosphere utilities */
+.atmosphere-ivory {
+  background: var(--bg-section-light);
+}
+
+.atmosphere-champagne {
+  background: var(--bg-section-champagne);
+}
+
+.atmosphere-burgundy {
+  background: var(--bg-section-dark);
+  color: var(--text-on-dark);
+}
+
+.atmosphere-finale {
+  background: var(--bg-section-finale);
+  color: var(--text-on-dark);
+}
+
+.overlay-readability-light {
+  background-image: var(--overlay-readability-light);
+}
+
+.overlay-readability-dark {
+  background-image: var(--overlay-readability-dark);
+}
+
+.vignette-soft {
+  background-image: var(--vignette-soft);
+}
+
+.ambient-warm {
+  background: radial-gradient(
+    ellipse at 30% 20%,
+    rgb(230 209 163 / 0.28),
+    transparent 55%
+  );
+}
+
+.safe-area-pad {
+  padding-top: max(var(--pad-content), var(--safe-top));
+  padding-right: max(var(--pad-content), var(--safe-right));
+  padding-bottom: max(var(--pad-content), var(--safe-bottom));
+  padding-left: max(var(--pad-content), var(--safe-left));
+}
+
+.decorative-layer {
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ElegantButton variants (plain CSS so tokens always resolve) */
+.btn-elegant-burgundy {
+  background: var(--action-primary);
+  color: var(--color-silk-ivory);
+  border: 1px solid var(--action-primary);
+}
+
+.btn-elegant-burgundy:hover:not(:disabled) {
+  background: var(--action-primary-hover);
+}
+
+.btn-elegant-ivory {
+  background: var(--color-silk-ivory);
+  color: var(--color-royal-kumkum);
+  border: 1px solid var(--border-decorative);
+}
+
+.btn-elegant-ivory:hover:not(:disabled) {
+  background: var(--color-champagne);
+}
+
+.btn-elegant-gold {
+  background: transparent;
+  color: var(--color-dark-gold);
+  border: 1px solid var(--ornament-gold);
+}
+
+.btn-elegant-gold:hover:not(:disabled) {
+  background: rgb(195 160 100 / 0.12);
+}
+
+.btn-elegant-text {
+  background: transparent;
+  color: var(--color-royal-kumkum);
+  border: 1px solid transparent;
+  text-underline-offset: 4px;
+}
+
+.btn-elegant-text:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.btn-elegant-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border-radius: 9999px;
+  background: rgb(245 235 214 / 0.85);
+  color: var(--color-rosewood);
+  border: 1px solid var(--border-decorative);
+}
+
+/* —— Phase 04B Grand Entrance —— */
+body:has(.entrance-shell) {
+  background: #12090c;
+}
+
+.entrance-shell {
+  background:
+    radial-gradient(ellipse at 50% 30%, rgb(195 160 100 / 0.12), transparent 55%),
+    linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
+}
+
+.entrance-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 50%, rgb(101 30 44 / 0.35), transparent 42%),
+    radial-gradient(ellipse at 82% 55%, rgb(73 39 24 / 0.3), transparent 40%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.55) 0%, transparent 22%, transparent 78%, rgb(18 9 12 / 0.55) 100%);
+  z-index: 0;
+}
+
+.entrance-stage-frame {
+  position: relative;
+  z-index: 1;
+  margin-inline: auto;
+  width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+@media (min-width: 1024px) {
+  .entrance-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+.entrance-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.entrance-perspective {
+  transform-style: preserve-3d;
+}
+
+.entrance-camera {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 48%;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* phase-04c-css-v2 */
+.entrance-door-leaf {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+/* Identical fit/position on every registered plate keeps closed composite aligned. */
+.entrance-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  pointer-events: none;
+  user-select: none;
+}
+
+.entrance-readability {
+  background:
+    radial-gradient(
+      ellipse 52% 46% at 50% 46%,
+      rgb(36 20 31 / 0.42) 0%,
+      rgb(36 20 31 / 0.18) 55%,
+      transparent 78%
+    ),
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      transparent 58%,
+      rgb(36 20 31 / 0.35) 100%
+    );
+}
+
+.entrance-copy-panel {
+  padding: 0.85rem 0.65rem 1rem;
+  border-radius: var(--radius-lg);
+  /* Localized readability only — avoid heavy card chrome */
+  background: rgb(36 20 31 / 0.1);
+  backdrop-filter: blur(1px);
+}
+
+.entrance-invite-btn:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.entrance-invite-btn {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  border-color: var(--ornament-gold) !important;
+  background: linear-gradient(
+    180deg,
+    var(--color-silk-ivory) 0%,
+    var(--color-champagne) 100%
+  ) !important;
+  color: var(--color-royal-kumkum) !important;
+}
+
+.entrance-invite-ornament {
+  font-size: 0.65rem;
+  color: var(--color-dark-gold);
+  opacity: 0.85;
+}
+
+/* —— Phase 04D atmosphere —— */
+.entrance-flame-sprite {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform-origin: 50% 100%;
+  will-change: transform, opacity;
+  animation-name: entrance-flame-flicker;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.entrance-flame-sprite--static {
+  animation: none;
+}
+
+.entrance-flame-glow {
+  background: radial-gradient(
+    circle,
+    rgb(255 190 100 / 0.45) 0%,
+    rgb(255 140 40 / 0.12) 45%,
+    transparent 70%
+  );
+  filter: blur(2px);
+  animation-name: entrance-flame-glow;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes entrance-flame-flicker {
+  0% {
+    transform: scaleY(1) scaleX(1) rotate(0deg);
+    opacity: calc(var(--flame-base, 1) * 1);
+  }
+  35% {
+    transform: scaleY(1.06) scaleX(0.96) rotate(-1.2deg);
+    opacity: calc(1 - var(--flame-flicker, 0.15) * 0.35);
+  }
+  70% {
+    transform: scaleY(0.94) scaleX(1.04) rotate(1deg);
+    opacity: calc(1 - var(--flame-flicker, 0.15) * 0.15);
+  }
+  100% {
+    transform: scaleY(1.03) scaleX(0.98) rotate(-0.5deg);
+    opacity: 1;
+  }
+}
+
+@keyframes entrance-flame-glow {
+  0% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 0.55;
+    transform: scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entrance-flame-sprite,
+  .entrance-flame-glow {
+    animation: none !important;
+  }
+}
+
+/* —— Phase 05 Divine Blessings —— */
+/* Warm dark surround matches Phase 04 entrance continuity on desktop. */
+.blessings-shell {
+  background:
+    radial-gradient(ellipse at 50% 28%, rgb(195 160 100 / 0.1), transparent 55%),
+    linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
+}
+
+.blessings-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 50%, rgb(101 30 44 / 0.28), transparent 42%),
+    radial-gradient(ellipse at 82% 55%, rgb(73 39 24 / 0.24), transparent 40%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.5) 0%, transparent 22%, transparent 78%, rgb(18 9 12 / 0.5) 100%);
+  z-index: 0;
+}
+
+.blessings-shell .blessings-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: 100dvh;
+}
+
+@media (min-width: 1024px) {
+  .blessings-shell .blessings-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+.blessings-readability {
+  background:
+    radial-gradient(
+      ellipse 58% 52% at 50% 42%,
+      rgb(252 247 238 / 0.72) 0%,
+      rgb(252 247 238 / 0.28) 48%,
+      transparent 74%
+    ),
+    radial-gradient(
+      ellipse 70% 28% at 50% 78%,
+      rgb(252 247 238 / 0.55) 0%,
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      rgb(245 235 214 / 0.15) 0%,
+      transparent 28%,
+      transparent 62%,
+      rgb(245 235 214 / 0.42) 100%
+    );
+}
+
+.blessings-ganesha img {
+  /* Soften any residual keyed edge without heavy blur filters */
+  filter: drop-shadow(0 2px 10px rgb(73 39 24 / 0.12));
+}
+
+/* —— Phase 06 Date reveal —— */
+.date-reveal-shell {
+  background:
+    radial-gradient(ellipse at 50% 28%, rgb(195 160 100 / 0.1), transparent 55%),
+    linear-gradient(180deg, #2a1518 0%, #1a0e12 48%, #12090c 100%);
+}
+
+.date-reveal-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 50%, rgb(101 30 44 / 0.28), transparent 42%),
+    radial-gradient(ellipse at 82% 55%, rgb(73 39 24 / 0.24), transparent 40%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.5) 0%, transparent 22%, transparent 78%, rgb(18 9 12 / 0.5) 100%);
+  z-index: 0;
+}
+
+.date-reveal-shell .date-reveal-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: inherit;
+}
+
+@media (min-width: 1024px) {
+  .date-reveal-shell .date-reveal-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+.date-reveal-readability {
+  background:
+    radial-gradient(
+      ellipse 62% 48% at 50% 36%,
+      rgb(252 247 238 / 0.7) 0%,
+      rgb(252 247 238 / 0.22) 52%,
+      transparent 76%
+    ),
+    linear-gradient(
+      180deg,
+      rgb(245 235 214 / 0.2) 0%,
+      transparent 30%,
+      transparent 72%,
+      rgb(245 235 214 / 0.4) 100%
+    );
+}
+
+/* —— Phase 07 Family introduction —— */
+.family-shell {
+  color: var(--color-rosewood);
+  background:
+    radial-gradient(ellipse at 50% 18%, rgb(195 160 100 / 0.12), transparent 52%),
+    linear-gradient(180deg, #3a241c 0%, #241610 55%, #170e0c 100%);
+}
+
+.family-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 40%, rgb(101 30 44 / 0.18), transparent 44%),
+    radial-gradient(ellipse at 82% 48%, rgb(73 39 24 / 0.16), transparent 42%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.42) 0%, transparent 20%, transparent 80%, rgb(18 9 12 / 0.42) 100%);
+  z-index: 0;
+}
+
+.family-shell .family-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: inherit;
+  background: rgb(252 247 238 / 0.04);
+}
+
+@media (min-width: 1024px) {
+  .family-shell .family-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+/* Full-height ivory wash so long family copy never falls into dark shell */
+.family-readability {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(252 247 238 / 0.55) 0%,
+      rgb(252 247 238 / 0.62) 35%,
+      rgb(252 247 238 / 0.7) 65%,
+      rgb(248 241 226 / 0.78) 100%
+    );
+}
+
+.family-shell .family-stage-frame > .safe-area,
+.family-shell .family-stage-frame > [class*="SafeArea"],
+.family-shell .family-content {
+  position: relative;
+  z-index: 1;
+}
+
+.family-shell .type-eyebrow {
+  color: var(--color-dark-gold);
+}
+
+.family-shell .type-caption,
+.family-shell .type-editorial {
+  color: var(--color-rosewood);
+}
+
+/* —— Phase 08 Sacred Beginning —— */
+.sacred-shell {
+  color: var(--color-rosewood);
+  background:
+    radial-gradient(ellipse at 50% 22%, rgb(120 48 52 / 0.22), transparent 55%),
+    linear-gradient(180deg, #3a181c 0%, #241014 52%, #140a0c 100%);
+}
+
+.sacred-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 20% 35%, rgb(101 30 44 / 0.22), transparent 45%),
+    radial-gradient(ellipse at 80% 45%, rgb(90 50 24 / 0.16), transparent 42%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.48) 0%, transparent 18%, transparent 82%, rgb(18 9 12 / 0.48) 100%);
+  z-index: 0;
+}
+
+.sacred-shell .sacred-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: inherit;
+}
+
+@media (min-width: 1024px) {
+  .sacred-shell .sacred-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.2),
+      0 24px 64px rgb(0 0 0 / 0.48);
+  }
+}
+
+.sacred-lamp-glow {
+  background:
+    radial-gradient(ellipse 42% 28% at 28% 58%, rgb(255 190 90 / 0.14), transparent 70%),
+    radial-gradient(ellipse 42% 28% at 72% 58%, rgb(255 190 90 / 0.14), transparent 70%),
+    radial-gradient(ellipse 55% 36% at 50% 42%, rgb(255 210 140 / 0.1), transparent 72%);
+  pointer-events: none;
+}
+
+.sacred-readability {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(252 247 238 / 0.58) 0%,
+      rgb(252 247 238 / 0.28) 22%,
+      rgb(252 247 238 / 0.18) 48%,
+      rgb(252 247 238 / 0.4) 72%,
+      rgb(248 236 220 / 0.68) 100%
+    );
+}
+
+/* Breathing room over mandap altar without covering baked kalasam / deepams */
+.sacred-centerpiece-spacer {
+  height: clamp(4.5rem, 18vw, 7.5rem);
+}
+
+.sacred-shell .sacred-content {
+  position: relative;
+  z-index: 1;
+}
+
+.sacred-shell .type-eyebrow {
+  color: var(--color-dark-gold);
+}
+
+.sacred-shell .type-caption,
+.sacred-shell .type-editorial {
+  color: var(--color-rosewood);
+}
+
+.ritual-cue-link {
+  text-decoration: none;
+  transition: opacity 0.25s ease;
+}
+
+.ritual-cue-link:hover,
+.ritual-cue-link:focus-visible {
+  opacity: 0.85;
+  outline: 2px solid var(--color-dark-gold);
+  outline-offset: 4px;
+}
+
+/* —— Phase 09 Wedding traditions —— */
+.rituals-shell {
+  color: var(--color-rosewood);
+  background:
+    radial-gradient(ellipse at 50% 18%, rgb(195 160 100 / 0.1), transparent 52%),
+    linear-gradient(180deg, #3a241c 0%, #241610 55%, #170e0c 100%);
+}
+
+.rituals-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 30%, rgb(101 30 44 / 0.16), transparent 44%),
+    radial-gradient(ellipse at 82% 40%, rgb(73 39 24 / 0.14), transparent 42%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.42) 0%, transparent 18%, transparent 82%, rgb(18 9 12 / 0.42) 100%);
+  z-index: 0;
+}
+
+.rituals-shell .rituals-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: inherit;
+  background:
+    linear-gradient(180deg, rgb(252 247 238 / 0.92) 0%, rgb(248 240 224 / 0.94) 100%);
+}
+
+@media (min-width: 1024px) {
+  .rituals-shell .rituals-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+.rituals-shell .type-eyebrow {
+  color: var(--color-dark-gold);
+}
+
+.rituals-shell .type-caption,
+.rituals-shell .type-editorial {
+  color: var(--color-rosewood);
+}
+
+.ritual-story {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  padding-inline: 0.25rem;
+}
+
+.ritual-story-wash {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(252 247 238 / 0.78) 0%,
+      rgb(252 247 238 / 0.55) 40%,
+      rgb(248 236 220 / 0.72) 100%
+    );
+}
+
+.ritual-nav-btn {
+  min-width: 4.5rem;
+  border: 1px solid rgb(184 148 80 / 0.45);
+  border-radius: 0.25rem;
+  padding: 0.4rem 0.65rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-dark-gold);
+  background: transparent;
+}
+
+.ritual-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.ritual-nav-btn:focus-visible {
+  outline: 2px solid var(--color-dark-gold);
+  outline-offset: 2px;
+}
+
+.ritual-nav-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  border: 1px solid rgb(184 148 80 / 0.55);
+  background: transparent;
+  padding: 0;
+}
+
+.ritual-nav-dot.is-active {
+  background: var(--color-dark-gold);
+}
+
+.ritual-nav-dot:focus-visible {
+  outline: 2px solid var(--color-dark-gold);
+  outline-offset: 2px;
+}
+
+.ritual-replay-btn {
+  border: 1px solid rgb(184 148 80 / 0.45);
+  border-radius: 0.25rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-dark-gold);
+  background: transparent;
+}
+
+.ritual-replay-btn:focus-visible {
+  outline: 2px solid var(--color-dark-gold);
+  outline-offset: 2px;
+}
+
+.ritual-sacred-steps {
+  list-style: none;
+  padding: 0;
+  margin-inline: auto;
+}
+
+.ritual-step-lotus {
+  display: inline-flex;
+}
+
+/* —— Phase 10 Wedding venue —— */
+.venue-shell {
+  color: var(--color-rosewood);
+  background:
+    radial-gradient(ellipse at 50% 18%, rgb(195 160 100 / 0.1), transparent 52%),
+    linear-gradient(180deg, #3a241c 0%, #241610 55%, #170e0c 100%);
+}
+
+.venue-ambiance {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 18% 30%, rgb(101 30 44 / 0.16), transparent 44%),
+    radial-gradient(ellipse at 82% 40%, rgb(73 39 24 / 0.14), transparent 42%),
+    linear-gradient(90deg, rgb(18 9 12 / 0.42) 0%, transparent 18%, transparent 82%, rgb(18 9 12 / 0.42) 100%);
+  z-index: 0;
+}
+
+.venue-shell .venue-stage-frame {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  overflow: hidden;
+  margin-inline: auto;
+  width: 100%;
+  min-height: inherit;
+  background:
+    linear-gradient(180deg, rgb(252 247 238 / 0.94) 0%, rgb(248 240 224 / 0.96) 100%);
+}
+
+@media (min-width: 1024px) {
+  .venue-shell .venue-stage-frame {
+    width: min(100%, calc(100dvh * 0.5625));
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+      0 0 0 1px rgb(195 160 100 / 0.18),
+      0 24px 64px rgb(0 0 0 / 0.45);
+  }
+}
+
+.venue-stage-wash {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(252 247 238 / 0.88) 0%,
+      rgb(252 247 238 / 0.72) 45%,
+      rgb(248 236 220 / 0.9) 100%
+    );
+}
+
+.venue-shell .type-eyebrow {
+  color: var(--color-dark-gold);
+}
+
+.venue-shell .type-caption,
+.venue-shell .type-editorial {
+  color: var(--color-rosewood);
+}
+
+.venue-plaque {
+  border: 1px solid rgb(184 148 80 / 0.35);
+  border-radius: 0.35rem;
+  background:
+    linear-gradient(180deg, rgb(255 250 240 / 0.75), rgb(245 232 210 / 0.55));
+}
+
+.venue-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid rgb(184 148 80 / 0.5);
+  border-radius: 0.25rem;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-dark-gold);
+  background: transparent;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.venue-action-btn:hover,
+.venue-action-btn:focus-visible {
+  background: rgb(184 148 80 / 0.1);
+  outline: 2px solid var(--color-dark-gold);
+  outline-offset: 2px;
+}
+
+.venue-action-primary {
+  background: rgb(101 30 44 / 0.92);
+  border-color: transparent;
+  color: var(--color-silk-ivory, #fcf7ee);
+}
+
+.venue-action-primary:hover,
+.venue-action-primary:focus-visible {
+  background: rgb(101 30 44 / 1);
+  opacity: 0.95;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* cache-bust fonts-v2 */

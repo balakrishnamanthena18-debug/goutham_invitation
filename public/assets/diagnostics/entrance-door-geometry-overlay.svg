@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600">
+  <rect x="243" y="351" width="412" height="876" fill="none" stroke="#C3A064" stroke-width="3" stroke-dasharray="10 7"/>
+  <line x1="435" y1="351" x2="435" y2="1227" stroke="#651E2C" stroke-width="2.5"/>
+  <circle cx="243" cy="789" r="9" fill="#F5EBD6" stroke="#492718" stroke-width="2"/>
+  <circle cx="655" cy="789" r="9" fill="#F5EBD6" stroke="#492718" stroke-width="2"/>
+  <circle cx="401" cy="800" r="13" fill="none" stroke="#E6D1A3" stroke-width="2.5"/>
+  <circle cx="500" cy="800" r="13" fill="none" stroke="#E6D1A3" stroke-width="2.5"/>
+  <rect x="14" y="14" width="480" height="128" rx="10" fill="rgba(36,20,31,0.78)"/>
+  <text x="30" y="46" fill="#F5EBD6" font-size="22" font-family="Georgia, serif">Door geometry · Phase 04A.1</text>
+  <text x="30" y="72" fill="#E6D1A3" font-size="14" font-family="Georgia, serif">Seam 0.4835 · Box 0.2699, 0.2195, 0.458 × 0.5472</text>
+  <text x="30" y="94" fill="#E8D6B5" font-size="13" font-family="Georgia, serif">Gold bounds · Kumkum seam · Ivory hinges · Pale gold handles</text>
+  <text x="30" y="116" fill="#E8D6B5" font-size="13" font-family="Georgia, serif">Closed reconstruction RGB diff 0 · masks from master</text>
+</svg>

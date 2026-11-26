@@ -1,0 +1,87 @@
+{
+  "sourceFilename": "Ornate Indian Temple Wedding Entrance.png",
+  "optimizedMaster": "/assets/backgrounds/entrance/temple-wedding-entrance.webp",
+  "masterWidth": 900,
+  "masterHeight": 1600,
+  "originalWidth": 941,
+  "originalHeight": 1672,
+  "method": "Derived from Phase 02 DOOR_LAYER_JOBS crop fractions on this source + measured center-seam luminance score on optimized master. Handle points estimated from visible brass ring positions in provisional leaf crops.",
+  "normalized": {
+    "doorBox": {
+      "x": 0.3,
+      "y": 0.26,
+      "w": 0.4,
+      "h": 0.52
+    },
+    "centerSeamX": 0.4844,
+    "leftHinge": {
+      "x": 0.305,
+      "y": 0.52
+    },
+    "rightHinge": {
+      "x": 0.695,
+      "y": 0.52
+    },
+    "topArchBoundaryY": 0.26,
+    "bottomThresholdY": 0.78,
+    "leftHandle": {
+      "x": 0.445,
+      "y": 0.5
+    },
+    "rightHandle": {
+      "x": 0.555,
+      "y": 0.5
+    },
+    "perspective": "Near front-facing orthographic; slight floor recession; doors read as flat dual leaves suitable for hinge rotation once masked.",
+    "occlusionBoundaries": {
+      "bakedForeground": [
+        "red curtains",
+        "banana leaves",
+        "standing deepams",
+        "floor urulis",
+        "scattered petals",
+        "hanging lamps",
+        "toran/garlands"
+      ],
+      "note": "These are baked into the closed entrance plate — do not stack duplicate overlays for closed state."
+    }
+  },
+  "provisionalCrops": {
+    "left": {
+      "crop": {
+        "left": 0.3,
+        "top": 0.26,
+        "width": 0.2,
+        "height": 0.52
+      },
+      "path": "/assets/backgrounds/entrance/door-left.webp",
+      "size": "188×869",
+      "alpha": false
+    },
+    "right": {
+      "crop": {
+        "left": 0.5,
+        "top": 0.26,
+        "width": 0.2,
+        "height": 0.52
+      },
+      "path": "/assets/backgrounds/entrance/door-right.webp",
+      "size": "188×869",
+      "alpha": false
+    },
+    "suitability": "unsuitable",
+    "reasons": [
+      "Opaque rectangles — no carved wood alpha silhouette",
+      "Include scalloped arch / frame fragments at top",
+      "Include non-door content at outer edges",
+      "Too low-res for premium close-up door motion"
+    ]
+  },
+  "feasibility": {
+    "convincingCss3dWithCurrentCrops": false,
+    "requiresEdgeAccurateMasksFromSamePlate": true,
+    "closedStateCompositeReady": true,
+    "emptyDoorwayMatchingCamera": false,
+    "innerMandapMatchingCamera": false
+  }
+}
