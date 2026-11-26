@@ -10,8 +10,9 @@ import { weddingRitualsConfig } from "@/config/wedding-rituals";
 const { sectionIds: id, assets, copy } = royalV2Config;
 
 /**
- * Phase D — post-door Royal V2 cinematic chapters.
+ * Stage B — post-door Illustrated V2C chapters (same journey shell as Royal Phase D).
  * Doors / entrance / audio remain in GrandEntrance.
+ * Scene plates: illustrated-v2; copy stays website-layered (no baked-in image text).
  */
 export function RoyalV2Journey({
   onReplayEntrance,
@@ -25,7 +26,7 @@ export function RoyalV2Journey({
         id={id.sacred}
         ariaLabel="Sacred blessings with Lord Ganesha"
         imageSrc={assets.sacred}
-        imageAlt="Golden Lord Ganesha in a warm ivory temple sanctum"
+        imageAlt="Hand-painted Lord Ganesha in a warm ivory temple sanctum"
         tone="dark"
         showFlames
         showPetals
@@ -60,10 +61,10 @@ export function RoyalV2Journey({
         id={id.familyHosts}
         ariaLabel="Family invitation — hosts and groom"
         imageSrc={assets.family}
-        imageAlt="Ivory and gold Telugu family invitation architecture"
+        imageAlt="Illustrated ivory and gold Telugu family invitation architecture"
         tone="light"
       >
-        <RoyalStack className="royal-stack--family">
+        <RoyalStack className="royal-stack--family royal-stack--illustrated-panel">
           <FadeIn>
             <RoyalLine variant="eyebrow">{copy.familyHosts.ancestralEn}</RoyalLine>
             <RoyalLine variant="eyebrow">{copy.familyHosts.eyebrow}</RoyalLine>
@@ -89,10 +90,10 @@ export function RoyalV2Journey({
         id={id.familyBride}
         ariaLabel="Family invitation — bride and parents"
         imageSrc={assets.family}
-        imageAlt="Ivory and gold Telugu family invitation architecture"
+        imageAlt="Illustrated ivory and gold Telugu family invitation architecture"
         tone="light"
       >
-        <RoyalStack className="royal-stack--family">
+        <RoyalStack className="royal-stack--family royal-stack--illustrated-panel">
           <FadeIn>
             <RoyalLine variant="caption">{copy.familyBride.with}</RoyalLine>
             <RoyalLine variant="hero" as="h2">
@@ -116,7 +117,7 @@ export function RoyalV2Journey({
         id={id.couple}
         ariaLabel="Couple reveal — Goutham and Madhuri"
         imageSrc={assets.couple}
-        imageAlt="Traditional Telugu bride and groom in a grand wedding mandap"
+        imageAlt="Illustrated traditional Telugu bride and groom in a wedding mandap"
         tone="light"
         showPetals
         showFlames
@@ -140,7 +141,7 @@ export function RoyalV2Journey({
         id={id.jeelakarra}
         ariaLabel="Jeelakarra Bellam ritual"
         imageSrc={assets.jeelakarra}
-        imageAlt="Bride and groom performing Jeelakarra Bellam with cumin and jaggery"
+        imageAlt="Illustrated Jeelakarra Bellam with cumin and jaggery tray"
         tone="light"
       >
         <RitualCaption
@@ -155,7 +156,7 @@ export function RoyalV2Journey({
         id={id.mangalyadharana}
         ariaLabel="Mangalyadharana ceremony"
         imageSrc={assets.mangalyadharana}
-        imageAlt="Groom tying the sacred Mangalyam for the bride"
+        imageAlt="Illustrated Mangalyadharana — groom tying the sacred Mangalyam"
         tone="dark"
       >
         <RitualCaption
@@ -181,7 +182,7 @@ export function RoyalV2Journey({
         id={id.talambralu}
         ariaLabel="Talambralu ceremony"
         imageSrc={assets.talambralu}
-        imageAlt="Couple joyfully showering turmeric rice in Talambralu"
+        imageAlt="Illustrated Talambralu — couple showering turmeric rice"
         tone="light"
         showPetals
       >
@@ -197,7 +198,7 @@ export function RoyalV2Journey({
         id={id.homam}
         ariaLabel="Homam sacred fire"
         imageSrc={assets.homam}
-        imageAlt="Sacred wedding Homam fire in the mandap"
+        imageAlt="Illustrated Homam — couple offering into the sacred fire"
         tone="fire"
         showFlames
       >
@@ -214,7 +215,7 @@ export function RoyalV2Journey({
         id={id.saptapadi}
         ariaLabel="Saptapadi seven sacred steps"
         imageSrc={assets.saptapadi}
-        imageAlt="Bride and groom taking Saptapadi steps beside the sacred fire"
+        imageAlt="Illustrated Saptapadi — couple walking the sacred steps beside the fire"
         tone="fire"
       >
         <RitualCaption
@@ -237,10 +238,10 @@ export function RoyalV2Journey({
         id={id.date}
         ariaLabel="Wedding date and Sumuhurtham"
         imageSrc={assets.date}
-        imageAlt="Ivory temple arch for wedding date and muhurtham"
+        imageAlt="Illustrated ivory temple arch for wedding date and muhurtham"
         tone="light"
       >
-        <RoyalStack className="royal-stack--date">
+        <RoyalStack className="royal-stack--date royal-stack--illustrated-panel">
           <FadeIn>
             <RoyalLine variant="eyebrow">{copy.date.weekday}</RoyalLine>
             <RoyalLine variant="hero" as="h2">
@@ -259,7 +260,7 @@ export function RoyalV2Journey({
         id={id.finale}
         ariaLabel="Wedding venue and invitation closing"
         imageSrc={assets.finale}
-        imageAlt="Couple walking toward temple gopurams at golden hour"
+        imageAlt="Illustrated couple walking toward temple gopurams at golden hour"
         tone="dark"
         showFlames
         className="royal-finale"

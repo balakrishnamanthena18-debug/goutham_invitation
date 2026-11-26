@@ -1792,6 +1792,43 @@ body:has(.entrance-shell) {
   background: #1a100c;
 }
 
+/* Stage B — illustrated plates: keep type readable while letting gouache show through */
+[data-illustrated-v2="stage-b"] .royal-stack--illustrated-panel {
+  background: linear-gradient(
+    180deg,
+    rgb(246 232 205 / 0.62) 0%,
+    rgb(246 232 205 / 0.52) 100%
+  );
+  backdrop-filter: blur(1.5px);
+  box-shadow: 0 0 0 1px rgb(197 155 87 / 0.18);
+}
+
+[data-illustrated-v2="stage-b"] .royal-scene--light .royal-scene__veil {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(246 232 205 / 0.14) 0%,
+      transparent 20%,
+      transparent 70%,
+      rgb(40 28 30 / 0.28) 100%
+    );
+}
+
+[data-illustrated-v2="stage-b"] .royal-stack--couple {
+  margin-top: 6vh;
+}
+
+[data-illustrated-v2="stage-b"] .royal-stack--ritual {
+  margin-top: 0.65rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.35rem;
+  background: rgb(246 232 205 / 0.42);
+}
+
+[data-illustrated-v2="stage-b"] .royal-stack--on-dark.royal-stack--ritual {
+  background: rgb(20 12 10 / 0.42);
+}
+
 .royal-scene {
   position: relative;
   min-height: 100dvh;

@@ -1,13 +1,13 @@
+import { illustratedV2Assets } from "@/config/illustrated-v2";
 import { weddingConfig } from "@/config/wedding";
 
-/** Royal V2 production plates — photographic foundations (no baked UI text). */
+/** Photographic Royal V2 plates — preserved on disk; not active in Stage B. */
 const R = "/wedding/royal-v2";
 
-export const royalV2Assets = {
+export const royalV2PhotographicAssets = {
   sacred: `${R}/backgrounds/refined/01-sacred-devotional.jpg`,
   family: `${R}/backgrounds/refined/02-family-stationery.jpg`,
   couple: `${R}/backgrounds/refined/03-couple-reveal-grand.jpg`,
-  /** Authentic cumin–jaggery ceremony plate (not forehead-marking gesture). */
   jeelakarra: `${R}/rituals/jeelakarra-bellam-ceremony.jpg`,
   mangalyadharana: `${R}/backgrounds/refined/05-mangalyadharana-dramatic.jpg`,
   mangalyam: `${R}/ceremonial/traditional-gold-mangalyam.png`,
@@ -17,6 +17,12 @@ export const royalV2Assets = {
   date: `${R}/backgrounds/refined/08-date-clean.jpg`,
   finale: `${R}/backgrounds/refined/09-finale-grand.jpg`,
 } as const;
+
+/**
+ * Stage B production plates — Illustrated V2C (no baked UI text).
+ * Art direction approved; production design not final-approved.
+ */
+export const royalV2Assets = illustratedV2Assets;
 
 const { couple, families, muhurtham, venue, hosts, ancestralBlessings, lunch } =
   weddingConfig;

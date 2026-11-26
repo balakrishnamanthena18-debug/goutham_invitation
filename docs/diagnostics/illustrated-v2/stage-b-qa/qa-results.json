@@ -1,0 +1,157 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "results": [
+    {
+      "vp": "390x844",
+      "ready": true,
+      "timings": [
+        {
+          "id": "royal-sacred-blessings",
+          "ms": 526
+        },
+        {
+          "id": "royal-family-hosts",
+          "ms": 482
+        },
+        {
+          "id": "royal-family-bride",
+          "ms": 463
+        },
+        {
+          "id": "royal-couple-reveal",
+          "ms": 447
+        },
+        {
+          "id": "royal-jeelakarra",
+          "ms": 454
+        },
+        {
+          "id": "royal-mangalyadharana",
+          "ms": 449
+        },
+        {
+          "id": "royal-talambralu",
+          "ms": 501
+        },
+        {
+          "id": "royal-homam",
+          "ms": 452
+        },
+        {
+          "id": "royal-saptapadi",
+          "ms": 508
+        },
+        {
+          "id": "royal-date-muhurtham",
+          "ms": 479
+        },
+        {
+          "id": "royal-finale-venue",
+          "ms": 452
+        }
+      ]
+    },
+    {
+      "vp": "430x932",
+      "ready": true,
+      "timings": [
+        {
+          "id": "royal-sacred-blessings",
+          "ms": 505
+        },
+        {
+          "id": "royal-family-hosts",
+          "ms": 481
+        },
+        {
+          "id": "royal-family-bride",
+          "ms": 483
+        },
+        {
+          "id": "royal-couple-reveal",
+          "ms": 477
+        },
+        {
+          "id": "royal-jeelakarra",
+          "ms": 469
+        },
+        {
+          "id": "royal-mangalyadharana",
+          "ms": 482
+        },
+        {
+          "id": "royal-talambralu",
+          "ms": 477
+        },
+        {
+          "id": "royal-homam",
+          "ms": 468
+        },
+        {
+          "id": "royal-saptapadi",
+          "ms": 472
+        },
+        {
+          "id": "royal-date-muhurtham",
+          "ms": 476
+        },
+        {
+          "id": "royal-finale-venue",
+          "ms": 482
+        }
+      ]
+    },
+    {
+      "vp": "1440x900",
+      "ready": true,
+      "timings": [
+        {
+          "id": "royal-sacred-blessings",
+          "ms": 578
+        },
+        {
+          "id": "royal-family-hosts",
+          "ms": 519
+        },
+        {
+          "id": "royal-family-bride",
+          "ms": 522
+        },
+        {
+          "id": "royal-couple-reveal",
+          "ms": 490
+        },
+        {
+          "id": "royal-jeelakarra",
+          "ms": 499
+        },
+        {
+          "id": "royal-mangalyadharana",
+          "ms": 489
+        },
+        {
+          "id": "royal-talambralu",
+          "ms": 490
+        },
+        {
+          "id": "royal-homam",
+          "ms": 501
+        },
+        {
+          "id": "royal-saptapadi",
+          "ms": 495
+        },
+        {
+          "id": "royal-date-muhurtham",
+          "ms": 497
+        },
+        {
+          "id": "royal-finale-venue",
+          "ms": 506
+        }
+      ]
+    }
+  ],
+  "recorded": true,
+  "at": "2026-11-26T14:39:55.954Z"
+}

@@ -149,6 +149,7 @@ export function InvitationExperience() {
       data-scene-locked={sceneLocked ? "true" : "false"}
       data-downstream={downstreamReady ? "ready" : "gated"}
       data-royal-v2="phase-d"
+      data-illustrated-v2="stage-b"
     >
       {sceneLocked ? (
         <div className="entrance-scene-spacer" aria-hidden />

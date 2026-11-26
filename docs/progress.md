@@ -2,16 +2,23 @@
 
 ## Current status
 
-**Phase D Royal V2 implementation complete for manual visual acceptance.**  
-**Production design: NOT approved.**
+**Illustrated V2C Stage B: integrated into post-door production flow.**  
+**Art direction: approved.**  
+**Production design: NOT final-approved — awaiting live visual sign-off.**
 
-- Rollback: `7950a4a`
-- Pre-Phase-D checkpoint: `e28c4f1`
-- QA pack: `docs/diagnostics/royal-v2/phase-d-qa/`
+Doors + audio preserved. Photographic Royal V2 assets retained on disk (inactive).
 
-### Validation
+Checkpoints: `7950a4a` · `e28c4f1` · `82820b0`
 
-- lint / typecheck / build: **pass**
-- Viewport screenshots + mobile webm recorded
+### Live review
 
-Awaiting your live visual acceptance before any further polish/deploy.
+- `docs/diagnostics/illustrated-v2/stage-b-qa/CONTACT-SHEET-STAGE-B-390.png`
+- `docs/diagnostics/illustrated-v2/stage-b-qa/LIVE-REVIEW.md`
+- `docs/diagnostics/illustrated-v2/stage-b-qa/390x844/`
+
+### Checks (Stage B)
+
+- lint ✅
+- typecheck ✅
+- production build ✅
+- Playwright live QA ✅
