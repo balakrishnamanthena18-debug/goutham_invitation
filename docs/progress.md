@@ -2,21 +2,21 @@
 
 ## Current status
 
-**Emergency visual repair** after production redesign broke family/sacred compositing.
+**Final visual QA package ready — awaiting manual design approval.**
 
-- Hard-restored Family / Sacred / Venue scene structure from checkpoint `92615d2`
-- Opaque ivory text panels on Sacred Beginning
-- Forced kumkum `#591c26` / sandalwood `#4b3022` on family copy
-- Silenced Tailwind `suggestCanonicalClasses` IDE flood via `.vscode/settings.json`
-- Champagne countdown on dark retained
+- Checkpoint: `a0ed8e7` (repaired presentation; no further CSS this pass)
+- Captures: `docs/diagnostics/final-visual-review/` @ 390 / 430 / 1440 + reduced-motion + transitions
+- Report: `docs/diagnostics/final-visual-review/VISUAL-AUDIT-REPORT.md`
+- ZIP: `docs/diagnostics/final-visual-review.zip`
+- Lint + typecheck: pass (Tailwind IntelliSense ≠ compiler failures)
 
-**Please hard-refresh** http://localhost:3000/ (Cmd+Shift+R).
-
-Phase 11 still paused.
+**Verdict:** not design-approved. Phase 11 still paused. No speculative redesign.
 
 ---
 
-## Known remaining
+## Known remaining (from QA)
 
-- Family photo plate still soft under ivory wash (readable type prioritized)
-- 346 Problems panel items were Tailwind IntelliSense suggestions, not `npm run lint` failures — should clear after settings reload
+- Sacred ivory panels still read as floating cards over mandap
+- Blessings lower copy soft on bright floor; handoff mid shows edge bleed
+- Family readable but soft/airy
+- Forced door mid-poses can ghost (diagnostic); prefer live mid / open frames

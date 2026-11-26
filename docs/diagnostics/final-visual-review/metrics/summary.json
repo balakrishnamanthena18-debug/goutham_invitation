@@ -1,0 +1,2470 @@
+{
+  "checkpoint": "a0ed8e7",
+  "capturedAt": "2026-11-26T07:06:58.681Z",
+  "lintOk": true,
+  "typecheckOk": true,
+  "note": "Cursor Problems panel Tailwind suggestCanonicalClasses ≠ npm run lint",
+  "contactSheet": "/Users/balakrishna/goutham_maduri_wedding/docs/diagnostics/final-visual-review/contact-sheet-mobile-390.png",
+  "all": {
+    "mobile-390": {
+      "folder": "mobile-390",
+      "reduce": false,
+      "chapters": {
+        "blessings": {
+          "sectionId": "divine-blessings",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 844,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 844
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీ గణేశాయ నమః",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Vakratunda Mahakaya",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Suryakoti Samaprabha",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Divine blessings for Goutham & Madhuri",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "44px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "44px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "శుభ వివాహం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Divine Blessings of Late Chiranji Agamma-Rajaiah",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "కీ.శే. చిరంజి ఆగమ్మ–రాజయ్య గార్ల దివ్యాశీస్సులతో..",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Reveal our date",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "blessings-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "blessings-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "countdown": {
+          "sectionId": "wedding-countdown",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 591,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 382
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "Counting down to our Sumuhurtham",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "16.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "FRIDAY · 08:30 AM IST",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": null
+            },
+            {
+              "text": "Add to Calendar",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(89, 28, 38)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": []
+        },
+        "family": {
+          "sectionId": "family-introduction",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 1268,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 1268
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "రెండు కుటుంబాల కలయిక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Two Families, One Sacred Bond",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "37.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "గౌతమ్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Eldest son of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Smt. & Sri Chiranji Vijaya–Vaikuntam",
+              "color": "rgb(47, 28, 20)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 13.72
+            },
+            {
+              "text": "శ్రీమతి, శ్రీ చిరంజి విజయ–వైకుంఠం గార్ల ప్రథమ పుత్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "37.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "మాధురి",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Youngest daughter of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "family-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "family-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "sacred": {
+          "sectionId": "sacred-beginning",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 717,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 717
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "మంగళారంభం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Beginning",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Traditional Telugu wedding mandap with ceremonial ",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "With divine blessings, we begin our sacred journey",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Discover our wedding traditions",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "sacred-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "sacred-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "rituals": {
+          "sectionId": "wedding-traditions",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 2926,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 2926
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "వివాహ సంప్రదాయాలు",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Traditions",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "A celebration of Telugu wedding traditions.",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Previous",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 0.35,
+              "effectiveOpacity": 0.35,
+              "contrast": 4.48
+            },
+            {
+              "text": "Next",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "జీలకర్ర బెల్లం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Jeelakarra Bellam",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "An inseparable bond through life's varied experien",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "మాంగల్యధారణ",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Mangalya Dharana",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "rituals-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "ritual-story-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "venue": {
+          "sectionId": "wedding-venue",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 1629,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 1629
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీరస్తు!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "శుభమస్తు!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "కళ్యాణమస్తు!!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "JOIN US IN CELEBRATION",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "వివాహ వేడుక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Wedding Celebration",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "FRIDAY",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "శుభ ముహూర్తం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "08:30 AM IST",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "21.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "venue-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "venue-stage-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        }
+      },
+      "downstreamBeforeOpen": {
+        "blessings": false,
+        "bodyOverflow": "hidden",
+        "htmlOverflow": "hidden"
+      },
+      "openClicked": true,
+      "blessingsReady": true,
+      "scrollYAfterHandoff": 844,
+      "overflowX": false,
+      "nativeScrollWorks": true
+    },
+    "mobile-430": {
+      "folder": "mobile-430",
+      "reduce": false,
+      "chapters": {
+        "blessings": {
+          "sectionId": "divine-blessings",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 932,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 932
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీ గణేశాయ నమః",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Vakratunda Mahakaya",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Suryakoti Samaprabha",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Divine blessings for Goutham & Madhuri",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "47.3px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "47.3px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "శుభ వివాహం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Divine Blessings of Late Chiranji Agamma-Rajaiah",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "కీ.శే. చిరంజి ఆగమ్మ–రాజయ్య గార్ల దివ్యాశీస్సులతో..",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Reveal our date",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "blessings-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "blessings-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "countdown": {
+          "sectionId": "wedding-countdown",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 652,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 347
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "Counting down to our Sumuhurtham",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "16.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "FRIDAY · 08:30 AM IST",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": null
+            },
+            {
+              "text": "Add to Calendar",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(89, 28, 38)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": []
+        },
+        "family": {
+          "sectionId": "family-introduction",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 1278,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 1278
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "రెండు కుటుంబాల కలయిక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Two Families, One Sacred Bond",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "40.85px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "గౌతమ్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Eldest son of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Smt. & Sri Chiranji Vijaya–Vaikuntam",
+              "color": "rgb(47, 28, 20)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 13.72
+            },
+            {
+              "text": "శ్రీమతి, శ్రీ చిరంజి విజయ–వైకుంఠం గార్ల ప్రథమ పుత్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "40.85px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "మాధురి",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Youngest daughter of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "family-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "family-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "sacred": {
+          "sectionId": "sacred-beginning",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 792,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 792
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "మంగళారంభం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Beginning",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Traditional Telugu wedding mandap with ceremonial ",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "With divine blessings, we begin our sacred journey",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Discover our wedding traditions",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "sacred-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "sacred-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "rituals": {
+          "sectionId": "wedding-traditions",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 2905,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 2905
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "వివాహ సంప్రదాయాలు",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Traditions",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "A celebration of Telugu wedding traditions.",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Previous",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 0.35,
+              "effectiveOpacity": 0.35,
+              "contrast": 4.48
+            },
+            {
+              "text": "Next",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "జీలకర్ర బెల్లం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Jeelakarra Bellam",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "An inseparable bond through life's varied experien",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "మాంగల్యధారణ",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Mangalya Dharana",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "rituals-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "ritual-story-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "venue": {
+          "sectionId": "wedding-venue",
+          "found": true,
+          "section": {
+            "w": 430,
+            "h": 1615,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 430,
+            "h": 1615
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీరస్తు!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "శుభమస్తు!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "కళ్యాణమస్తు!!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "JOIN US IN CELEBRATION",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "వివాహ వేడుక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Wedding Celebration",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "FRIDAY",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "శుభ ముహూర్తం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "08:30 AM IST",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "21.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "venue-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "venue-stage-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        }
+      },
+      "downstreamBeforeOpen": {
+        "blessings": false,
+        "bodyOverflow": "hidden",
+        "htmlOverflow": "hidden"
+      },
+      "openClicked": true,
+      "blessingsReady": true,
+      "scrollYAfterHandoff": 932,
+      "overflowX": false,
+      "nativeScrollWorks": true
+    },
+    "desktop-1440": {
+      "folder": "desktop-1440",
+      "reduce": false,
+      "chapters": {
+        "blessings": {
+          "sectionId": "divine-blessings",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 900,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 672,
+            "h": 900
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీ గణేశాయ నమః",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "26.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Vakratunda Mahakaya",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Suryakoti Samaprabha",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Divine blessings for Goutham & Madhuri",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "61.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "61.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "శుభ వివాహం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Divine Blessings of Late Chiranji Agamma-Rajaiah",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "కీ.శే. చిరంజి ఆగమ్మ–రాజయ్య గార్ల దివ్యాశీస్సులతో..",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Reveal our date",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "blessings-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "blessings-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "countdown": {
+          "sectionId": "wedding-countdown",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 630,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 1440,
+            "h": 457
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "Counting down to our Sumuhurtham",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "33.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "FRIDAY · 08:30 AM IST",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": null
+            },
+            {
+              "text": "Add to Calendar",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(89, 28, 38)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": []
+        },
+        "family": {
+          "sectionId": "family-introduction",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 1395,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 672,
+            "h": 1395
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "రెండు కుటుంబాల కలయిక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Two Families, One Sacred Bond",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "29.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "గౌతమ్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Eldest son of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Smt. & Sri Chiranji Vijaya–Vaikuntam",
+              "color": "rgb(47, 28, 20)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "17.92px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 13.72
+            },
+            {
+              "text": "శ్రీమతి, శ్రీ చిరంజి విజయ–వైకుంఠం గార్ల ప్రథమ పుత్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "మాధురి",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Youngest daughter of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "family-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "family-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "sacred": {
+          "sectionId": "sacred-beginning",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 765,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 672,
+            "h": 765
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "మంగళారంభం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Beginning",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "27.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Traditional Telugu wedding mandap with ceremonial ",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "With divine blessings, we begin our sacred journey",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Discover our wedding traditions",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "sacred-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "sacred-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "rituals": {
+          "sectionId": "wedding-traditions",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 3090,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 672,
+            "h": 3090
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "వివాహ సంప్రదాయాలు",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Traditions",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "A celebration of Telugu wedding traditions.",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Previous",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 0.35,
+              "effectiveOpacity": 0.35,
+              "contrast": 4.48
+            },
+            {
+              "text": "Next",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "జీలకర్ర బెల్లం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Jeelakarra Bellam",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "22.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "An inseparable bond through life's varied experien",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "17px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "మాంగల్యధారణ",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Mangalya Dharana",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "22.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "rituals-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "ritual-story-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "venue": {
+          "sectionId": "wedding-venue",
+          "found": true,
+          "section": {
+            "w": 1440,
+            "h": 1797,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 672,
+            "h": 1797
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీరస్తు!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "శుభమస్తు!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "కళ్యాణమస్తు!!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "JOIN US IN CELEBRATION",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "11.52px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "వివాహ వేడుక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Wedding Celebration",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "31.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "FRIDAY",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "11.52px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "32px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "శుభ ముహూర్తం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "36px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "08:30 AM IST",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "28px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "venue-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "venue-stage-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        }
+      },
+      "downstreamBeforeOpen": {
+        "blessings": false,
+        "bodyOverflow": "hidden",
+        "htmlOverflow": "hidden"
+      },
+      "openClicked": true,
+      "blessingsReady": true,
+      "scrollYAfterHandoff": 900,
+      "overflowX": false,
+      "nativeScrollWorks": true
+    },
+    "rm390": {
+      "folder": "reduced-motion",
+      "reduce": true,
+      "chapters": {
+        "blessings": {
+          "sectionId": "divine-blessings",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 844,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 844
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీ గణేశాయ నమః",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Vakratunda Mahakaya",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Suryakoti Samaprabha",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Divine blessings for Goutham & Madhuri",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "44px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "44px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "శుభ వివాహం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.51
+            },
+            {
+              "text": "Divine Blessings of Late Chiranji Agamma-Rajaiah",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "కీ.శే. చిరంజి ఆగమ్మ–రాజయ్య గార్ల దివ్యాశీస్సులతో..",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "Reveal our date",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "blessings-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "blessings-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "countdown": {
+          "sectionId": "wedding-countdown",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 591,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 235, 213)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 382
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "Counting down to our Sumuhurtham",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "16.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 16.63
+            },
+            {
+              "text": "FRIDAY · 08:30 AM IST",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": null
+            },
+            {
+              "text": "Add to Calendar",
+              "color": "rgb(247, 235, 213)",
+              "background": "rgb(89, 28, 38)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": []
+        },
+        "family": {
+          "sectionId": "family-introduction",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 1268,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 1268
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "రెండు కుటుంబాల కలయిక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Two Families, One Sacred Bond",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Goutham",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "37.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "గౌతమ్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Eldest son of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Smt. & Sri Chiranji Vijaya–Vaikuntam",
+              "color": "rgb(47, 28, 20)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 13.72
+            },
+            {
+              "text": "శ్రీమతి, శ్రీ చిరంజి విజయ–వైకుంఠం గార్ల ప్రథమ పుత్",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Madhuri",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "37.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "మాధురి",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Youngest daughter of",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgba(247, 235, 213, 0.9)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "family-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "family-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "sacred": {
+          "sectionId": "sacred-beginning",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 717,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 717
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "మంగళారంభం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Beginning",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Traditional Telugu wedding mandap with ceremonial ",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(18, 9, 12)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 1.63
+            },
+            {
+              "text": "With divine blessings, we begin our sacred journey",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.68px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Discover our wedding traditions",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "sacred-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "sacred-readability absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "rituals": {
+          "sectionId": "wedding-traditions",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 2881,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 2881
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "వివాహ సంప్రదాయాలు",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Sacred Traditions",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "20px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "A celebration of Telugu wedding traditions.",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "12.48px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "Previous",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 0.35,
+              "effectiveOpacity": 0.35,
+              "contrast": 4.48
+            },
+            {
+              "text": "Next",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "జీలకర్ర బెల్లం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Jeelakarra Bellam",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "An inseparable bond through life's varied experien",
+              "color": "rgb(75, 48, 34)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.2
+            },
+            {
+              "text": "మాంగల్యధారణ",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "Mangalya Dharana",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "18.4px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "rituals-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "ritual-story-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        },
+        "venue": {
+          "sectionId": "wedding-venue",
+          "found": true,
+          "section": {
+            "w": 390,
+            "h": 1629,
+            "opacity": 1,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(75, 48, 34)"
+          },
+          "stage": {
+            "w": 390,
+            "h": 1629
+          },
+          "overflowX": false,
+          "texts": [
+            {
+              "text": "శ్రీరస్తు!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "శుభమస్తు!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "కళ్యాణమస్తు!!!",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "15.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "JOIN US IN CELEBRATION",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "వివాహ వేడుక",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "The Wedding Celebration",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "23.2px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "FRIDAY",
+              "color": "rgb(138, 101, 40)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "10px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 4.48
+            },
+            {
+              "text": "04 December 2026",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24.8px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "శుభ ముహూర్తం",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "24px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            },
+            {
+              "text": "08:30 AM IST",
+              "color": "rgb(89, 28, 38)",
+              "background": "rgb(247, 235, 213)",
+              "fontSize": "21.6px",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "contrast": 10.99
+            }
+          ],
+          "overlays": [
+            {
+              "cls": "venue-ambiance",
+              "opacity": 1
+            },
+            {
+              "cls": "venue-stage-wash absolute inset-0",
+              "opacity": 1
+            }
+          ]
+        }
+      },
+      "downstreamBeforeOpen": {
+        "blessings": false,
+        "bodyOverflow": "hidden",
+        "htmlOverflow": "hidden"
+      },
+      "openClicked": true,
+      "blessingsReady": true,
+      "scrollYAfterHandoff": 844,
+      "overflowX": false,
+      "nativeScrollWorks": true
+    }
+  }
+}

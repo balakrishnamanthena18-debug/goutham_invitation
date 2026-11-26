@@ -1,0 +1,13 @@
+lint:true
+
+> goutham-maduri-wedding@0.1.0 lint
+> eslint .
+
+
+
+typecheck:true
+
+> goutham-maduri-wedding@0.1.0 typecheck
+> tsc --noEmit
+
+
