@@ -7,6 +7,7 @@ import {
   entranceAnimation,
   type EntrancePhase,
 } from "@/config/entrance-animation";
+import { livingEntranceMotion } from "@/config/living-entrance";
 import {
   dispatchEntranceComplete,
   dispatchEntrancePhase,
@@ -70,6 +71,7 @@ export function useEntranceSequence(
   const [cameraProgress, setCameraProgress] = useState(0);
 
   const timelineRef = useRef<gsap.core.Timeline | null>(null);
+  const idleCameraRef = useRef<gsap.core.Tween | null>(null);
   const refsRef = useRef<EntranceSceneRefs>({
     camera: null,
     leftDoor: null,
@@ -84,6 +86,11 @@ export function useEntranceSequence(
   const optionsRef = useRef(options);
   const reduce = Boolean(reducedMotion);
   const completedRef = useRef(false);
+
+  const stopIdleCamera = useCallback(() => {
+    idleCameraRef.current?.kill();
+    idleCameraRef.current = null;
+  }, []);
 
   useEffect(() => {
     optionsRef.current = options;
@@ -110,10 +117,11 @@ export function useEntranceSequence(
   }, [notifyComplete]);
 
   const killTimeline = useCallback(() => {
+    stopIdleCamera();
     timelineRef.current?.kill();
     timelineRef.current = null;
     setPaused(false);
-  }, []);
+  }, [stopIdleCamera]);
 
   const syncDiagnostics = useCallback((tl?: gsap.core.Timeline | null) => {
     const r = refsRef.current;
@@ -254,6 +262,7 @@ export function useEntranceSequence(
     if (busy || phaseRef.current !== "closed") return;
     setBusy(true);
     setPhaseSafe("preparing");
+    stopIdleCamera();
 
     await preloadEntranceInteriors();
 
@@ -417,13 +426,47 @@ export function useEntranceSequence(
     resetTransforms,
     setPhaseSafe,
     skipToEntered,
+    stopIdleCamera,
     syncDiagnostics,
   ]);
+
+  /** Subtle closed-door camera breath — independent of full-scene zoom. */
+  useEffect(() => {
+    stopIdleCamera();
+    if (reduce || phase !== "closed" || busy) return;
+
+    let attempts = 0;
+    let raf = 0;
+    const start = () => {
+      const cam = refsRef.current.camera;
+      if (!cam) {
+        if (attempts++ < 40) raf = window.requestAnimationFrame(start);
+        return;
+      }
+      const { scale, yPercent, durationSec } = livingEntranceMotion.idleCamera;
+      gsap.set(cam, { scale: 1, yPercent: 0, force3D: true });
+      idleCameraRef.current = gsap.to(cam, {
+        scale,
+        yPercent,
+        duration: durationSec,
+        yoyo: true,
+        repeat: -1,
+        ease: "sine.inOut",
+        force3D: true,
+      });
+    };
+    raf = window.requestAnimationFrame(start);
+    return () => {
+      window.cancelAnimationFrame(raf);
+      stopIdleCamera();
+    };
+  }, [busy, phase, reduce, stopIdleCamera]);
 
   useEffect(() => {
     const onVisibility = () => {
       if (document.hidden) {
         timelineRef.current?.pause();
+        idleCameraRef.current?.pause();
         setPaused(true);
       } else if (
         phaseRef.current !== "closed" &&
@@ -431,6 +474,9 @@ export function useEntranceSequence(
         timelineRef.current
       ) {
         timelineRef.current.resume();
+        setPaused(false);
+      } else if (phaseRef.current === "closed") {
+        idleCameraRef.current?.resume();
         setPaused(false);
       }
     };

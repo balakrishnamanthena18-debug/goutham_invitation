@@ -1,0 +1,44 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "capturedAt": "2026-11-26T15:45:22.176Z",
+  "livingLayers": {
+    "overlayCount": 10,
+    "hasMuggu": true,
+    "hasLightBreath": true,
+    "classes": [
+      "living-temple-life",
+      "living-temple-life--alive"
+    ]
+  },
+  "frames": [
+    "01-closed-initial.png",
+    "02-closed-after-2s.png",
+    "03-button-ready.png",
+    "04-doors-25.png",
+    "05-doors-50.png",
+    "07-doors-open.png",
+    "08-camera-enter.png",
+    "10-ganesha-handoff.png",
+    "11-sacred-ganesha.png"
+  ],
+  "doors": [
+    "04-doors-25.png",
+    "05-doors-50.png",
+    "06-doors-75.png",
+    "07-doors-open.png",
+    "08-camera-enter.png",
+    "09-threshold.png",
+    "10-ganesha-handoff.png"
+  ],
+  "viewports": [
+    "closed-320x568.png",
+    "closed-375x667.png",
+    "closed-390x844.png",
+    "closed-430x932.png",
+    "closed-768x1024.png",
+    "closed-1440x900.png"
+  ],
+  "video": "video/full-entrance-390.webm",
+  "errors": [],
+  "finalPhase": "entered"
+}

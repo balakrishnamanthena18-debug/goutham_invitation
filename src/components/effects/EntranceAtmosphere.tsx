@@ -5,6 +5,7 @@ import { AmbientLighting } from "@/components/effects/AmbientLighting";
 import { DeepamFlames } from "@/components/effects/DeepamFlames";
 import { FlowerPetalField } from "@/components/effects/FlowerPetalField";
 import { GoldenDust } from "@/components/effects/GoldenDust";
+import { LivingTempleLife } from "@/components/entrance/LivingTempleLife";
 import type { EntrancePhase } from "@/config/entrance-animation";
 import type { EffectsQuality } from "@/config/entrance-effects";
 import { useAmbientEffects } from "@/hooks/useAmbientEffects";
@@ -32,18 +33,28 @@ export function EntranceAtmosphere({
     petals?: boolean;
     dust?: boolean;
     illumination?: boolean;
+    living?: boolean;
   };
   particleCountRef?: MutableRefObject<number>;
 }) {
   const fx = useAmbientEffects(phase, reducedMotion, qualityOverride);
+  const livingEnabled = toggles?.living ?? true;
 
-  // Defer client-only VFX until after mount to prevent hydration mismatches.
+  const living = livingEnabled ? (
+    <LivingTempleLife phase={phase} reducedMotion={fx.reducedMotion} />
+  ) : null;
+
+  // Defer particle VFX until after mount to prevent hydration mismatches.
+  // Living overlays stay mounted so the closed-door temple is immediately alive.
   if (!fx.mounted) {
     return (
-      <AmbientLighting
-        mode={fx.illumination}
-        enabled={toggles?.illumination ?? fx.illuminationEnabled}
-      />
+      <>
+        <AmbientLighting
+          mode={fx.illumination}
+          enabled={toggles?.illumination ?? fx.illuminationEnabled}
+        />
+        {living}
+      </>
     );
   }
 
@@ -53,6 +64,7 @@ export function EntranceAtmosphere({
         mode={fx.illumination}
         enabled={toggles?.illumination ?? fx.illuminationEnabled}
       />
+      {living}
       <GoldenDust
         enabled={toggles?.dust ?? fx.dust}
         quality={fx.quality}

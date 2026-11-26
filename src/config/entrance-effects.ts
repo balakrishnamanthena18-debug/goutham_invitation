@@ -198,7 +198,8 @@ export function effectsActiveForPhase(phase: EntrancePhase): {
       return {
         ambientPetals: true,
         shower: false,
-        dust: false,
+        /* Soft temple dust while the doorway is still closed */
+        dust: true,
         flames: true,
         illumination: "closed",
       };

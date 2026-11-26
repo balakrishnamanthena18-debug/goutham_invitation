@@ -20,11 +20,11 @@ export function AmbientLighting({
         ? illumination.openingInterior
         : mode === "entered"
           ? illumination.enteredCalm
-          : 0.04;
+          : 0.07;
 
   return (
     <div
-      className="pointer-events-none absolute inset-0 transition-opacity duration-700"
+      className="entrance-ambient-light pointer-events-none absolute inset-0 transition-opacity duration-700"
       style={{
         ...layerStyle("ambientIllumination"),
         opacity,
@@ -33,7 +33,9 @@ export function AmbientLighting({
             ? `radial-gradient(ellipse 36% 32% at 50% 38%, rgb(255 220 160 / 0.72), transparent 72%),
                radial-gradient(ellipse 48% 52% at 50% 52%, rgb(255 200 130 / 0.38), transparent 74%),
                radial-gradient(ellipse 70% 40% at 50% 18%, rgb(255 190 120 / 0.16), transparent 65%)`
-            : `radial-gradient(ellipse 55% 40% at 50% 35%, rgb(255 200 130 / 0.35), transparent 70%)`,
+            : `radial-gradient(ellipse 55% 40% at 50% 35%, rgb(255 200 130 / 0.42), transparent 70%),
+               radial-gradient(ellipse 40% 28% at 18% 58%, rgb(255 170 90 / 0.18), transparent 70%),
+               radial-gradient(ellipse 40% 28% at 82% 56%, rgb(255 170 90 / 0.18), transparent 70%)`,
         mixBlendMode: "soft-light",
       }}
       aria-hidden

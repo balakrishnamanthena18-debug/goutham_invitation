@@ -34,7 +34,7 @@ export function EntranceControls({
         {showOpen ? (
           <ElegantButton
             variant="ivory"
-            className="entrance-invite-btn min-w-[14rem] px-8 shadow-[0_10px_28px_rgb(36_20_31_/0.28)]"
+            className="entrance-invite-btn entrance-invite-btn--ceremonial min-w-[14rem] px-8 shadow-[0_10px_28px_rgb(36_20_31_/0.28)]"
             onClick={onOpen}
             disabled={busy}
             aria-label="Open the wedding invitation"

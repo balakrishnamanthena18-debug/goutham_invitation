@@ -1,11 +1,12 @@
 "use client";
 
+/* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef } from "react";
-import { BlessingScene } from "@/components/blessings/BlessingScene";
+import { royalV2Assets } from "@/config/royal-v2";
 
 /**
- * Fixed-viewport scene dissolve from temple entrance → Divine Blessings.
- * Conceals any layout scroll handoff; never uses visible scroll as the transition.
+ * Fixed-viewport scene dissolve from photoreal temple entrance → Illustrated V2C Sacred Ganesha.
+ * Warm ivory/gold wash bridges the style shift so the handoff feels intentional.
  *
  * Uses GSAP-free CSS via the `animation` shorthand (inline) so global
  * reduced-motion resets cannot strip `animation-name` from class rules.
@@ -31,6 +32,7 @@ export function CinematicHandoff({
   const finishedRef = useRef(false);
   const reduce = Boolean(reducedMotion);
   const cycleMs = durationMs ?? (reduce ? 520 : 1100);
+  const sacredSrc = royalV2Assets.sacred;
 
   useEffect(() => {
     if (!active) {
@@ -66,7 +68,7 @@ export function CinematicHandoff({
 
   return (
     <div
-      className="cinematic-handoff"
+      className="cinematic-handoff cinematic-handoff--illustrated"
       style={{
         zIndex: 80,
         animation: `cinematic-handoff-cycle ${cycleMs}ms cubic-bezier(0.22, 1, 0.36, 1) forwards`,
@@ -74,7 +76,16 @@ export function CinematicHandoff({
       aria-hidden
     >
       <div className="cinematic-handoff-stage">
-        <BlessingScene priority />
+        {sacredSrc ? (
+          <img
+            src={sacredSrc}
+            alt=""
+            className="cinematic-handoff-sacred"
+            decoding="async"
+            draggable={false}
+          />
+        ) : null}
+        <div className="cinematic-handoff-warmth" />
       </div>
     </div>
   );
