@@ -12,18 +12,18 @@ export function FamilyScene({ priority = false }: { priority?: boolean }) {
 
   return (
     <div className="pointer-events-none absolute inset-0" aria-hidden>
-      {/* Solid ivory base so long scroll regions never fall into dark shell */}
+      {/* Warm stone base — deeper than flat ivory */}
       <div
         className="absolute inset-0"
         style={{
           ...layerStyle("baseBackground"),
           background:
-            "linear-gradient(180deg, #f7efe0 0%, #f3e8d4 45%, #efe0c8 100%)",
+            "linear-gradient(180deg, #ebe0cc 0%, #e4d4b8 45%, #dcc8a8 100%)",
         }}
       />
 
-      {/* Full-bleed plate — richer photographic presence */}
-      <div className="absolute inset-0 opacity-[0.9]">
+      {/* Full-bleed plate — richer photographic depth */}
+      <div className="absolute inset-0 opacity-[0.96] saturate-[1.06] contrast-[1.04]">
         <SceneBackground
           assetId={familyConfig.assets.background}
           preferredWidth={768}

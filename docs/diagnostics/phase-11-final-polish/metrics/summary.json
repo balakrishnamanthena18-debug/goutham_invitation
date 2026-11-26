@@ -1,0 +1,13 @@
+{
+  "phase": "11-final-polish",
+  "preservedCheckpoints": [
+    "a0ed8e7",
+    "f540eb8",
+    "53cc956"
+  ],
+  "capturedAt": "2026-11-26T08:30:28.368Z",
+  "lintOk": true,
+  "typecheckOk": true,
+  "buildOk": true,
+  "overflow390": false
+}

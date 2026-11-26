@@ -43,7 +43,7 @@ export function FamilyDetailsBlock({ side }: { side: FamilySide }) {
             {relation}
           </p>
           <p
-            className="family-parents mt-1 text-[clamp(0.98rem,3.2vw,1.12rem)] font-semibold leading-snug"
+            className="family-parents mt-1 text-[clamp(1rem,3.3vw,1.14rem)] font-semibold leading-snug"
             style={{ fontFamily: "var(--font-body)" }}
           >
             {ofLine}

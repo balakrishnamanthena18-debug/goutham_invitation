@@ -2,21 +2,18 @@
 
 ## Current status
 
-**Phase 11 targeted visual refinement — awaiting manual design approval.**
+**Phase 11 visual acceptance audit complete — not design-approved.**
 
-- Base: `a0ed8e7` (repaired presentation)
-- QA archive: `f540eb8` (final visual review package)
-- Phase 11 changes: doors/handoff, sacred niches, family richness, blessings shade, venue gold contrast
-- Evidence: `docs/diagnostics/phase-11-refinement/` (+ zip)
-- Lint / typecheck / build: pass
+Preserved checkpoints: `a0ed8e7`, `f540eb8`, `53cc956`  
+Audit (read-only): `docs/diagnostics/phase-11-final-polish/VISUAL-ACCEPTANCE-AUDIT.md`  
 
-**Not design-approved.** Stopped for visual review.
+Verdict: **NEEDS REVIEW** (doors late-swing seams/threshold; sacred overlay bands). Family + venue PASS. No code/CSS changed in this audit.
 
 ---
 
 ## Known remaining
 
-- Door hinge/threshold micro-gaps mid-swing
-- Sacred footer niche can still read frosted vs carved stone
-- Blessings ancestral lines soft on brightest floor; control strip under plate
-- Family still relatively high-key parchment
+- Door hinge/threshold micro-seams mid-swing
+- Sacred sandstone bands still overlay architecture (improved vs frost)
+- Blessings lowest ancestral line can soften on brightest floor
+- Family warmer but still relatively high-key

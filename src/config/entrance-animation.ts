@@ -16,15 +16,22 @@ export const entranceAnimation = {
   /** Per-leaf GSAP transformPerspective — more reliable than ancestor-only perspective. */
   doorTransformPerspective: 1400,
   hinge: {
+    /**
+     * Nudge origins slightly into the stone frame so the hinge edge
+     * stays occluded during inward rotateY (kills micro light leaks).
+     */
     left: {
-      x: entranceGeometry.normalized.leftHinge.x,
+      x: entranceGeometry.normalized.leftHinge.x - 0.01,
       y: entranceGeometry.normalized.leftHinge.y,
     },
     right: {
-      x: entranceGeometry.normalized.rightHinge.x,
+      x: entranceGeometry.normalized.rightHinge.x + 0.01,
       y: entranceGeometry.normalized.rightHinge.y,
     },
   },
+  /** Normalized door aperture — used for hinge/threshold seal strips. */
+  doorBox: entranceGeometry.normalized.doorBox,
+  bottomThresholdY: entranceGeometry.normalized.bottomThresholdY,
   timing: {
     /**
      * Cinematic correction timeline (~0–3.9s to camera settle;

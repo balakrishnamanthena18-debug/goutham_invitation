@@ -128,6 +128,41 @@ export function EntranceScene({
           <TempleDoorLayer assetId="entrance.rightDoor" priority />
         </div>
 
+        {/* Hinge + threshold seals — plug micro-gaps without affecting leaf art */}
+        <div
+          className="entrance-hinge-seal entrance-hinge-seal--left"
+          style={{
+            ...layerStyle("mainSubject"),
+            left: `${(entranceAnimation.hinge.left.x - 0.004) * 100}%`,
+            top: `${entranceAnimation.doorBox.y * 100}%`,
+            height: `${entranceAnimation.doorBox.h * 100}%`,
+            transform: "translateZ(8px)",
+          }}
+          aria-hidden
+        />
+        <div
+          className="entrance-hinge-seal entrance-hinge-seal--right"
+          style={{
+            ...layerStyle("mainSubject"),
+            left: `${(entranceAnimation.hinge.right.x - 0.004) * 100}%`,
+            top: `${entranceAnimation.doorBox.y * 100}%`,
+            height: `${entranceAnimation.doorBox.h * 100}%`,
+            transform: "translateZ(8px)",
+          }}
+          aria-hidden
+        />
+        <div
+          className="entrance-threshold-seal"
+          style={{
+            ...layerStyle("mainSubject"),
+            left: `${entranceAnimation.doorBox.x * 100}%`,
+            width: `${entranceAnimation.doorBox.w * 100}%`,
+            top: `${(entranceAnimation.bottomThresholdY - 0.012) * 100}%`,
+            transform: "translateZ(10px)",
+          }}
+          aria-hidden
+        />
+
         {/* L04 — Frame stays in front of swinging leaves */}
         <div
           className="absolute inset-0"

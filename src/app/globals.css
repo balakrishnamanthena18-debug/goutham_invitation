@@ -620,12 +620,55 @@ body:has(.entrance-shell) {
   will-change: transform;
 }
 
+.entrance-door-leaf .entrance-layer {
+  /* Soft wood edge so alpha fringe does not flash corridor light */
+  filter: drop-shadow(0 0 0.5px rgb(30 18 12 / 0.85));
+}
+
 .entrance-door-backplane {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
     linear-gradient(180deg, #4a2e1c 0%, #2e1a12 48%, #24140e 100%);
+}
+
+.entrance-hinge-seal {
+  position: absolute;
+  width: 1.65%;
+  min-width: 4px;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgb(62 44 32 / 0.96) 0%,
+      rgb(48 34 24 / 0.98) 45%,
+      rgb(40 28 20 / 0.94) 100%
+    );
+  box-shadow: 0 0 6px rgb(20 12 8 / 0.4);
+}
+
+.entrance-hinge-seal--left {
+  border-radius: 1px 0 0 1px;
+}
+
+.entrance-hinge-seal--right {
+  border-radius: 0 1px 1px 0;
+}
+
+.entrance-threshold-seal {
+  position: absolute;
+  height: 2.4%;
+  min-height: 8px;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgb(48 32 24 / 0.55) 0%,
+      rgb(36 24 18 / 0.82) 55%,
+      rgb(28 18 14 / 0.7) 100%
+    );
+  filter: blur(0.4px);
 }
 
 .entrance-bleed-mask {
@@ -905,33 +948,34 @@ body:has(.entrance-shell) {
 .blessings-lower-shade::before {
   content: "";
   position: absolute;
-  inset: -1.5rem -1.75rem -1.85rem;
+  inset: -1.65rem -2rem -2.1rem;
   z-index: -1;
   pointer-events: none;
-  border-radius: 46% / 32%;
+  border-radius: 48% / 36%;
   background:
     radial-gradient(
-      ellipse 78% 72% at 50% 52%,
-      rgb(28 14 12 / 0.72) 0%,
-      rgb(28 14 12 / 0.42) 42%,
-      rgb(28 14 12 / 0.12) 70%,
-      transparent 88%
+      ellipse 82% 78% at 50% 48%,
+      rgb(22 10 8 / 0.82) 0%,
+      rgb(22 10 8 / 0.55) 38%,
+      rgb(22 10 8 / 0.22) 68%,
+      transparent 90%
     );
 }
 
-.blessings-lower-shade .blessings-ancestral,
 .blessings-lower-shade .blessings-wedding-te {
-  color: var(--color-silk-ivory);
+  color: #f7ebd5;
   text-shadow:
-    0 1px 2px rgb(20 10 8 / 0.55),
-    0 0 18px rgb(20 10 8 / 0.35);
+    0 1px 2px rgb(12 6 4 / 0.75),
+    0 0 16px rgb(12 6 4 / 0.45);
 }
 
+.blessings-lower-shade .blessings-ancestral,
 .blessings-lower-shade .blessings-ancestral-en {
-  color: color-mix(in srgb, var(--color-silk-ivory) 92%, var(--color-champagne));
+  color: #f3e6cc;
+  font-weight: 500;
   text-shadow:
-    0 1px 2px rgb(20 10 8 / 0.5),
-    0 0 14px rgb(20 10 8 / 0.3);
+    0 1px 3px rgb(12 6 4 / 0.8),
+    0 0 12px rgb(12 6 4 / 0.5);
 }
 
 .blessings-scroll-cue {
@@ -1048,19 +1092,24 @@ body:has(.entrance-shell) {
   }
 }
 
-/* Warm parchment wash — keep plate richer, type still readable */
+/* Warmer, deeper wash — less overexposed parchment */
 .family-readability {
   background:
     radial-gradient(
-      ellipse 70% 42% at 50% 18%,
-      rgb(255 236 200 / 0.22) 0%,
+      ellipse 70% 38% at 50% 14%,
+      rgb(210 160 90 / 0.16) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse 90% 50% at 50% 80%,
+      rgb(90 50 30 / 0.12) 0%,
       transparent 70%
     ),
     linear-gradient(
       180deg,
-      rgb(247 235 213 / 0.22) 0%,
-      rgb(247 235 213 / 0.28) 38%,
-      rgb(247 235 213 / 0.42) 100%
+      rgb(247 235 213 / 0.14) 0%,
+      rgb(240 220 190 / 0.22) 40%,
+      rgb(232 210 178 / 0.34) 100%
     );
 }
 
@@ -1169,74 +1218,68 @@ body:has(.entrance-shell) {
 }
 
 .sacred-readability {
-  /* Localized inscription niches — mandap stays rich in the center */
+  /* Gentle warm falloff only — keep mandap saturated */
   background:
     radial-gradient(
-      ellipse 78% 22% at 50% 12%,
-      rgb(247 235 213 / 0.5) 0%,
-      rgb(247 235 213 / 0.18) 55%,
-      transparent 78%
+      ellipse 72% 18% at 50% 10%,
+      rgb(236 210 170 / 0.28) 0%,
+      transparent 75%
     ),
     radial-gradient(
-      ellipse 82% 26% at 50% 90%,
-      rgb(247 235 213 / 0.48) 0%,
-      rgb(247 235 213 / 0.16) 52%,
-      transparent 78%
-    ),
-    linear-gradient(
-      180deg,
-      rgb(247 235 213 / 0.2) 0%,
-      transparent 28%,
-      transparent 72%,
-      rgb(247 235 213 / 0.18) 100%
+      ellipse 76% 20% at 50% 92%,
+      rgb(40 24 18 / 0.22) 0%,
+      transparent 72%
     );
 }
 
 /**
- * Carved stone / silk niche — soft edge blend into mandap, not a card.
+ * Carved sandstone lintel band — fully opaque stone + grain.
+ * Soft vertical feather only at far edges (no frosted glass).
  */
 .sacred-inscription {
   position: relative;
   margin-inline: auto;
   max-width: 21.5rem;
-  padding: 1.05rem 1.5rem 1.15rem;
+  padding: 1rem 1.4rem 1.05rem;
   color: #3d261c;
   background:
-    radial-gradient(
-      ellipse 95% 85% at 50% 42%,
-      rgb(248 236 214 / 0.82) 0%,
-      rgb(236 218 188 / 0.55) 48%,
-      rgb(210 180 140 / 0.12) 78%,
-      transparent 100%
+    repeating-linear-gradient(
+      122deg,
+      rgb(120 80 40 / 0.08) 0 1px,
+      transparent 1px 6px
+    ),
+    linear-gradient(
+      180deg,
+      #e8d6b4 0%,
+      #dfc79a 48%,
+      #d4b888 100%
     );
-  border: none;
+  border-top: 1px solid color-mix(in srgb, #8a6528 55%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, #6b4a1e 40%, transparent);
+  border-left: none;
+  border-right: none;
   border-radius: 0;
-  -webkit-mask-image: radial-gradient(
-    ellipse 92% 78% at 50% 50%,
-    #000 42%,
-    rgb(0 0 0 / 0.75) 68%,
+  box-shadow:
+    inset 0 1px 0 rgb(255 245 220 / 0.28),
+    inset 0 -8px 16px rgb(70 42 20 / 0.14);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
     transparent 100%
   );
-  mask-image: radial-gradient(
-    ellipse 92% 78% at 50% 50%,
-    #000 42%,
-    rgb(0 0 0 / 0.75) 68%,
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
     transparent 100%
   );
-  box-shadow: none;
 }
 
 .sacred-inscription::before {
-  content: "";
-  position: absolute;
-  left: 12%;
-  right: 12%;
-  top: 18%;
-  bottom: 18%;
-  pointer-events: none;
-  border-top: 1px solid color-mix(in srgb, var(--color-antique-gold) 38%, transparent);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-antique-gold) 28%, transparent);
-  opacity: 0.65;
+  content: none;
 }
 
 .sacred-inscription h2,
@@ -1244,51 +1287,54 @@ body:has(.entrance-shell) {
   position: relative;
   z-index: 1;
   color: #591c26;
-  text-shadow: 0 1px 0 rgb(255 248 235 / 0.35);
 }
 
 .sacred-inscription--footer {
-  padding-block: 1.1rem 1.2rem;
+  padding-block: 0.95rem 1.05rem;
   background:
-    radial-gradient(
-      ellipse 95% 88% at 50% 48%,
-      rgb(248 236 214 / 0.86) 0%,
-      rgb(236 218 188 / 0.58) 50%,
-      rgb(210 180 140 / 0.1) 80%,
-      transparent 100%
+    repeating-linear-gradient(
+      122deg,
+      rgb(120 80 40 / 0.07) 0 1px,
+      transparent 1px 6px
+    ),
+    linear-gradient(
+      180deg,
+      #e6d3ae 0%,
+      #dcc496 55%,
+      #d0b484 100%
     );
 }
 
 .family-content {
   background:
     radial-gradient(
-      ellipse 80% 30% at 50% 8%,
-      rgb(255 232 190 / 0.2) 0%,
+      ellipse 78% 28% at 50% 6%,
+      rgb(180 120 60 / 0.1) 0%,
       transparent 70%
     ),
     linear-gradient(
       180deg,
-      color-mix(in srgb, #f7ebd5 42%, transparent) 0%,
-      color-mix(in srgb, #f3e4c8 58%, transparent) 100%
+      color-mix(in srgb, #efe0c4 28%, transparent) 0%,
+      color-mix(in srgb, #e8d4b0 48%, transparent) 100%
     );
 }
 
 .family-content h3 {
   color: #591c26 !important;
-  -webkit-text-stroke: 0.2px #591c26;
+  -webkit-text-stroke: 0.25px #591c26;
 }
 
 .family-content p,
 .family-content [lang="te"] {
-  color: #3d261c;
+  color: #2f1c14;
 }
 
 .family-name-block {
-  margin-top: 0.85rem;
+  margin-top: 0.65rem;
 }
 
 .family-parents {
-  color: #2a1810 !important;
+  color: #24140e !important;
   font-weight: 600;
 }
 
