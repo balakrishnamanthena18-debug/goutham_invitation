@@ -58,3 +58,10 @@ yarn-error.log*
 # unapproved private photographs (if added later outside source-assets)
 /private-photos/
 /private/
+
+# Oversized / disposable diagnostic packages only
+# (keep reports, PNGs, and production media under public/wedding/)
+/docs/diagnostics/**/*.zip
+/docs/diagnostics/**/video/*.webm
+/docs/diagnostics/**/**/video/*.webm
+*.local.webm
