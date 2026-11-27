@@ -3212,6 +3212,18 @@ body:has(.entrance-shell) {
   }
 }
 
+/* Persistent invitation music mute control (survives Screen 1 → 2) */
+.invitation-audio-dock {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+}
+
+.invitation-audio-dock .entrance-audio-btn {
+  pointer-events: auto;
+}
+
 /* —— Screen 1 → 2 crossfade gate (no flashy handoff cycle) ——
  * Must be position:fixed itself — never put transform on a relative
  * wrapper around entrance-shell--scene-locked, or fixed becomes

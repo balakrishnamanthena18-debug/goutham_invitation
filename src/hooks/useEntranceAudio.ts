@@ -13,9 +13,11 @@ export type AudioAvailability = {
   available: boolean;
 };
 
+const THEME_KEY: EntranceAudioKey = "wedding-theme";
+
 /**
- * Lightweight entrance audio bus for Phase 04D.
- * Inactive when files are missing. Designed to hand off to Phase 13.
+ * Invitation audio bus — looping wedding theme on Open Invitation,
+ * with mute/unmute that persists across Screen 1 → Screen 2.
  */
 export function useEntranceAudio() {
   const [muted, setMuted] = useState(true);
@@ -24,6 +26,14 @@ export function useEntranceAudio() {
   const elementsRef = useRef<Partial<Record<EntranceAudioKey, HTMLAudioElement>>>(
     {},
   );
+  const mutedRef = useRef(true);
+
+  useEffect(() => {
+    mutedRef.current = muted;
+    Object.values(elementsRef.current).forEach((el) => {
+      if (el) el.muted = muted;
+    });
+  }, [muted]);
 
   useEffect(() => {
     let cancelled = false;
@@ -36,14 +46,16 @@ export function useEntranceAudio() {
         let available = false;
         try {
           const res = await fetch(path, { method: "HEAD" });
-          available = res.ok;
+          available = res.ok && Number(res.headers.get("content-length") || "1") > 0;
         } catch {
           available = false;
         }
         results.push({ key, path, available });
         if (available && typeof window !== "undefined") {
           const el = new Audio(path);
-          el.preload = "none";
+          el.preload = key === THEME_KEY ? "auto" : "metadata";
+          el.loop = Boolean(entranceAudioManifest[key].loop);
+          el.muted = mutedRef.current;
           elementsRef.current[key] = el;
         }
       }
@@ -60,7 +72,9 @@ export function useEntranceAudio() {
     };
   }, []);
 
-  const playable = availability.some((a) => a.available);
+  const playable =
+    availability.some((a) => a.key === THEME_KEY && a.available) ||
+    availability.some((a) => a.available);
 
   const unlock = useCallback(() => {
     setUnlocked(true);
@@ -69,6 +83,27 @@ export function useEntranceAudio() {
 
   const toggleMute = useCallback(() => {
     setMuted((m) => !m);
+  }, []);
+
+  /** Start looping theme from a user gesture (Open Invitation). */
+  const startInvitationMusic = useCallback(() => {
+    setUnlocked(true);
+    setMuted(false);
+    mutedRef.current = false;
+
+    const theme = elementsRef.current[THEME_KEY];
+    if (!theme) return false;
+
+    theme.loop = true;
+    theme.muted = false;
+    theme.volume = 0.85;
+    if (theme.paused || theme.ended) {
+      theme.currentTime = 0;
+    }
+    void theme.play().catch(() => {
+      /* browser may still block — mute control stays available once unlocked */
+    });
+    return true;
   }, []);
 
   const emit = useCallback(
@@ -81,10 +116,16 @@ export function useEntranceAudio() {
         ][]
       ).find(([, meta]) => meta.event === event);
       if (!entry) return;
-      const [key] = entry;
+      const [key, meta] = entry;
       const el = elementsRef.current[key];
       if (!el) return;
-      el.currentTime = 0;
+      if (meta.loop) {
+        el.loop = true;
+        if (!el.paused) return;
+      } else {
+        el.currentTime = 0;
+      }
+      el.muted = muted;
       void el.play().catch(() => {
         /* autoplay / missing decode — stay silent */
       });
@@ -99,6 +140,7 @@ export function useEntranceAudio() {
     availability,
     unlock,
     toggleMute,
+    startInvitationMusic,
     emit,
   };
 }

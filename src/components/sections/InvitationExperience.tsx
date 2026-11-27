@@ -2,11 +2,13 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import gsap from "gsap";
+import { AudioControl } from "@/components/effects/AudioControl";
 import { IllustratedSacredIntro } from "@/components/intro/IllustratedSacredIntro";
 import { RoyalV2Journey } from "@/components/royal-v2/RoyalV2Journey";
 import { illustratedIntroConfig } from "@/config/illustrated-intro";
 import { royalV2Config, royalV2Assets } from "@/config/royal-v2";
 import type { EntrancePhase } from "@/config/entrance-animation";
+import { useEntranceAudio } from "@/hooks/useEntranceAudio";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 
 function preloadSrc(src: string | null | undefined) {
@@ -73,6 +75,8 @@ export function InvitationExperience() {
   const fadeTweenRef = useRef<gsap.core.Timeline | gsap.core.Tween | null>(
     null,
   );
+  const { muted, unlocked, playable, toggleMute, startInvitationMusic } =
+    useEntranceAudio();
 
   useEffect(() => {
     lockDocumentScroll();
@@ -274,6 +278,7 @@ export function InvitationExperience() {
             onComplete={onComplete}
             onPhaseChange={onPhaseChange}
             onReplayReady={onReplayReady}
+            onOpenMusic={startInvitationMusic}
             sceneLocked
           />
         </div>
@@ -291,6 +296,13 @@ export function InvitationExperience() {
       {downstreamReady ? (
         <div className="invitation-downstream">
           <RoyalV2Journey onReplayEntrance={handleReplayEntrance} />
+        </div>
+      ) : null}
+
+      {/* Persistent mute control once invitation music has started */}
+      {playable && unlocked ? (
+        <div className="invitation-audio-dock" data-invitation-audio="true">
+          <AudioControl muted={muted} onToggle={toggleMute} />
         </div>
       ) : null}
     </div>

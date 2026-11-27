@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import gsap from "gsap";
-import { AudioControl } from "@/components/effects/AudioControl";
 import { IntroLivingLayers } from "@/components/intro/IntroLivingLayers";
 import { IntroMugguCeremony } from "@/components/intro/IntroMugguCeremony";
 import { ElegantButton } from "@/components/shared/ElegantButton";
@@ -19,7 +18,6 @@ import {
   type IllustratedIntroPhase,
 } from "@/config/illustrated-intro";
 import { weddingConfig } from "@/config/wedding";
-import { useEntranceAudio } from "@/hooks/useEntranceAudio";
 import { useSafeReducedMotion } from "@/hooks/useSafeReducedMotion";
 import {
   dispatchEntranceComplete,
@@ -31,6 +29,8 @@ export type IllustratedSacredIntroProps = {
   onPhaseChange?: (phase: EntrancePhase) => void;
   onReplayReady?: (replay: () => void) => void;
   sceneLocked?: boolean;
+  /** Parent-owned music start (Open Invitation user gesture). */
+  onOpenMusic?: () => void;
 };
 
 /**
@@ -42,6 +42,7 @@ export function IllustratedSacredIntro({
   onPhaseChange,
   onReplayReady,
   sceneLocked = false,
+  onOpenMusic,
 }: IllustratedSacredIntroProps = {}) {
   const reduce = useSafeReducedMotion();
   const [phase, setPhase] = useState<IllustratedIntroPhase>("idle");
@@ -54,7 +55,6 @@ export function IllustratedSacredIntro({
   const completedRef = useRef(false);
   const phaseRef = useRef<IllustratedIntroPhase>("idle");
   const handoffStartedRef = useRef(false);
-  const { muted, playable, unlock, toggleMute, emit } = useEntranceAudio();
 
   const setPhaseSafe = useCallback(
     (next: IllustratedIntroPhase) => {
@@ -100,10 +100,9 @@ export function IllustratedSacredIntro({
 
   useEffect(() => {
     onReplayReady?.(() => {
-      emit("replay");
       replay();
     });
-  }, [emit, onReplayReady, replay]);
+  }, [onReplayReady, replay]);
 
   useEffect(() => {
     applyIdleTransforms();
@@ -119,15 +118,13 @@ export function IllustratedSacredIntro({
 
   const onMugguComplete = useCallback(() => {
     setPhaseSafe("entering");
-    emit("door-opening");
     goToScreen2();
-  }, [emit, goToScreen2, setPhaseSafe]);
+  }, [goToScreen2, setPhaseSafe]);
 
   const open = useCallback(() => {
     if (busy || phaseRef.current !== "idle") return;
     setBusy(true);
-    unlock();
-    emit("invitation-activation");
+    onOpenMusic?.();
     setPhaseSafe("opening");
     handoffStartedRef.current = false;
 
@@ -179,7 +176,7 @@ export function IllustratedSacredIntro({
         if (!handoffStartedRef.current) onMugguComplete();
       }, 700);
     }
-  }, [busy, emit, onMugguComplete, reduce, setPhaseSafe, unlock]);
+  }, [busy, onMugguComplete, onOpenMusic, reduce, setPhaseSafe]);
 
   const { groom, bride } = weddingConfig.couple;
   const names = `${groom.firstName.en} & ${bride.firstName.en}`;
@@ -298,10 +295,6 @@ export function IllustratedSacredIntro({
           duration={cfg.timing.mugguDraw}
           onComplete={onMugguComplete}
         />
-
-        {playable && sceneVisible ? (
-          <AudioControl muted={muted} onToggle={toggleMute} />
-        ) : null}
       </div>
 
       <div

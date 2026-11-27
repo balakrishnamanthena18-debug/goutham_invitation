@@ -145,7 +145,7 @@ export const weddingConfig: WeddingConfig = {
     family: [],
   },
   audio: {
-    backgroundMusicPath: null,
+    backgroundMusicPath: "/assets/audio/wedding-theme.mp3",
     soundEffectPaths: {},
     autoplayAllowed: false,
     defaultMuted: true,
